@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="636" viewBox="0 0 1520 636" xmlns:c2pa="http://c2pa.org/manifest">
+<title>15 – Τοπική βάση Room</title>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="30" y="30" width="392" height="126" fill="#ffffff" stroke="#161616" stroke-width="1.6"/>
+<text x="226" y="54.3" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle">LOCAL_FAVORITES</text>
+<rect x="30" y="65.2" width="392" height="1.6" fill="#161616" stroke="none" stroke-width="1"/>
+<text x="69" y="85.55" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">PK</text>
+<text x="118" y="86.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">user_id</text>
+<text x="360.5" y="85.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="31" y="95.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="69" y="115.55" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">PK, FK</text>
+<text x="118" y="116.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">branch_id</text>
+<text x="360.5" y="115.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="31" y="125.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="118" y="146.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">saved_at</text>
+<text x="360.5" y="145.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="107.5" y="66.5" width="1" height="89" fill="#686868" stroke="none" stroke-width="1"/>
+<rect x="298.5" y="66.5" width="1" height="89" fill="#686868" stroke="none" stroke-width="1"/>
+<rect x="564" y="30" width="392" height="216" fill="#ffffff" stroke="#161616" stroke-width="1.6"/>
+<text x="760" y="54.3" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle">CACHED_BRANCHES</text>
+<rect x="564" y="65.2" width="392" height="1.6" fill="#161616" stroke="none" stroke-width="1"/>
+<text x="603" y="85.55" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">PK</text>
+<text x="652" y="86.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">branch_id</text>
+<text x="894.5" y="85.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="565" y="95.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="652" y="116.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">name</text>
+<text x="894.5" y="115.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">TEXT</text>
+<rect x="565" y="125.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="652" y="146.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">address</text>
+<text x="894.5" y="145.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">TEXT</text>
+<rect x="565" y="155.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="652" y="176.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">latitude</text>
+<text x="894.5" y="175.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">REAL</text>
+<rect x="565" y="185.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="652" y="206.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">longitude</text>
+<text x="894.5" y="205.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">REAL</text>
+<rect x="565" y="215.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="652" y="236.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">synced_at</text>
+<text x="894.5" y="235.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="641.5" y="66.5" width="1" height="179" fill="#686868" stroke="none" stroke-width="1"/>
+<rect x="832.5" y="66.5" width="1" height="179" fill="#686868" stroke="none" stroke-width="1"/>
+<rect x="1098" y="30" width="392" height="246" fill="#ffffff" stroke="#161616" stroke-width="1.6"/>
+<text x="1294" y="54.3" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle">CACHED_BOOKINGS</text>
+<rect x="1098" y="65.2" width="392" height="1.6" fill="#161616" stroke="none" stroke-width="1"/>
+<text x="1137" y="85.55" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">PK</text>
+<text x="1186" y="86.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">booking_id</text>
+<text x="1428.5" y="85.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1099" y="95.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1186" y="116.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">user_id</text>
+<text x="1428.5" y="115.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1099" y="125.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1137" y="145.55" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">FK</text>
+<text x="1186" y="146.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">branch_id</text>
+<text x="1428.5" y="145.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1099" y="155.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1186" y="176.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">status</text>
+<text x="1428.5" y="175.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">TEXT</text>
+<rect x="1099" y="185.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1186" y="206.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">final_total_cents</text>
+<text x="1428.5" y="205.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1099" y="215.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1186" y="236.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">paid_cents</text>
+<text x="1428.5" y="235.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1099" y="245.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1186" y="266.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">synced_at</text>
+<text x="1428.5" y="265.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1175.5" y="66.5" width="1" height="209" fill="#686868" stroke="none" stroke-width="1"/>
+<rect x="1366.5" y="66.5" width="1" height="209" fill="#686868" stroke="none" stroke-width="1"/>
+<rect x="30" y="390" width="392" height="156" fill="#ffffff" stroke="#161616" stroke-width="1.6"/>
+<text x="226" y="414.3" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle">RECENT_SEARCHES</text>
+<rect x="30" y="425.2" width="392" height="1.6" fill="#161616" stroke="none" stroke-width="1"/>
+<text x="69" y="445.55" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">PK</text>
+<text x="118" y="446.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">search_id</text>
+<text x="360.5" y="445.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="31" y="455.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="118" y="476.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">user_id</text>
+<text x="360.5" y="475.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER NULL</text>
+<rect x="31" y="485.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="118" y="506.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">search_text</text>
+<text x="360.5" y="505.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">TEXT</text>
+<rect x="31" y="515.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="118" y="536.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">searched_at</text>
+<text x="360.5" y="535.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="107.5" y="426.5" width="1" height="119" fill="#686868" stroke="none" stroke-width="1"/>
+<rect x="298.5" y="426.5" width="1" height="119" fill="#686868" stroke="none" stroke-width="1"/>
+<rect x="1098" y="360" width="392" height="246" fill="#ffffff" stroke="#161616" stroke-width="1.6"/>
+<text x="1294" y="384.3" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle">CACHED_ITEMS</text>
+<rect x="1098" y="395.2" width="392" height="1.6" fill="#161616" stroke="none" stroke-width="1"/>
+<text x="1137" y="415.55" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">PK, FK</text>
+<text x="1186" y="416.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">booking_id</text>
+<text x="1428.5" y="415.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1099" y="425.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1137" y="445.55" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">PK</text>
+<text x="1186" y="446.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">line_no</text>
+<text x="1428.5" y="445.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1099" y="455.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1186" y="476.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">service_name</text>
+<text x="1428.5" y="475.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">TEXT</text>
+<rect x="1099" y="485.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1186" y="506.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">employee_name</text>
+<text x="1428.5" y="505.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">TEXT</text>
+<rect x="1099" y="515.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1186" y="536.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">starts_at</text>
+<text x="1428.5" y="535.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1099" y="545.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1186" y="566.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">ends_at</text>
+<text x="1428.5" y="565.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1099" y="575.62" width="390" height="0.76" fill="#b0b0b0" stroke="none" stroke-width="1"/>
+<text x="1186" y="596.95" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">agreed_price_cents</text>
+<text x="1428.5" y="595.55" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">INTEGER</text>
+<rect x="1175.5" y="396.5" width="1" height="209" fill="#686868" stroke="none" stroke-width="1"/>
+<rect x="1366.5" y="396.5" width="1" height="209" fill="#686868" stroke="none" stroke-width="1"/>
+<g fill="none" stroke="#101010" stroke-width="1.65"><polyline points="564,81 493,81 493,111 422,111"/>
+<g transform="translate(564 81) rotate(180)">
+<path d="M9 -8L9 8"/>
+<path d="M16 -8L16 8"/>
+</g>
+<g transform="translate(422 111) rotate(0)">
+<path d="M0 -8L14 0"/>
+<path d="M0 8L14 0"/>
+<circle cx="22" cy="0" r="5.6" fill="white"/>
+</g>
+</g>
+<g fill="none" stroke="#101010" stroke-width="1.65"><polyline points="956,81 1027,81 1027,141 1098,141"/>
+<g transform="translate(956 81) rotate(0)">
+<path d="M9 -8L9 8"/>
+<path d="M16 -8L16 8"/>
+</g>
+<g transform="translate(1098 141) rotate(180)">
+<path d="M0 -8L14 0"/>
+<path d="M0 8L14 0"/>
+<circle cx="22" cy="0" r="5.6" fill="white"/>
+</g>
+</g>
+<g fill="none" stroke="#101010" stroke-width="1.65"><polyline points="1294,276 1294,360"/>
+<g transform="translate(1294 276) rotate(90)">
+<path d="M9 -8L9 8"/>
+<path d="M16 -8L16 8"/>
+</g>
+<g transform="translate(1294 360) rotate(-90)">
+<path d="M0 -8L14 0"/>
+<path d="M0 8L14 0"/>
+<path d="M19 -8L19 8"/>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4Yjc3ZGRiYi0xYTIwLTQyYjQtODFiNi1hMWY3YjNlZTBjOTgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNC+na9QKi5ks5EhTikpxl8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkMDY1Nzg2NS1iM2MwLTRkNzAtYmYwNy1jNzI5ZjAyMDhjOGRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNod1AS0+kBGvIrh3yPUzi+2gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggfzElrbtokNs0PsTwrX5TyXuv6TWqOwgQOxtYHc9bqOOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKd9MXT+NvOhqARj8pgMamwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHit9ahcn6l8Rqnre6fY4mC/7g984Ar8WZyjJDgQGBNDZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GT0vZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjhiNzdkZGJiLTFhMjAtNDJiNC04MWI2LWExZjdiM2VlMGM5OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjUxZDZkNDQxLTg4ZTAtNDA4YS04YjFjLTRiMWEyNjkzODM2MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB/MSWtu2iQ2zQ+xPCtflPJe6/pNao7CBA7G1gdz1uo46JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg3eMQkuYb3GiDhdsGJcCEFgXg7JMi201UJQuYQJvyWs2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfmnckE29xPtF+bXqejLadqXP3CzBd/Wq3TfxNj9HCkB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFGo/pDZ+qjk+hQ0DYImAEanqA0ay4Uhk7Yvhn6vu5IubvG4xHbyF3wF/HXni14FSyQw+EQR2iPI2VeCpbwjPH8=</c2pa:manifest></metadata></svg>
