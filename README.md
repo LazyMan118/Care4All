@@ -35,6 +35,7 @@
 | Φάκελος | Περιεχόμενο |
 |---|---|
 | [`android/`](android) | Θέση του έργου Android Studio |
+| [`docs/assignment/`](docs/assignment) | Εκφώνηση της εργασίας |
 | [`docs/phase1/`](docs/phase1) | Αναφορά πρώτης φάσης σε Word και PDF |
 | [`docs/database/`](docs/database) | Διαγράμματα και τεκμηρίωση της βάσης |
 | [`docs/design/`](docs/design) | Εικόνες οθονών και σύνδεσμοι Figma |
