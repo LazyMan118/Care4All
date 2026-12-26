@@ -1,11 +1,13 @@
 # --- Android / Gradle ---
 .gradle/
 build/
+out/
 captures/
 .externalNativeBuild/
 .cxx/
 *.apk
 *.aab
+*.apks
 *.ap_
 *.dex
 *.class
@@ -22,10 +24,16 @@ output-metadata.json
 local.properties
 secrets.properties
 keystore.properties
+signing.properties
+apikeys.properties
 google-services.json
+credentials.json
+*service-account*.json
 *.jks
 *.keystore
 *.p12
+*.pfx
+*.key
 *.pem
 .env
 .env.*
@@ -34,6 +42,9 @@ google-services.json
 *.log
 *.tmp
 *.bak
+*.orig
+*.swp
+*.zip
 ~$*
 
 # --- Λειτουργικό σύστημα ---
@@ -48,5 +59,4 @@ desktop.ini
 .codex/
 
 # Το gradle-wrapper.jar χρειάζεται για να χτίζεται το έργο σε κάθε υπολογιστή
-!gradle/wrapper/gradle-wrapper.jar
 !**/gradle/wrapper/gradle-wrapper.jar
