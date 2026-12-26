@@ -1,0 +1,52 @@
+# --- Android / Gradle ---
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+*.hprof
+
+# --- Android Studio / IntelliJ (προσωπικές ρυθμίσεις) ---
+.idea/
+*.iml
+.kotlin/
+.navigation/
+
+# --- Τοπικές ρυθμίσεις και μυστικά: δεν ανεβαίνουν ποτέ ---
+local.properties
+secrets.properties
+keystore.properties
+google-services.json
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+
+# --- Αρχεία καταγραφής και προσωρινά ---
+*.log
+*.tmp
+*.bak
+~$*
+
+# --- Λειτουργικό σύστημα ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Εσωτερικό υλικό που μένει μόνο στο OneDrive ---
+*Project_Context*
+*Independent_Review*
+.claude/
+.codex/
+
+# Το gradle-wrapper.jar χρειάζεται για να χτίζεται το έργο σε κάθε υπολογιστή
+!gradle/wrapper/gradle-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.jar

@@ -1,0 +1,16 @@
+# Ενιαίες αλλαγές γραμμής σε όλους τους υπολογιστές
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+
+# Δυαδικά αρχεία
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.jar binary
+
+# Εξαγωγές σχεδίων: αποθηκεύονται ακριβώς όπως εξήχθησαν
+*.svg -text
+*.drawio -text
