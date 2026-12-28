@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ο χάρτης της C07 και ό,τι βρίσκεται από πάνω του. Κοινό για όρθια και οριζόντια οθόνη. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <org.osmdroid.views.MapView
+        android:id="@+id/map"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/map_description" />
+
+    <LinearLayout
+        android:id="@+id/controls"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_m"
+        android:layout_marginTop="@dimen/space_m"
+        android:layout_marginEnd="72dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/whenText"
+            style="@style/Text.Care4All.Pill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/surface"
+            android:paddingVertical="@dimen/space_s"
+            android:textColor="@color/text_primary"
+            tools:text="Τρί 29 Δεκ · 17:00 – 19:00" />
+
+        <!-- Γράφει πάντα από πού μετρά η απόσταση και ανοίγει την επιλογή άλλου σημείου. -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/originButton"
+            style="@style/Widget.Care4All.Button.MapPill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:icon="@drawable/ic_map_pin"
+            tools:text="Από: Πλατεία Γεωργίου, Πάτρα" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/locationButton"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="@dimen/space_xs"
+        android:layout_marginEnd="@dimen/space_s"
+        android:background="@drawable/bg_round_button"
+        android:contentDescription="@string/map_my_location"
+        android:src="@drawable/ic_my_location"
+        app:tint="@color/primary" />
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/locationProgress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/area_locating"
+        android:indeterminate="true"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="@dimen/map_bottom_space"
+        android:gravity="end"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/offlineText"
+            style="@style/Text.Care4All.Pill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/space_m"
+            android:backgroundTint="@color/surface"
+            android:paddingVertical="@dimen/space_s"
+            android:text="@string/map_offline"
+            android:textColor="@color/error"
+            android:visibility="gone" />
+
+        <!-- Υποχρεωτική αναφορά στους δημιουργούς του χάρτη. Ανοίγει τη σελίδα με την άδειά τους. -->
+        <TextView
+            android:id="@+id/copyrightText"
+            style="@style/Text.Care4All.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            android:background="@color/map_label_background"
+            android:paddingHorizontal="@dimen/space_s"
+            android:paddingVertical="@dimen/space_xs"
+            android:text="@string/map_copyright"
+            android:textColor="@color/text_primary" />
+    </LinearLayout>
+</FrameLayout>

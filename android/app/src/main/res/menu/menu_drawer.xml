@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Πλαϊνό μενού της αρχικής. Κάθε νέα ομάδα χωρίζεται με μία γραμμή. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/drawer_group_customer">
+        <item android:id="@+id/drawer_map" android:icon="@drawable/ic_map" android:title="@string/map_title_all" />
+        <item android:id="@+id/drawer_bookings" android:icon="@drawable/ic_calendar" android:title="@string/bookings_title" />
+        <item android:id="@+id/drawer_favorites" android:icon="@drawable/ic_heart" android:title="@string/nav_favorites" />
+        <item android:id="@+id/drawer_profile" android:icon="@drawable/ic_user" android:title="@string/drawer_profile" />
+    </group>
+    <!-- Στοιχείο με υπομενού: φαίνεται ως τίτλος ομάδας. Η HomeActivity το δείχνει μόνο σε επιχειρηματίες. -->
+    <item android:id="@+id/drawer_business" android:title="@string/drawer_business" android:visible="false">
+        <menu>
+            <item android:id="@+id/drawer_calendar" android:icon="@drawable/ic_store" android:title="@string/drawer_calendar" />
+        </menu>
+    </item>
+    <group android:id="@+id/drawer_group_more">
+        <item android:id="@+id/drawer_about" android:icon="@drawable/ic_info" android:title="@string/drawer_about" />
+    </group>
+</menu>

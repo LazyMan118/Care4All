@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Μία γραμμή του προγράμματος: ώρα, υπηρεσία και επαγγελματίας. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="@dimen/space_xs">
+
+    <TextView
+        android:id="@+id/planTime"
+        style="@style/Text.Care4All.Accent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="56dp"
+        tools:text="17:30" />
+
+    <TextView
+        android:id="@+id/planText"
+        style="@style/Text.Care4All.Body"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_m"
+        android:layout_weight="1"
+        tools:text="Ανδρικό κούρεμα · Νίκος Κ." />
+</LinearLayout>

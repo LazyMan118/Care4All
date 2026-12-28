@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Η κάτω μπάρα των C08 και C09: σύνολο αριστερά, επόμενο βήμα δεξιά. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/surface"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="@dimen/screen_margin"
+    android:paddingVertical="@dimen/space_m">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/space_m"
+        android:layout_weight="2"
+        android:accessibilityLiveRegion="polite"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/totalText"
+            style="@style/Text.Care4All.Section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="23 €" />
+
+        <TextView
+            android:id="@+id/totalDetailText"
+            style="@style/Text.Care4All.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="35 λεπτά" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/nextButton"
+        style="@style/Widget.Care4All.Button"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        app:icon="@drawable/ic_arrow_right"
+        app:iconGravity="end"
+        tools:text="@string/branch_choose_time" />
+</LinearLayout>

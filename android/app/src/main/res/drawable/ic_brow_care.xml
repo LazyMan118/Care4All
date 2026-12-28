@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Μάτι με φρύδι. Σχέδιο του Care4All για την κατηγορία Φρύδια. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:pathData="M4,7.5C6.3,5 9,3.8 12,3.8s5.7,1.2 8,3.7M3,15.2c2.2,-3.3 5.3,-5 9,-5s6.8,1.7 9,5c-2.2,3.3 -5.3,5 -9,5s-6.8,-1.7 -9,-5zM10,15.2a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"
+        android:strokeWidth="1.75"
+        android:strokeColor="@android:color/white"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

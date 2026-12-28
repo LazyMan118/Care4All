@@ -1,0 +1,52 @@
+// Τι επιτρέπεται να διαβάσει το κινητό απευθείας από την κεντρική βάση.
+//
+// Εδώ δεν υπάρχει κανένα «allow write»: κάθε αλλαγή περνά από τον server, που ελέγχει τιμές, ώρες
+// και αρμοδιότητες. Ο server δεν δεσμεύεται από αυτούς τους κανόνες.
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isUser(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // Οι επιχειρήσεις που έχει γράψει ο server στο προφίλ του χρήστη.
+    function ownBusinesses() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.business_ids;
+    }
+
+    // ----- Για όλους, ακόμη και χωρίς σύνδεση -----
+
+    match /services/{serviceId} {
+      allow read;
+    }
+
+    match /branches/{branchId} {
+      allow read: if resource.data.is_published == true;
+    }
+
+    // Μόνο δεσμευμένες ώρες, χωρίς στοιχεία πελάτη ή κράτησης.
+    match /employee_days/{day} {
+      allow read;
+    }
+
+    // ----- Μόνο για όσους αφορούν -----
+
+    match /users/{uid} {
+      allow get: if isUser(uid);
+
+      match /favorites/{branchId} {
+        allow read: if isUser(uid);
+      }
+    }
+
+    // Την κράτηση τη βλέπουν ο πελάτης της και ο ιδιοκτήτης του καταστήματος.
+    match /bookings/{bookingId} {
+      allow read: if isUser(resource.data.customer_uid)
+          || (request.auth != null && resource.data.business_id in ownBusinesses());
+    }
+
+    // Ό,τι δεν αναφέρεται εδώ απαγορεύεται.
+  }
+}

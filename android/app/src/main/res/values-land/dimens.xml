@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Οριζόντια θέση: το ύψος είναι μικρό. -->
+<resources>
+    <dimen name="branch_photo_height">160dp</dimen>
+    <dimen name="map_bottom_space">0dp</dimen>
+    <dimen name="bottom_navigation_height">56dp</dimen>
+    <integer name="bottom_navigation_icon_gravity">1</integer> <!-- start -->
+    <integer name="bottom_navigation_item_gravity">17</integer> <!-- center -->
+</resources>

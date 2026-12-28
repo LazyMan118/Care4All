@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Κείμενα που ισχύουν μόνο στην έκδοση demo. -->
+<resources>
+    <!-- Το όνομα κάτω από το εικονίδιο. Οι δύο εκδόσεις μπορούν να υπάρχουν μαζί στο ίδιο κινητό. -->
+    <string name="app_label" translatable="false">Care4All</string>
+    <string name="about_message">Έκδοση %1$s, εργασία του μαθήματος.\n\nΤα καταστήματα, οι τιμές και οι αξιολογήσεις είναι υποθετικά. Οι κρατήσεις μένουν σε αυτό το κινητό και οι πληρωμές είναι προσομοίωση.\n\nΦωτογραφίες: Flickr, άδεια CC BY 2.0.\nΕικονίδια: Lucide (ISC), Feather και Tabler (MIT).\nΓραμματοσειρά: Fira Sans, άδεια OFL 1.1.\nΧάρτης και διευθύνσεις: © OpenStreetMap contributors, άδεια ODbL.</string>
+    <!-- C15 Αξιολόγηση -->
+    <string name="review_note">Έως %1$d φωτογραφίες. Στην έκδοση επίδειξης η αξιολόγηση μένει μόνο σε αυτό το κινητό.</string>
+</resources>

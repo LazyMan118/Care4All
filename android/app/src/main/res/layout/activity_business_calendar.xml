@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- B02 Ημερολόγιο καταστήματος, μόνο για επίδειξη -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.business.BusinessCalendarActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.Care4All.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="@string/calendar_title" />
+
+    <include
+        android:id="@+id/syncBanner"
+        layout="@layout/view_sync_banner" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/screen_margin"
+            android:paddingTop="@dimen/space_s"
+            android:paddingBottom="@dimen/space_xl">
+
+            <Spinner
+                android:id="@+id/branchSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/calendar_branch"
+                android:minHeight="@dimen/touch_target" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/monthText"
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="@color/text_secondary"
+                    tools:text="Δεκέμβριος 2026" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/previousWeekButton"
+                    style="@style/Widget.Material3.Button.IconButton"
+                    android:layout_width="@dimen/touch_target"
+                    android:layout_height="@dimen/touch_target"
+                    android:contentDescription="@string/calendar_previous_week"
+                    app:icon="@drawable/ic_chevron_left" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/nextWeekButton"
+                    style="@style/Widget.Material3.Button.IconButton"
+                    android:layout_width="@dimen/touch_target"
+                    android:layout_height="@dimen/touch_target"
+                    android:contentDescription="@string/calendar_next_week"
+                    app:icon="@drawable/ic_chevron_right" />
+            </LinearLayout>
+
+            <!-- Αρνητικό περιθώριο: αντισταθμίζει το κενό που έχει κάθε ημέρα στα πλάγια. -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/daysList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="-4dp"
+                android:nestedScrollingEnabled="false"
+                tools:itemCount="7"
+                tools:layoutManager="GridLayoutManager"
+                tools:listitem="@layout/item_day"
+                tools:spanCount="7" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/touch_target">
+
+                <TextView
+                    android:id="@+id/dateText"
+                    style="@style/Text.Care4All.Heading"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_m"
+                    android:layout_weight="1"
+                    tools:text="Τρίτη 29 Δεκεμβρίου" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/todayButton"
+                    style="@style/Widget.Care4All.Button.Text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/calendar_today" />
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Care4All.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/bookingsList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    tools:itemCount="3"
+                    tools:listitem="@layout/item_business_booking" />
+
+                <TextView
+                    android:id="@+id/emptyText"
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:paddingHorizontal="@dimen/space_l"
+                    android:paddingVertical="@dimen/space_xl"
+                    android:text="@string/calendar_empty"
+                    android:textColor="@color/text_secondary"
+                    android:visibility="gone" />
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

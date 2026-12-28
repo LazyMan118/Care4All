@@ -1,0 +1,928 @@
+{
+  "services": [
+    {"service_id": 5, "name": "Περιποίηση φρυδιών", "short_name": "Φρύδια", "description": "Καθαρισμός και σχήμα", "categories": ["BARBER", "FACE", "BROWS"]},
+    {"service_id": 12, "name": "Παιδικό κούρεμα", "short_name": "Παιδικό κούρεμα", "description": "Για παιδιά έως 12 ετών", "categories": ["BARBER", "HAIR"]},
+    {"service_id": 13, "name": "Κούρεμα με μηχανή", "short_name": "Μηχανή", "description": "Ίδιο μήκος σε όλο το κεφάλι", "categories": ["BARBER"]},
+    {"service_id": 14, "name": "Κούρεμα fade", "short_name": "Fade", "description": "Σταδιακό σβήσιμο στα πλάγια", "categories": ["BARBER"]},
+    {"service_id": 15, "name": "Βαφή σε όλο το μήκος", "short_name": "Βαφή μήκους", "description": "Μία απόχρωση από τη ρίζα έως τις άκρες", "categories": ["HAIR"]},
+    {"service_id": 16, "name": "Ανταύγειες", "short_name": "Ανταύγειες", "description": "Λεπτές ανοιχτόχρωμες τούφες", "categories": ["HAIR"]},
+    {"service_id": 17, "name": "Balayage", "short_name": "Balayage", "description": "Φυσικό άνοιγμα προς τις άκρες", "categories": ["HAIR"]},
+    {"service_id": 18, "name": "Θεραπεία κερατίνης", "short_name": "Κερατίνη", "description": "Για ίσια μαλλιά χωρίς φριζάρισμα", "categories": ["HAIR"]},
+    {"service_id": 19, "name": "Μάσκα ενυδάτωσης μαλλιών", "short_name": "Μάσκα μαλλιών", "description": "Για ξηρές και ταλαιπωρημένες άκρες", "categories": ["HAIR"]},
+    {"service_id": 20, "name": "Νυφικό χτένισμα", "short_name": "Νυφικό χτένισμα", "description": "Μαζί με δοκιμαστικό", "categories": ["HAIR"]},
+    {"service_id": 21, "name": "Πλεξούδες", "short_name": "Πλεξούδες", "description": "Για μεσαία ή μακριά μαλλιά", "categories": ["HAIR"]},
+    {"service_id": 22, "name": "Ημιμόνιμο μανικιούρ", "short_name": "Ημιμόνιμο χεριών", "description": "Κρατά δύο με τρεις εβδομάδες", "categories": ["NAILS"]},
+    {"service_id": 23, "name": "Ημιμόνιμο πεντικιούρ", "short_name": "Ημιμόνιμο ποδιών", "description": "Περιποίηση και ημιμόνιμο βερνίκι", "categories": ["NAILS"]},
+    {"service_id": 24, "name": "Τεχνητά νύχια με τζελ", "short_name": "Τζελ", "description": "Επιμήκυνση και σχήμα", "categories": ["NAILS"]},
+    {"service_id": 25, "name": "Nail art", "short_name": "Nail art", "description": "Σχέδια ζωγραφισμένα στο χέρι", "categories": ["NAILS"]},
+    {"service_id": 26, "name": "Αφαίρεση ημιμόνιμου", "short_name": "Αφαίρεση", "description": "Χωρίς να ταλαιπωρηθεί το νύχι", "categories": ["NAILS"]},
+    {"service_id": 27, "name": "Spa πεντικιούρ", "short_name": "Spa πεντικιούρ", "description": "Με άλατα, απολέπιση και μασάζ", "categories": ["NAILS"]},
+    {"service_id": 28, "name": "Ενυδάτωση προσώπου", "short_name": "Ενυδάτωση", "description": "Για ξηρή ή κουρασμένη επιδερμίδα", "categories": ["FACE"]},
+    {"service_id": 29, "name": "Αντιγηραντική περιποίηση", "short_name": "Αντιγήρανση", "description": "Μάσκα και μασάζ προσώπου", "categories": ["FACE"]},
+    {"service_id": 30, "name": "Ήπιο peeling", "short_name": "Peeling", "description": "Απομάκρυνση νεκρών κυττάρων", "categories": ["FACE"]},
+    {"service_id": 31, "name": "Φρύδια με κλωστή", "short_name": "Κλωστή", "description": "Ακριβές σχήμα χωρίς κερί", "categories": ["BROWS"]},
+    {"service_id": 32, "name": "Βαφή φρυδιών", "short_name": "Βαφή φρυδιών", "description": "Απόχρωση κοντά στη φυσική", "categories": ["BROWS"]},
+    {"service_id": 33, "name": "Lamination φρυδιών", "short_name": "Lamination", "description": "Πιο γεμάτα φρύδια για εβδομάδες", "categories": ["BROWS"]},
+    {"service_id": 34, "name": "Lifting βλεφαρίδων", "short_name": "Lifting", "description": "Φυσική καμπύλη χωρίς μάσκαρα", "categories": ["BROWS"]},
+    {"service_id": 35, "name": "Extensions βλεφαρίδων", "short_name": "Extensions", "description": "Μία προς μία", "categories": ["BROWS"]},
+    {"service_id": 36, "name": "Αποτρίχωση άνω χείλους", "short_name": "Άνω χείλος", "description": "Με κερί", "categories": ["HAIR_REMOVAL"]},
+    {"service_id": 37, "name": "Αποτρίχωση μασχαλών", "short_name": "Μασχάλες", "description": "Με κερί", "categories": ["HAIR_REMOVAL"]},
+    {"service_id": 38, "name": "Αποτρίχωση χεριών", "short_name": "Χέρια", "description": "Με κερί", "categories": ["HAIR_REMOVAL"]},
+    {"service_id": 39, "name": "Αποτρίχωση ποδιών", "short_name": "Πόδια", "description": "Ολόκληρο το πόδι με κερί", "categories": ["HAIR_REMOVAL"]},
+    {"service_id": 40, "name": "Αποτρίχωση μπικίνι", "short_name": "Μπικίνι", "description": "Με κερί για ευαίσθητες περιοχές", "categories": ["HAIR_REMOVAL"]},
+    {"service_id": 41, "name": "Αποτρίχωση πλάτης", "short_name": "Πλάτη", "description": "Με κερί", "categories": ["HAIR_REMOVAL"]},
+    {"service_id": 42, "name": "Μακιγιάζ ημέρας", "short_name": "Μακιγιάζ ημέρας", "description": "Ελαφρύ, για γραφείο ή φωτογράφιση", "categories": ["MAKEUP"]},
+    {"service_id": 43, "name": "Βραδινό μακιγιάζ", "short_name": "Βραδινό μακιγιάζ", "description": "Για γάμο, βάφτιση ή έξοδο", "categories": ["MAKEUP"]},
+    {"service_id": 44, "name": "Νυφικό μακιγιάζ", "short_name": "Νυφικό μακιγιάζ", "description": "Μαζί με δοκιμαστικό", "categories": ["MAKEUP"]},
+    {"service_id": 45, "name": "Μάθημα μακιγιάζ", "short_name": "Μάθημα μακιγιάζ", "description": "Με τα δικά σου προϊόντα", "categories": ["MAKEUP"]},
+    {"service_id": 46, "name": "Αποκριάτικο μακιγιάζ", "short_name": "Αποκριάτικο", "description": "Για το καρναβάλι ή ένα θεματικό πάρτι", "categories": ["MAKEUP"]},
+    {"service_id": 47, "name": "Χαλαρωτικό μασάζ", "short_name": "Μασάζ", "description": "Ολόσωμο με αιθέρια έλαια", "categories": ["MASSAGE"]},
+    {"service_id": 48, "name": "Μασάζ βαθιών ιστών", "short_name": "Βαθύ μασάζ", "description": "Για πιασμένους μυς", "categories": ["MASSAGE"]},
+    {"service_id": 49, "name": "Μασάζ πλάτης και αυχένα", "short_name": "Πλάτη και αυχένας", "description": "Μισή ώρα για το διάλειμμα", "categories": ["MASSAGE"]},
+    {"service_id": 50, "name": "Μασάζ με ζεστές πέτρες", "short_name": "Ζεστές πέτρες", "description": "Ηφαιστειακές πέτρες και έλαιο", "categories": ["MASSAGE"]},
+    {"service_id": 51, "name": "Απολέπιση σώματος", "short_name": "Απολέπιση", "description": "Με θαλασσινό αλάτι", "categories": ["MASSAGE", "FACE"]},
+    {"service_id": 52, "name": "Χαμάμ", "short_name": "Χαμάμ", "description": "Ατμός και παραδοσιακό τρίψιμο", "categories": ["MASSAGE"]},
+    {"service_id": 53, "name": "Μικρό τατουάζ", "short_name": "Μικρό τατουάζ", "description": "Σχέδιο έως 5 εκατοστά", "categories": ["TATTOO"]},
+    {"service_id": 54, "name": "Συνεδρία τατουάζ", "short_name": "Τατουάζ", "description": "Για μεγαλύτερα σχέδια", "categories": ["TATTOO"]},
+    {"service_id": 55, "name": "Τρύπημα αυτιού", "short_name": "Τρύπημα αυτιού", "description": "Μαζί με σκουλαρίκι από τιτάνιο", "categories": ["TATTOO"]},
+    {"service_id": 56, "name": "Τρύπημα μύτης", "short_name": "Τρύπημα μύτης", "description": "Μαζί με σκουλαρίκι από τιτάνιο", "categories": ["TATTOO"]}
+  ],
+  "businesses": [
+    {"business_id": 11, "name": "Κουρδιστό Barber", "approval_status": "APPROVED"},
+    {"business_id": 12, "name": "Τσουλούφι", "approval_status": "APPROVED"},
+    {"business_id": 13, "name": "Λαμποκόπι", "approval_status": "APPROVED"},
+    {"business_id": 14, "name": "Αμφιθέατρο Cuts", "approval_status": "APPROVED"},
+    {"business_id": 15, "name": "Ηλιοτρόπιο Hair", "approval_status": "APPROVED"},
+    {"business_id": 16, "name": "Παλίρροια Unisex", "approval_status": "APPROVED"},
+    {"business_id": 17, "name": "Σπειρούλα Curls", "approval_status": "APPROVED"},
+    {"business_id": 18, "name": "Χρωματιστή Πέμπτη", "approval_status": "APPROVED"},
+    {"business_id": 19, "name": "Πέπλο Bridal Hair", "approval_status": "APPROVED"},
+    {"business_id": 20, "name": "Κοχύλι Nails", "approval_status": "APPROVED"},
+    {"business_id": 21, "name": "Πινελάκι Nail Art", "approval_status": "APPROVED"},
+    {"business_id": 22, "name": "Ροζ Βότσαλο", "approval_status": "APPROVED"},
+    {"business_id": 23, "name": "Βηματάκι", "approval_status": "APPROVED"},
+    {"business_id": 24, "name": "Δροσοσταλίδα", "approval_status": "APPROVED"},
+    {"business_id": 25, "name": "Αλόη & Μέλι", "approval_status": "APPROVED"},
+    {"business_id": 26, "name": "Τοξωτή Brow Bar", "approval_status": "APPROVED"},
+    {"business_id": 27, "name": "Βλεφαρίδα", "approval_status": "APPROVED"},
+    {"business_id": 28, "name": "Μεταξένια", "approval_status": "APPROVED"},
+    {"business_id": 29, "name": "Βελούδινη", "approval_status": "APPROVED"},
+    {"business_id": 30, "name": "Πούδρα & Πινέλο", "approval_status": "APPROVED"},
+    {"business_id": 31, "name": "Λευκή Κορδέλα", "approval_status": "APPROVED"},
+    {"business_id": 32, "name": "Βαθιά Ανάσα", "approval_status": "APPROVED"},
+    {"business_id": 33, "name": "Αλμύρα Spa", "approval_status": "APPROVED"},
+    {"business_id": 34, "name": "Ζεστή Πέτρα Hammam", "approval_status": "APPROVED"},
+    {"business_id": 35, "name": "Μελανοδοχείο Tattoo", "approval_status": "APPROVED"},
+    {"business_id": 36, "name": "Ασημένια Τελεία", "approval_status": "APPROVED"},
+    {"business_id": 37, "name": "Καινούρια Όψη", "approval_status": "PENDING"}
+  ],
+  "holidays": [
+    {"special_date": "2026-12-25", "is_closed": true},
+    {"special_date": "2026-12-26", "is_closed": true},
+    {"special_date": "2026-12-31", "is_closed": false, "opens_at": "09:00", "closes_at": "16:00"},
+    {"special_date": "2027-01-01", "is_closed": true},
+    {"special_date": "2027-01-06", "is_closed": true},
+    {"special_date": "2027-03-15", "is_closed": true},
+    {"special_date": "2027-03-25", "is_closed": true},
+    {"special_date": "2027-05-01", "is_closed": true},
+    {"special_date": "2027-05-02", "is_closed": true},
+    {"special_date": "2027-05-03", "is_closed": true}
+  ],
+  "branches": [
+    {
+      "branch_id": 12, "business_id": 11, "category": "BARBER", "name": "Κουρδιστό Παραλία", "area": "Παραλία", "address": "Παραλία, Πάτρα",
+      "latitude": 38.199, "longitude": 21.701,
+      "photos": ["razor_on_blue"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 35,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "09:00", "closes_at": "14:00"},
+        {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:30", "closes_at": "21:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 1, "price_cents": 1100, "duration_min": 25},
+        {"service_id": 2, "price_cents": 600, "duration_min": 15},
+        {"service_id": 4, "price_cents": 950, "duration_min": 30},
+        {"service_id": 12, "price_cents": 900, "duration_min": 20}
+      ],
+      "employees": [
+        {"employee_id": 14, "display_name": "Αλέξης Ν.", "service_ids": [1, 2, 4, 12],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "09:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:30", "closes_at": "21:00"}],
+          "special_hours": []},
+        {"employee_id": 15, "display_name": "Βασίλης Θ.", "service_ids": [1, 2, 12],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:30", "closes_at": "21:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 13, "business_id": 11, "category": "BARBER", "name": "Κουρδιστό Οβρυά", "area": "Οβρυά", "address": "Οβρυά, Πάτρα",
+      "latitude": 38.187, "longitude": 21.729,
+      "photos": ["straight_razor"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 20,
+      "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"},
+        {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"},
+        {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 1, "price_cents": 1200, "duration_min": 25},
+        {"service_id": 2, "price_cents": 600, "duration_min": 15},
+        {"service_id": 13, "price_cents": 800, "duration_min": 20},
+        {"service_id": 14, "price_cents": 1300, "duration_min": 30}
+      ],
+      "employees": [
+        {"employee_id": 16, "display_name": "Χρήστος Ζ.", "service_ids": [1, 2, 13, 14],
+          "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"}, {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"}, {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 17, "display_name": "Λευτέρης Κ.", "service_ids": [1, 13],
+          "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"}, {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"}, {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": [{"special_date": "2027-01-04", "is_closed": true}, {"special_date": "2027-01-05", "is_closed": true}, {"special_date": "2027-01-06", "is_closed": true}, {"special_date": "2027-01-07", "is_closed": true}, {"special_date": "2027-01-08", "is_closed": true}]}
+      ]
+    },
+    {
+      "branch_id": 14, "business_id": 12, "category": "HAIR", "name": "Τσουλούφι Παιδικό Κομμωτήριο", "area": "Ζαβλάνι", "address": "Ζαβλάνι, Πάτρα",
+      "latitude": 38.256, "longitude": 21.764,
+      "photos": ["waiting_stools", "braiding"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 40,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"},
+        {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+      "special_hours": [{"special_date": "2027-02-27", "is_closed": false, "opens_at": "09:00", "closes_at": "20:00"}],
+      "services": [
+        {"service_id": 12, "price_cents": 1000, "duration_min": 20},
+        {"service_id": 13, "price_cents": 900, "duration_min": 15},
+        {"service_id": 21, "price_cents": 1900, "duration_min": 50}
+      ],
+      "employees": [
+        {"employee_id": 18, "display_name": "Κατερίνα Β.", "service_ids": [12, 13, 21],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+          "special_hours": []},
+        {"employee_id": 19, "display_name": "Φωτεινή Λ.", "service_ids": [12, 21],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "13:30", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 15, "business_id": 13, "category": "BARBER", "name": "Λαμποκόπι Shave Room", "area": "Τριών Ναυάρχων", "address": "Τριών Ναυάρχων, Πάτρα",
+      "latitude": 38.242, "longitude": 21.729,
+      "photos": ["razor_french"],
+      "payment_policy": "PERCENT", "deposit_pct": 20, "phone_bookings_pct": 55,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"},
+        {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 2, "price_cents": 750, "duration_min": 15},
+        {"service_id": 4, "price_cents": 1100, "duration_min": 20},
+        {"service_id": 5, "price_cents": 700, "duration_min": 20}
+      ],
+      "employees": [
+        {"employee_id": 20, "display_name": "Ορέστης Μ.", "service_ids": [2, 4, 5],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 21, "display_name": "Παναγιώτης Σ.", "service_ids": [2, 4],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": [{"special_date": "2026-12-28", "is_closed": true}, {"special_date": "2026-12-29", "is_closed": true}, {"special_date": "2026-12-30", "is_closed": true}]}
+      ]
+    },
+    {
+      "branch_id": 16, "business_id": 14, "category": "BARBER", "name": "Αμφιθέατρο Cuts", "area": "Πανεπιστήμιο", "address": "Πανεπιστημιούπολη, Ρίο",
+      "latitude": 38.287, "longitude": 21.787,
+      "photos": ["razor_macro", "waiting_color_chairs"],
+      "payment_policy": "FIXED", "deposit_cents": 300, "phone_bookings_pct": 100,
+      "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "12:00", "closes_at": "21:00"}],
+      "special_hours": [{"special_date": "2026-12-31", "is_closed": false, "opens_at": "12:00", "closes_at": "18:00"},
+        {"special_date": "2027-01-02", "is_closed": true},
+        {"special_date": "2027-01-03", "is_closed": true},
+        {"special_date": "2027-01-04", "is_closed": true},
+        {"special_date": "2027-01-05", "is_closed": true}],
+      "services": [
+        {"service_id": 1, "price_cents": 1000, "duration_min": 25},
+        {"service_id": 2, "price_cents": 550, "duration_min": 20},
+        {"service_id": 13, "price_cents": 700, "duration_min": 20},
+        {"service_id": 14, "price_cents": 1300, "duration_min": 30}
+      ],
+      "employees": [
+        {"employee_id": 22, "display_name": "Τάσος Ε.", "service_ids": [1, 2, 13, 14],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "12:00", "closes_at": "21:00"}],
+          "special_hours": []},
+        {"employee_id": 23, "display_name": "Ηλίας Ρ.", "service_ids": [1, 13, 14],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "12:00", "closes_at": "21:00"}],
+          "special_hours": []},
+        {"employee_id": 24, "display_name": "Μανώλης Τ.", "service_ids": [1, 2],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "13:30", "closes_at": "21:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 17, "business_id": 15, "category": "HAIR", "name": "Ηλιοτρόπιο Κέντρο", "area": "Αγίου Νικολάου", "address": "Αγίου Νικολάου, Πάτρα",
+      "latitude": 38.2467, "longitude": 21.7372,
+      "photos": ["salon_color_bar", "hair_products"],
+      "payment_policy": "PERCENT", "deposit_pct": 20, "phone_bookings_pct": 40,
+      "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"},
+        {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 3, "price_cents": 500, "duration_min": 15},
+        {"service_id": 6, "price_cents": 2100, "duration_min": 40},
+        {"service_id": 7, "price_cents": 1500, "duration_min": 30},
+        {"service_id": 8, "price_cents": 3000, "duration_min": 80},
+        {"service_id": 15, "price_cents": 4800, "duration_min": 100},
+        {"service_id": 16, "price_cents": 5800, "duration_min": 105},
+        {"service_id": 17, "price_cents": 8300, "duration_min": 120},
+        {"service_id": 18, "price_cents": 10800, "duration_min": 120}
+      ],
+      "employees": [
+        {"employee_id": 25, "display_name": "Δέσποινα Κ.", "service_ids": [3, 6, 7, 8, 15, 16, 17, 18],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+          "special_hours": []},
+        {"employee_id": 26, "display_name": "Γεωργία Π.", "service_ids": [3, 6, 7, 8, 15],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "15:30"}],
+          "special_hours": []},
+        {"employee_id": 27, "display_name": "Στέλλα Μ.", "service_ids": [3, 7, 8, 16, 17],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "13:30", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "13:30", "closes_at": "17:00"}],
+          "special_hours": [{"special_date": "2026-12-29", "is_closed": true}, {"special_date": "2026-12-30", "is_closed": true}, {"special_date": "2026-12-31", "is_closed": true}, {"special_date": "2027-01-01", "is_closed": true}, {"special_date": "2027-01-02", "is_closed": true}, {"special_date": "2027-01-03", "is_closed": true}]},
+        {"employee_id": 28, "display_name": "Αντώνης Φ.", "service_ids": [3, 6, 7],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 18, "business_id": 15, "category": "HAIR", "name": "Ηλιοτρόπιο Ζαρουχλέικα", "area": "Ζαρουχλέικα", "address": "Ζαρουχλέικα, Πάτρα",
+      "latitude": 38.219, "longitude": 21.739,
+      "photos": ["salon_yellow"],
+      "payment_policy": "PERCENT", "deposit_pct": 20, "phone_bookings_pct": 30,
+      "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"},
+        {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"},
+        {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 3, "price_cents": 350, "duration_min": 15},
+        {"service_id": 6, "price_cents": 1700, "duration_min": 45},
+        {"service_id": 7, "price_cents": 1400, "duration_min": 30},
+        {"service_id": 8, "price_cents": 2700, "duration_min": 75},
+        {"service_id": 12, "price_cents": 950, "duration_min": 25}
+      ],
+      "employees": [
+        {"employee_id": 29, "display_name": "Βάσω Δ.", "service_ids": [3, 6, 7, 8],
+          "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"}, {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"}, {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 30, "display_name": "Ράνια Τ.", "service_ids": [3, 6, 7, 12],
+          "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"}, {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"}, {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 19, "business_id": 16, "category": "HAIR", "name": "Παλίρροια Unisex", "area": "Τερψιθέα", "address": "Τερψιθέα, Πάτρα",
+      "latitude": 38.266, "longitude": 21.756,
+      "photos": ["salon_brick"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 45,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"},
+        {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 1, "price_cents": 1400, "duration_min": 20},
+        {"service_id": 3, "price_cents": 400, "duration_min": 15},
+        {"service_id": 6, "price_cents": 1700, "duration_min": 45},
+        {"service_id": 7, "price_cents": 1400, "duration_min": 25},
+        {"service_id": 8, "price_cents": 2800, "duration_min": 75},
+        {"service_id": 12, "price_cents": 1100, "duration_min": 25}
+      ],
+      "employees": [
+        {"employee_id": 31, "display_name": "Σοφία Ν.", "service_ids": [3, 6, 7, 8, 12],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 32, "display_name": "Μιχάλης Γ.", "service_ids": [1, 3, 12],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 33, "display_name": "Όλγα Ρ.", "service_ids": [3, 6, 7],
+          "working_hours": [{"weekdays": [4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 20, "business_id": 17, "category": "HAIR", "name": "Σπειρούλα Curls", "area": "Πλατεία Όλγας", "address": "Πλατεία Όλγας, Πάτρα",
+      "latitude": 38.249, "longitude": 21.737,
+      "photos": ["long_curls", "hair_brush"],
+      "payment_policy": "PERCENT", "deposit_pct": 15, "phone_bookings_pct": 50,
+      "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"},
+        {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 6, "price_cents": 2100, "duration_min": 40},
+        {"service_id": 7, "price_cents": 1500, "duration_min": 35},
+        {"service_id": 19, "price_cents": 1400, "duration_min": 20},
+        {"service_id": 21, "price_cents": 2200, "duration_min": 50}
+      ],
+      "employees": [
+        {"employee_id": 34, "display_name": "Νεφέλη Σ.", "service_ids": [6, 7, 19, 21],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+          "special_hours": []},
+        {"employee_id": 35, "display_name": "Δανάη Κ.", "service_ids": [7, 19, 21],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "13:30", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "13:30", "closes_at": "17:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 21, "business_id": 18, "category": "HAIR", "name": "Χρωματιστή Πέμπτη", "area": "Ρήγα Φεραίου", "address": "Ρήγα Φεραίου, Πάτρα",
+      "latitude": 38.2481, "longitude": 21.7357,
+      "photos": ["haircut_wet_hair"],
+      "payment_policy": "PERCENT", "deposit_pct": 30, "phone_bookings_pct": 45,
+      "working_hours": [{"weekdays": [2, 3, 5, 6], "opens_at": "10:00", "closes_at": "18:00"},
+        {"weekdays": [4], "opens_at": "10:00", "closes_at": "21:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 7, "price_cents": 1400, "duration_min": 35},
+        {"service_id": 8, "price_cents": 2900, "duration_min": 70},
+        {"service_id": 15, "price_cents": 4600, "duration_min": 95},
+        {"service_id": 16, "price_cents": 6200, "duration_min": 105},
+        {"service_id": 17, "price_cents": 8500, "duration_min": 120},
+        {"service_id": 18, "price_cents": 10400, "duration_min": 115},
+        {"service_id": 19, "price_cents": 1300, "duration_min": 20}
+      ],
+      "employees": [
+        {"employee_id": 36, "display_name": "Ιφιγένεια Λ.", "service_ids": [7, 8, 15, 16, 17, 18, 19],
+          "working_hours": [{"weekdays": [2, 3, 5, 6], "opens_at": "10:00", "closes_at": "18:00"}, {"weekdays": [4], "opens_at": "10:00", "closes_at": "21:00"}],
+          "special_hours": []},
+        {"employee_id": 37, "display_name": "Χαρά Β.", "service_ids": [7, 8, 15, 19],
+          "working_hours": [{"weekdays": [2, 3, 5, 6], "opens_at": "10:00", "closes_at": "18:00"}, {"weekdays": [4], "opens_at": "10:00", "closes_at": "21:00"}],
+          "special_hours": []},
+        {"employee_id": 38, "display_name": "Λίνα Ζ.", "service_ids": [7, 16, 17, 19],
+          "working_hours": [{"weekdays": [4, 5, 6], "opens_at": "10:00", "closes_at": "18:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 22, "business_id": 19, "category": "HAIR", "name": "Πέπλο Bridal Hair", "area": "Εγλυκάδα", "address": "Εγλυκάδα, Πάτρα",
+      "latitude": 38.227, "longitude": 21.756,
+      "photos": ["bridal_updo", "curled_updo"],
+      "payment_policy": "FIXED", "deposit_cents": 2000, "phone_bookings_pct": 25,
+      "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "18:00"},
+        {"weekdays": [6], "opens_at": "08:00", "closes_at": "18:00"}],
+      "special_hours": [{"special_date": "2026-12-31", "is_closed": true},
+        {"special_date": "2027-05-08", "is_closed": false, "opens_at": "07:00", "closes_at": "19:00"}],
+      "services": [
+        {"service_id": 6, "price_cents": 1900, "duration_min": 40},
+        {"service_id": 7, "price_cents": 1600, "duration_min": 30},
+        {"service_id": 20, "price_cents": 8600, "duration_min": 95},
+        {"service_id": 21, "price_cents": 2300, "duration_min": 45}
+      ],
+      "employees": [
+        {"employee_id": 39, "display_name": "Αγγελική Τ.", "service_ids": [6, 7, 20, 21],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "18:00"}, {"weekdays": [6], "opens_at": "08:00", "closes_at": "18:00"}],
+          "special_hours": []},
+        {"employee_id": 40, "display_name": "Μαριλένα Π.", "service_ids": [7, 21],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "18:00"}, {"weekdays": [6], "opens_at": "08:00", "closes_at": "18:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 23, "business_id": 20, "category": "NAILS", "name": "Κοχύλι Κέντρο", "area": "Μαιζώνος", "address": "Μαιζώνος, Πάτρα",
+      "latitude": 38.2455, "longitude": 21.734,
+      "photos": ["manicure_at_work", "nail_polish_light"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 65,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"},
+        {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 9, "price_cents": 1600, "duration_min": 35},
+        {"service_id": 10, "price_cents": 2300, "duration_min": 55},
+        {"service_id": 22, "price_cents": 2200, "duration_min": 50},
+        {"service_id": 23, "price_cents": 2700, "duration_min": 55},
+        {"service_id": 25, "price_cents": 800, "duration_min": 25},
+        {"service_id": 26, "price_cents": 500, "duration_min": 15}
+      ],
+      "employees": [
+        {"employee_id": 41, "display_name": "Εύα Μ.", "service_ids": [9, 10, 22, 23, 26],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "15:30"}, {"weekdays": [6], "opens_at": "09:00", "closes_at": "15:30"}],
+          "special_hours": []},
+        {"employee_id": 42, "display_name": "Λιάνα Κ.", "service_ids": [9, 22, 25, 26],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "13:30", "closes_at": "20:00"}],
+          "special_hours": []},
+        {"employee_id": 43, "display_name": "Βίκυ Σ.", "service_ids": [9, 10, 22, 23, 25, 26],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+          "special_hours": [{"special_date": "2027-01-11", "is_closed": true}, {"special_date": "2027-01-12", "is_closed": true}, {"special_date": "2027-01-13", "is_closed": true}, {"special_date": "2027-01-14", "is_closed": true}, {"special_date": "2027-01-15", "is_closed": true}, {"special_date": "2027-01-16", "is_closed": true}]}
+      ]
+    },
+    {
+      "branch_id": 24, "business_id": 20, "category": "NAILS", "name": "Κοχύλι Παραλία", "area": "Παραλία", "address": "Παραλία, Πάτρα",
+      "latitude": 38.201, "longitude": 21.703,
+      "photos": ["french_nails"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 30,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"},
+        {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 9, "price_cents": 1200, "duration_min": 40},
+        {"service_id": 10, "price_cents": 1800, "duration_min": 50},
+        {"service_id": 22, "price_cents": 1800, "duration_min": 50},
+        {"service_id": 26, "price_cents": 450, "duration_min": 15}
+      ],
+      "employees": [
+        {"employee_id": 44, "display_name": "Τίνα Ρ.", "service_ids": [9, 10, 22, 26],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 45, "display_name": "Έφη Α.", "service_ids": [9, 22, 26],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 25, "business_id": 21, "category": "NAILS", "name": "Πινελάκι Nail Art", "area": "Ψηλά Αλώνια", "address": "Πλατεία Ψηλαλωνίων, Πάτρα",
+      "latitude": 38.2418, "longitude": 21.7325,
+      "photos": ["nail_art_flower", "nail_polish_table", "gel_nail_kit"],
+      "payment_policy": "FIXED", "deposit_cents": 500, "phone_bookings_pct": 60,
+      "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "12:00", "closes_at": "21:00"}],
+      "special_hours": [{"special_date": "2026-12-31", "is_closed": false, "opens_at": "11:00", "closes_at": "19:00"}],
+      "services": [
+        {"service_id": 9, "price_cents": 1500, "duration_min": 35},
+        {"service_id": 22, "price_cents": 2200, "duration_min": 55},
+        {"service_id": 24, "price_cents": 4500, "duration_min": 95},
+        {"service_id": 25, "price_cents": 900, "duration_min": 20},
+        {"service_id": 26, "price_cents": 600, "duration_min": 20}
+      ],
+      "employees": [
+        {"employee_id": 46, "display_name": "Ζωή Χ.", "service_ids": [9, 22, 24, 25, 26],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "12:00", "closes_at": "21:00"}],
+          "special_hours": []},
+        {"employee_id": 47, "display_name": "Ντόρα Γ.", "service_ids": [9, 22, 25, 26],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "12:00", "closes_at": "21:00"}],
+          "special_hours": []},
+        {"employee_id": 48, "display_name": "Αλίκη Ν.", "service_ids": [22, 24, 25],
+          "working_hours": [{"weekdays": [4, 5, 6], "opens_at": "14:00", "closes_at": "21:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 26, "business_id": 22, "category": "NAILS", "name": "Ροζ Βότσαλο", "area": "Αρόη", "address": "Αρόη, Πάτρα",
+      "latitude": 38.248, "longitude": 21.762,
+      "photos": ["red_matte_nails", "red_nails"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 35,
+      "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"},
+        {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"},
+        {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 9, "price_cents": 1400, "duration_min": 40},
+        {"service_id": 10, "price_cents": 2000, "duration_min": 55},
+        {"service_id": 22, "price_cents": 1900, "duration_min": 55},
+        {"service_id": 23, "price_cents": 2400, "duration_min": 55},
+        {"service_id": 27, "price_cents": 2700, "duration_min": 65}
+      ],
+      "employees": [
+        {"employee_id": 49, "display_name": "Ματίνα Δ.", "service_ids": [9, 10, 22, 23, 27],
+          "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"}, {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"}, {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 50, "display_name": "Σίσσυ Β.", "service_ids": [9, 22],
+          "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"}, {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"}, {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 27, "business_id": 23, "category": "NAILS", "name": "Βηματάκι Foot Spa", "area": "Λεύκα", "address": "Λεύκα, Πάτρα",
+      "latitude": 38.222, "longitude": 21.727,
+      "photos": ["green_towels"],
+      "payment_policy": "PERCENT", "deposit_pct": 15, "phone_bookings_pct": 40,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"},
+        {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 10, "price_cents": 2000, "duration_min": 55},
+        {"service_id": 23, "price_cents": 2400, "duration_min": 55},
+        {"service_id": 27, "price_cents": 2800, "duration_min": 55}
+      ],
+      "employees": [
+        {"employee_id": 51, "display_name": "Ρούλα Κ.", "service_ids": [10, 23, 27],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+          "special_hours": []},
+        {"employee_id": 52, "display_name": "Πόπη Μ.", "service_ids": [10, 27],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "15:30"}, {"weekdays": [6], "opens_at": "09:00", "closes_at": "15:30"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 28, "business_id": 24, "category": "FACE", "name": "Δροσοσταλίδα Άνω Πόλη", "area": "Άνω Πόλη", "address": "Παντοκράτορος, Άνω Πόλη, Πάτρα",
+      "latitude": 38.243, "longitude": 21.742,
+      "photos": ["treatment_bed"],
+      "payment_policy": "PERCENT", "deposit_pct": 20, "phone_bookings_pct": 45,
+      "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"},
+        {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 11, "price_cents": 3500, "duration_min": 60},
+        {"service_id": 28, "price_cents": 3600, "duration_min": 45},
+        {"service_id": 29, "price_cents": 5400, "duration_min": 65},
+        {"service_id": 30, "price_cents": 4500, "duration_min": 40},
+        {"service_id": 31, "price_cents": 900, "duration_min": 15}
+      ],
+      "employees": [
+        {"employee_id": 53, "display_name": "Καλλιόπη Σ.", "service_ids": [11, 28, 29, 30],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+          "special_hours": []},
+        {"employee_id": 54, "display_name": "Ισμήνη Γ.", "service_ids": [11, 28, 31],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+          "special_hours": [{"special_date": "2027-01-07", "is_closed": true}, {"special_date": "2027-01-08", "is_closed": true}, {"special_date": "2027-01-09", "is_closed": true}]}
+      ]
+    },
+    {
+      "branch_id": 29, "business_id": 24, "category": "FACE", "name": "Δροσοσταλίδα Ρίο", "area": "Ρίο", "address": "Ρίο, Πάτρα",
+      "latitude": 38.301, "longitude": 21.783,
+      "photos": ["cream_jar"],
+      "payment_policy": "PERCENT", "deposit_pct": 20, "phone_bookings_pct": 25,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"},
+        {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 11, "price_cents": 3100, "duration_min": 65},
+        {"service_id": 28, "price_cents": 3300, "duration_min": 50},
+        {"service_id": 36, "price_cents": 500, "duration_min": 10},
+        {"service_id": 37, "price_cents": 850, "duration_min": 15},
+        {"service_id": 39, "price_cents": 2200, "duration_min": 35}
+      ],
+      "employees": [
+        {"employee_id": 55, "display_name": "Θεοδώρα Λ.", "service_ids": [11, 28, 36, 37, 39],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 56, "display_name": "Αναστασία Φ.", "service_ids": [36, 37, 39],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 30, "business_id": 25, "category": "FACE", "name": "Αλόη & Μέλι", "area": "Συχαινά", "address": "Συχαινά, Πάτρα",
+      "latitude": 38.262, "longitude": 21.769,
+      "photos": ["soap_and_towels", "oil_bottles"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 30,
+      "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"},
+        {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"},
+        {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 11, "price_cents": 3000, "duration_min": 65},
+        {"service_id": 28, "price_cents": 3500, "duration_min": 55},
+        {"service_id": 30, "price_cents": 4100, "duration_min": 40},
+        {"service_id": 51, "price_cents": 3100, "duration_min": 40}
+      ],
+      "employees": [
+        {"employee_id": 57, "display_name": "Ευγενία Ρ.", "service_ids": [11, 28, 30, 51],
+          "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"}, {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"}, {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 58, "display_name": "Δήμητρα Χ.", "service_ids": [11, 28, 51],
+          "working_hours": [{"weekdays": [1, 3, 6], "opens_at": "09:00", "closes_at": "15:00"}, {"weekdays": [2, 4, 5], "opens_at": "09:00", "closes_at": "14:00"}, {"weekdays": [2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 31, "business_id": 26, "category": "BROWS", "name": "Τοξωτή Κέντρο", "area": "Ερμού", "address": "Ερμού, Πάτρα",
+      "latitude": 38.245, "longitude": 21.7375,
+      "photos": ["natural_brow"],
+      "payment_policy": "FIXED", "deposit_cents": 300, "phone_bookings_pct": 85,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"},
+        {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 5, "price_cents": 800, "duration_min": 20},
+        {"service_id": 31, "price_cents": 900, "duration_min": 15},
+        {"service_id": 32, "price_cents": 1300, "duration_min": 20},
+        {"service_id": 33, "price_cents": 2900, "duration_min": 45}
+      ],
+      "employees": [
+        {"employee_id": 59, "display_name": "Ναταλία Μ.", "service_ids": [5, 31, 32, 33],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+          "special_hours": []},
+        {"employee_id": 60, "display_name": "Άντζελα Κ.", "service_ids": [5, 31, 32],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "15:30"}, {"weekdays": [6], "opens_at": "09:00", "closes_at": "15:30"}],
+          "special_hours": []},
+        {"employee_id": 61, "display_name": "Μυρτώ Π.", "service_ids": [5, 31, 33],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "13:30", "closes_at": "20:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 32, "business_id": 26, "category": "BROWS", "name": "Τοξωτή Μποζαΐτικα", "area": "Μποζαΐτικα", "address": "Μποζαΐτικα, Πάτρα",
+      "latitude": 38.274, "longitude": 21.756,
+      "photos": ["colored_brow"],
+      "payment_policy": "FIXED", "deposit_cents": 300, "phone_bookings_pct": 40,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"},
+        {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 5, "price_cents": 700, "duration_min": 15},
+        {"service_id": 31, "price_cents": 800, "duration_min": 15},
+        {"service_id": 34, "price_cents": 3400, "duration_min": 55},
+        {"service_id": 35, "price_cents": 4400, "duration_min": 100}
+      ],
+      "employees": [
+        {"employee_id": 62, "display_name": "Έλενα Τ.", "service_ids": [5, 31, 34, 35],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 63, "display_name": "Κέλλυ Β.", "service_ids": [5, 31],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 33, "business_id": 27, "category": "BROWS", "name": "Βλεφαρίδα Lash Studio", "area": "Προσφυγικά", "address": "Προσφυγικά, Πάτρα",
+      "latitude": 38.236, "longitude": 21.728,
+      "photos": ["lashes_closeup", "mascara_lashes"],
+      "payment_policy": "PERCENT", "deposit_pct": 25, "phone_bookings_pct": 40,
+      "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"},
+        {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 32, "price_cents": 1300, "duration_min": 20},
+        {"service_id": 34, "price_cents": 3600, "duration_min": 60},
+        {"service_id": 35, "price_cents": 5100, "duration_min": 95}
+      ],
+      "employees": [
+        {"employee_id": 64, "display_name": "Χριστίνα Σ.", "service_ids": [32, 34, 35],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+          "special_hours": []},
+        {"employee_id": 65, "display_name": "Λυδία Α.", "service_ids": [34, 35],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "13:30", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "13:30", "closes_at": "17:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 34, "business_id": 28, "category": "HAIR_REMOVAL", "name": "Μεταξένια Κέντρο", "area": "Κανακάρη", "address": "Κανακάρη, Πάτρα",
+      "latitude": 38.244, "longitude": 21.73,
+      "photos": ["treatment_room"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 50,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"},
+        {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 36, "price_cents": 500, "duration_min": 15},
+        {"service_id": 37, "price_cents": 950, "duration_min": 20},
+        {"service_id": 38, "price_cents": 1400, "duration_min": 25},
+        {"service_id": 39, "price_cents": 2300, "duration_min": 45},
+        {"service_id": 40, "price_cents": 1700, "duration_min": 20},
+        {"service_id": 41, "price_cents": 2000, "duration_min": 35}
+      ],
+      "employees": [
+        {"employee_id": 66, "display_name": "Αθηνά Κ.", "service_ids": [36, 37, 38, 39, 40, 41],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "09:00", "closes_at": "16:00"}],
+          "special_hours": []},
+        {"employee_id": 67, "display_name": "Ειρήνη Δ.", "service_ids": [36, 37, 38, 39, 40],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "15:30"}, {"weekdays": [6], "opens_at": "09:00", "closes_at": "15:30"}],
+          "special_hours": []},
+        {"employee_id": 68, "display_name": "Νάντια Ρ.", "service_ids": [36, 37, 39, 41],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "13:30", "closes_at": "20:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 35, "business_id": 28, "category": "HAIR_REMOVAL", "name": "Μεταξένια Δεμένικα", "area": "Δεμένικα", "address": "Δεμένικα, Πάτρα",
+      "latitude": 38.204, "longitude": 21.733,
+      "photos": ["blue_towels"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 20,
+      "working_hours": [{"weekdays": [1, 2, 4, 5], "opens_at": "09:30", "closes_at": "14:00"},
+        {"weekdays": [1, 2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"},
+        {"weekdays": [3, 6], "opens_at": "09:30", "closes_at": "15:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 36, "price_cents": 450, "duration_min": 15},
+        {"service_id": 37, "price_cents": 800, "duration_min": 15},
+        {"service_id": 39, "price_cents": 1900, "duration_min": 40}
+      ],
+      "employees": [
+        {"employee_id": 69, "display_name": "Βαρβάρα Μ.", "service_ids": [36, 37, 39],
+          "working_hours": [{"weekdays": [1, 2, 4, 5], "opens_at": "09:30", "closes_at": "14:00"}, {"weekdays": [1, 2, 4, 5], "opens_at": "17:00", "closes_at": "20:30"}, {"weekdays": [3, 6], "opens_at": "09:30", "closes_at": "15:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 36, "business_id": 29, "category": "HAIR_REMOVAL", "name": "Βελούδινη", "area": "Ανθούπολη", "address": "Ανθούπολη, Πάτρα",
+      "latitude": 38.229, "longitude": 21.735,
+      "photos": ["striped_towels"],
+      "payment_policy": "PERCENT", "deposit_pct": 15, "phone_bookings_pct": 30,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"},
+        {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 37, "price_cents": 900, "duration_min": 20},
+        {"service_id": 38, "price_cents": 1300, "duration_min": 25},
+        {"service_id": 39, "price_cents": 2100, "duration_min": 45},
+        {"service_id": 40, "price_cents": 1500, "duration_min": 25}
+      ],
+      "employees": [
+        {"employee_id": 70, "display_name": "Σταυρούλα Ν.", "service_ids": [37, 38, 39, 40],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []},
+        {"employee_id": 71, "display_name": "Μάγδα Τ.", "service_ids": [37, 39],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": [{"special_date": "2026-12-28", "is_closed": true}, {"special_date": "2026-12-29", "is_closed": true}, {"special_date": "2026-12-30", "is_closed": true}, {"special_date": "2026-12-31", "is_closed": true}, {"special_date": "2027-01-01", "is_closed": true}, {"special_date": "2027-01-02", "is_closed": true}]}
+      ]
+    },
+    {
+      "branch_id": 37, "business_id": 30, "category": "MAKEUP", "name": "Πούδρα & Πινέλο", "area": "Αγίου Ανδρέου", "address": "Αγίου Ανδρέου, Πάτρα",
+      "latitude": 38.2437, "longitude": 21.729,
+      "photos": ["makeup_flat_lay", "eyeshadow_palette", "lipsticks"],
+      "payment_policy": "PERCENT", "deposit_pct": 30, "phone_bookings_pct": 75,
+      "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "11:00", "closes_at": "20:00"}],
+      "special_hours": [{"special_date": "2026-12-31", "is_closed": false, "opens_at": "10:00", "closes_at": "21:00"},
+        {"special_date": "2027-02-28", "is_closed": false, "opens_at": "10:00", "closes_at": "18:00"},
+        {"special_date": "2027-03-07", "is_closed": false, "opens_at": "10:00", "closes_at": "18:00"},
+        {"special_date": "2027-03-13", "is_closed": false, "opens_at": "09:00", "closes_at": "22:00"},
+        {"special_date": "2027-03-14", "is_closed": false, "opens_at": "08:00", "closes_at": "20:00"}],
+      "services": [
+        {"service_id": 42, "price_cents": 2800, "duration_min": 40},
+        {"service_id": 43, "price_cents": 3900, "duration_min": 65},
+        {"service_id": 45, "price_cents": 4500, "duration_min": 80},
+        {"service_id": 46, "price_cents": 3200, "duration_min": 40}
+      ],
+      "employees": [
+        {"employee_id": 72, "display_name": "Φαίδρα Λ.", "service_ids": [42, 43, 45, 46],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "11:00", "closes_at": "20:00"}],
+          "special_hours": []},
+        {"employee_id": 73, "display_name": "Ιωσηφίνα Κ.", "service_ids": [42, 43, 46],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "11:00", "closes_at": "20:00"}],
+          "special_hours": []},
+        {"employee_id": 74, "display_name": "Άρτεμις Β.", "service_ids": [43, 46],
+          "working_hours": [{"weekdays": [5, 6], "opens_at": "13:00", "closes_at": "20:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 38, "business_id": 31, "category": "MAKEUP", "name": "Λευκή Κορδέλα Bridal", "area": "Καστελλόκαμπος", "address": "Καστελλόκαμπος, Πάτρα",
+      "latitude": 38.289, "longitude": 21.772,
+      "photos": ["white_brushes", "makeup_brushes"],
+      "payment_policy": "FULL", "deposit_cents": 0, "phone_bookings_pct": 40,
+      "working_hours": [{"weekdays": [3, 4, 5], "opens_at": "11:00", "closes_at": "19:00"},
+        {"weekdays": [6], "opens_at": "08:00", "closes_at": "19:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 7, "price_cents": 1500, "duration_min": 30},
+        {"service_id": 20, "price_cents": 9000, "duration_min": 85},
+        {"service_id": 43, "price_cents": 3700, "duration_min": 65},
+        {"service_id": 44, "price_cents": 9400, "duration_min": 85}
+      ],
+      "employees": [
+        {"employee_id": 75, "display_name": "Μελίνα Σ.", "service_ids": [43, 44],
+          "working_hours": [{"weekdays": [3, 4, 5], "opens_at": "11:00", "closes_at": "19:00"}, {"weekdays": [6], "opens_at": "08:00", "closes_at": "19:00"}],
+          "special_hours": []},
+        {"employee_id": 76, "display_name": "Κορίνα Δ.", "service_ids": [7, 20],
+          "working_hours": [{"weekdays": [3, 4, 5], "opens_at": "11:00", "closes_at": "19:00"}, {"weekdays": [6], "opens_at": "08:00", "closes_at": "19:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 39, "business_id": 32, "category": "MASSAGE", "name": "Βαθιά Ανάσα Κέντρο", "area": "Αράτου", "address": "Αράτου, Πάτρα",
+      "latitude": 38.2485, "longitude": 21.74,
+      "photos": ["massage_room", "back_massage"],
+      "payment_policy": "PERCENT", "deposit_pct": 20, "phone_bookings_pct": 55,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "21:00"},
+        {"weekdays": [6], "opens_at": "10:00", "closes_at": "18:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 47, "price_cents": 4000, "duration_min": 55},
+        {"service_id": 48, "price_cents": 4400, "duration_min": 65},
+        {"service_id": 49, "price_cents": 2800, "duration_min": 30},
+        {"service_id": 50, "price_cents": 5100, "duration_min": 75}
+      ],
+      "employees": [
+        {"employee_id": 77, "display_name": "Μάρκος Λ.", "service_ids": [47, 48, 49],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "21:00"}, {"weekdays": [6], "opens_at": "10:00", "closes_at": "18:00"}],
+          "special_hours": []},
+        {"employee_id": 78, "display_name": "Ουρανία Π.", "service_ids": [47, 49, 50],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "10:00", "closes_at": "15:30"}],
+          "special_hours": []},
+        {"employee_id": 79, "display_name": "Ηρώ Μ.", "service_ids": [47, 48, 49, 50],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5], "opens_at": "13:30", "closes_at": "21:00"}, {"weekdays": [6], "opens_at": "13:30", "closes_at": "18:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 40, "business_id": 32, "category": "MASSAGE", "name": "Βαθιά Ανάσα Ρίο", "area": "Ρίο", "address": "Ρίο, Πάτρα",
+      "latitude": 38.2995, "longitude": 21.787,
+      "photos": ["garden_beds", "physio_room"],
+      "payment_policy": "PERCENT", "deposit_pct": 20, "phone_bookings_pct": 35,
+      "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"},
+        {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 47, "price_cents": 3500, "duration_min": 55},
+        {"service_id": 49, "price_cents": 2400, "duration_min": 30},
+        {"service_id": 51, "price_cents": 3200, "duration_min": 50}
+      ],
+      "employees": [
+        {"employee_id": 80, "display_name": "Κλειώ Θ.", "service_ids": [47, 49, 51],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+          "special_hours": []},
+        {"employee_id": 81, "display_name": "Άγγελος Κ.", "service_ids": [47, 49],
+          "working_hours": [{"weekdays": [2, 3, 4, 5], "opens_at": "10:00", "closes_at": "20:00"}, {"weekdays": [6], "opens_at": "10:00", "closes_at": "17:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 41, "business_id": 33, "category": "MASSAGE", "name": "Αλμύρα Spa", "area": "Ακτή Δυμαίων", "address": "Ακτή Δυμαίων, Πάτρα",
+      "latitude": 38.234, "longitude": 21.723,
+      "photos": ["spa_pool", "jacuzzi", "hot_tub"],
+      "payment_policy": "PERCENT", "deposit_pct": 25, "phone_bookings_pct": 50,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "21:00"},
+        {"weekdays": [7], "opens_at": "11:00", "closes_at": "19:00"}],
+      "special_hours": [{"special_date": "2026-12-26", "is_closed": false, "opens_at": "12:00", "closes_at": "19:00"},
+        {"special_date": "2026-12-31", "is_closed": false, "opens_at": "10:00", "closes_at": "18:00"},
+        {"special_date": "2027-01-06", "is_closed": false, "opens_at": "12:00", "closes_at": "19:00"}],
+      "services": [
+        {"service_id": 47, "price_cents": 4200, "duration_min": 55},
+        {"service_id": 50, "price_cents": 5600, "duration_min": 80},
+        {"service_id": 51, "price_cents": 3900, "duration_min": 50},
+        {"service_id": 52, "price_cents": 3000, "duration_min": 55}
+      ],
+      "employees": [
+        {"employee_id": 82, "display_name": "Σεμίνα Γ.", "service_ids": [47, 50, 51],
+          "working_hours": [{"weekdays": [3, 4, 5, 6], "opens_at": "10:00", "closes_at": "21:00"}, {"weekdays": [7], "opens_at": "11:00", "closes_at": "19:00"}],
+          "special_hours": []},
+        {"employee_id": 83, "display_name": "Ραφαέλα Τ.", "service_ids": [47, 51, 52],
+          "working_hours": [{"weekdays": [1, 2, 5, 6], "opens_at": "10:00", "closes_at": "21:00"}, {"weekdays": [7], "opens_at": "11:00", "closes_at": "19:00"}],
+          "special_hours": []},
+        {"employee_id": 84, "display_name": "Στράτος Μ.", "service_ids": [47, 50, 52],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 6], "opens_at": "10:00", "closes_at": "21:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 42, "business_id": 34, "category": "MASSAGE", "name": "Ζεστή Πέτρα Hammam", "area": "Ταμπάχανα", "address": "Ταμπάχανα, Πάτρα",
+      "latitude": 38.2375, "longitude": 21.739,
+      "photos": ["stone_bath", "sauna", "orange_towels"],
+      "payment_policy": "PERCENT", "deposit_pct": 20, "phone_bookings_pct": 45,
+      "working_hours": [{"weekdays": [3, 4, 5, 6, 7], "opens_at": "12:00", "closes_at": "21:00"}],
+      "special_hours": [{"special_date": "2026-12-31", "is_closed": false, "opens_at": "12:00", "closes_at": "18:00"}],
+      "services": [
+        {"service_id": 47, "price_cents": 3400, "duration_min": 50},
+        {"service_id": 51, "price_cents": 3400, "duration_min": 40},
+        {"service_id": 52, "price_cents": 2900, "duration_min": 55}
+      ],
+      "employees": [
+        {"employee_id": 85, "display_name": "Τατιάνα Β.", "service_ids": [47, 51, 52],
+          "working_hours": [{"weekdays": [3, 4, 5, 6, 7], "opens_at": "12:00", "closes_at": "21:00"}],
+          "special_hours": []},
+        {"employee_id": 86, "display_name": "Ζήσης Ρ.", "service_ids": [47, 52],
+          "working_hours": [{"weekdays": [3, 4, 5, 6, 7], "opens_at": "12:00", "closes_at": "21:00"}],
+          "special_hours": [{"special_date": "2027-01-13", "is_closed": true}, {"special_date": "2027-01-14", "is_closed": true}, {"special_date": "2027-01-15", "is_closed": true}, {"special_date": "2027-01-16", "is_closed": true}, {"special_date": "2027-01-17", "is_closed": true}]}
+      ]
+    },
+    {
+      "branch_id": 43, "business_id": 35, "category": "TATTOO", "name": "Μελανοδοχείο Tattoo", "area": "Σκαγιοπούλειο", "address": "Σκαγιοπούλειο, Πάτρα",
+      "latitude": 38.2385, "longitude": 21.744,
+      "photos": ["tattoo_blue_gloves", "tattoo_black_gloves", "tattoo_sketch"],
+      "payment_policy": "PERCENT", "deposit_pct": 30, "phone_bookings_pct": 90,
+      "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "13:00", "closes_at": "21:00"}],
+      "special_hours": [{"special_date": "2026-12-31", "is_closed": true},
+        {"special_date": "2027-01-02", "is_closed": true},
+        {"special_date": "2027-01-03", "is_closed": true},
+        {"special_date": "2027-01-04", "is_closed": true},
+        {"special_date": "2027-01-05", "is_closed": true},
+        {"special_date": "2027-01-06", "is_closed": true},
+        {"special_date": "2027-01-07", "is_closed": true},
+        {"special_date": "2027-01-08", "is_closed": true},
+        {"special_date": "2027-01-09", "is_closed": true}],
+      "services": [
+        {"service_id": 53, "price_cents": 6100, "duration_min": 60},
+        {"service_id": 54, "price_cents": 13300, "duration_min": 120}
+      ],
+      "employees": [
+        {"employee_id": 87, "display_name": "Άρης Σ.", "service_ids": [53, 54],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "13:00", "closes_at": "21:00"}],
+          "special_hours": []},
+        {"employee_id": 88, "display_name": "Λένα Κ.", "service_ids": [53, 54],
+          "working_hours": [{"weekdays": [3, 4, 5, 6], "opens_at": "14:00", "closes_at": "21:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 44, "business_id": 36, "category": "TATTOO", "name": "Ασημένια Τελεία Piercing", "area": "Κολοκοτρώνη", "address": "Κολοκοτρώνη, Πάτρα",
+      "latitude": 38.247, "longitude": 21.7335,
+      "photos": ["ear_stud", "ear_piercing"],
+      "payment_policy": "PERCENT", "deposit_pct": 20, "phone_bookings_pct": 30,
+      "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "12:00", "closes_at": "21:00"}],
+      "special_hours": [{"special_date": "2026-12-31", "is_closed": false, "opens_at": "12:00", "closes_at": "17:00"}],
+      "services": [
+        {"service_id": 55, "price_cents": 2000, "duration_min": 20},
+        {"service_id": 56, "price_cents": 2900, "duration_min": 25}
+      ],
+      "employees": [
+        {"employee_id": 89, "display_name": "Βέρα Ζ.", "service_ids": [55, 56],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "12:00", "closes_at": "21:00"}],
+          "special_hours": []},
+        {"employee_id": 90, "display_name": "Ντίνος Α.", "service_ids": [55, 56],
+          "working_hours": [{"weekdays": [2, 3, 4, 5, 6], "opens_at": "13:30", "closes_at": "21:00"}],
+          "special_hours": []}
+      ]
+    },
+    {
+      "branch_id": 45, "business_id": 37, "category": "FACE", "name": "Καινούρια Όψη", "area": "Κρύα Ιτεών", "address": "Κρύα Ιτεών, Πάτρα",
+      "latitude": 38.217, "longitude": 21.746,
+      "photos": ["lounge_green"],
+      "payment_policy": "PERCENT", "deposit_pct": 10, "phone_bookings_pct": 0,
+      "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"},
+        {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+      "special_hours": [],
+      "services": [
+        {"service_id": 11, "price_cents": 3300, "duration_min": 60},
+        {"service_id": 28, "price_cents": 3400, "duration_min": 45}
+      ],
+      "employees": [
+        {"employee_id": 91, "display_name": "Αιμιλία Ν.", "service_ids": [11, 28],
+          "working_hours": [{"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "10:00", "closes_at": "14:00"}, {"weekdays": [1, 2, 3, 4, 5, 6], "opens_at": "17:00", "closes_at": "20:30"}],
+          "special_hours": []}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+// Ο server της έκδοσης online. Τρέχει στον υπολογιστή, δίπλα στους emulators του Firebase.
+plugins {
+    id 'application'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+application {
+    mainClass = 'gr.care4all.server.ServerMain'
+    // Το Gradle περιμένει UTF-8. Στα Windows η Java θα έγραφε αλλιώς και τα ελληνικά θα χάνονταν.
+    applicationDefaultJvmArgs = ['-Dstdout.encoding=UTF-8']
+}
+
+tasks.named('run') {
+    // Οι θύρες του firebase.json. Χωρίς αυτές τις μεταβλητές ο server αρνείται να ξεκινήσει.
+    [FIREBASE_AUTH_EMULATOR_HOST: '127.0.0.1:9099', FIRESTORE_EMULATOR_HOST: '127.0.0.1:8080']
+            .each { name, address -> environment.putIfAbsent(name, address) }
+}
+
+dependencies {
+    implementation project(':core')
+    // Η βιβλιοθήκη του Firebase για servers. Έχει πλήρη πρόσβαση, σε αντίθεση με του κινητού.
+    implementation libs.firebase.admin
+    implementation libs.json
+    // Κλείνει τα δικά της μηνύματα καταγραφής, ώστε να φαίνονται μόνο τα δικά μας.
+    runtimeOnly libs.slf4j.nop
+
+    testImplementation testFixtures(project(':core'))
+    testImplementation libs.junit
+}

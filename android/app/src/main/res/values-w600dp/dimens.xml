@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Οθόνες πλάτους από 600dp: tablet και κινητό σε οριζόντια θέση. -->
+<resources>
+    <dimen name="screen_margin">72dp</dimen>
+    <integer name="category_columns">7</integer>
+    <integer name="time_columns">6</integer>
+    <integer name="employee_columns">3</integer>
+</resources>

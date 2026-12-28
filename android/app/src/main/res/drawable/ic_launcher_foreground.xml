@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Το σήμα μέσα στην ασφαλή περιοχή (66dp) του προσαρμοζόμενου εικονιδίου. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="1.1"
+        android:scaleY="1.1"
+        android:translateX="27.6"
+        android:translateY="25">
+        <path
+            android:pathData="M3,42L24,5L45,42"
+            android:strokeWidth="4.3"
+            android:strokeColor="@color/launcher_logo"
+            android:strokeLineCap="square"
+            android:strokeLineJoin="miter" />
+        <path
+            android:pathData="M28.5,22A9.9,9.9 0 1,0 28.5,37M29.5,25L21,34H41M29.5,25V39.5"
+            android:strokeWidth="2.8"
+            android:strokeColor="@color/launcher_logo"
+            android:strokeLineCap="square"
+            android:strokeLineJoin="miter" />
+    </group>
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Μικρός σκούρος κύκλος πίσω από το «Χ» μιας φωτογραφίας. Το κενό γύρω του ανήκει στην περιοχή αφής. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:inset="12dp">
+    <shape android:shape="oval">
+        <solid android:color="@color/photo_label_background" />
+    </shape>
+</inset>

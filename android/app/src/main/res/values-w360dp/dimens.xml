@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Οθόνες πλάτους από 360dp: τα περισσότερα κινητά. -->
+<resources>
+    <integer name="time_columns">4</integer>
+    <integer name="employee_columns">2</integer>
+</resources>

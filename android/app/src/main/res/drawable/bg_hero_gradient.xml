@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Σβήνει τη φωτογραφία προς τα αριστερά. Στη μέση μένει σκούρο, ώστε να διαβάζεται ο τίτλος. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="0"
+        android:centerColor="@color/hero_background_soft"
+        android:centerX="0.4"
+        android:endColor="@android:color/transparent"
+        android:startColor="@color/hero_background" />
+</shape>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Η οθόνη που βρίσκεται από κάτω μένει ακίνητη όσο σβήνει ή εμφανίζεται η άλλη. -->
+<alpha xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="@integer/same_level_duration"
+    android:fromAlpha="1"
+    android:toAlpha="1" />

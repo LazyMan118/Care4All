@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- C05 Χρόνος και φίλτρα -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.filters.SearchFiltersActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.Care4All.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="@string/filters_title" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/screen_margin"
+            android:paddingBottom="@dimen/space_l">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/servicesCard"
+                style="@style/Widget.Care4All.Card.Soft"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/field_height"
+                    android:paddingHorizontal="@dimen/space_m">
+
+                    <TextView
+                        android:id="@+id/servicesText"
+                        style="@style/Text.Care4All.Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:drawablePadding="@dimen/space_m"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/space_s"
+                        android:textColor="@color/primary"
+                        app:drawableStartCompat="@drawable/ic_scissors"
+                        app:drawableTint="@color/primary"
+                        tools:text="Κούρεμα και γένια" />
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_small"
+                        android:layout_height="@dimen/icon_small"
+                        android:contentDescription="@string/filters_edit_services"
+                        android:src="@drawable/ic_pencil"
+                        app:tint="@color/primary" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Μήνας (ανοίγει το ημερολόγιο) και βέλη για τις ημέρες -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/monthText"
+                    style="@style/Text.Care4All.Heading"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/selectableItemBackground"
+                    android:drawablePadding="@dimen/space_s"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/touch_target"
+                    app:drawableEndCompat="@drawable/ic_calendar"
+                    app:drawableTint="@color/primary"
+                    tools:text="Δεκέμβριος 2026" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/previousDaysButton"
+                    style="@style/Widget.Material3.Button.IconButton"
+                    android:layout_width="@dimen/touch_target"
+                    android:layout_height="@dimen/touch_target"
+                    android:contentDescription="@string/filters_previous_days"
+                    app:icon="@drawable/ic_chevron_left" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/nextDaysButton"
+                    style="@style/Widget.Material3.Button.IconButton"
+                    android:layout_width="@dimen/touch_target"
+                    android:layout_height="@dimen/touch_target"
+                    android:contentDescription="@string/filters_next_days"
+                    app:icon="@drawable/ic_chevron_right" />
+            </LinearLayout>
+
+            <!-- Αρνητικό περιθώριο: αντισταθμίζει το κενό που έχει κάθε ημέρα στα πλάγια. -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/daysList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="-4dp"
+                android:nestedScrollingEnabled="false"
+                tools:itemCount="6"
+                tools:layoutManager="GridLayoutManager"
+                tools:listitem="@layout/item_day"
+                tools:spanCount="6" />
+
+            <TextView
+                style="@style/Text.Care4All.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xl"
+                android:text="@string/filters_time_range" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:baselineAligned="false">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/startTimeCard"
+                    style="@style/Widget.Care4All.Card"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_m"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="@dimen/corner_control">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="@dimen/field_height"
+                        android:paddingHorizontal="@dimen/space_m">
+
+                        <TextView
+                            style="@style/Text.Care4All.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/filters_from" />
+
+                        <TextView
+                            android:id="@+id/startTimeText"
+                            style="@style/Text.Care4All.ItemStrong"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            tools:text="17:00" />
+
+                        <ImageView
+                            android:layout_width="@dimen/icon_small"
+                            android:layout_height="@dimen/icon_small"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_clock"
+                            app:tint="@color/primary" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/endTimeCard"
+                    style="@style/Widget.Care4All.Card"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="0dp"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="@dimen/corner_control">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="@dimen/field_height"
+                        android:paddingHorizontal="@dimen/space_m">
+
+                        <TextView
+                            style="@style/Text.Care4All.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/filters_to" />
+
+                        <TextView
+                            android:id="@+id/endTimeText"
+                            style="@style/Text.Care4All.ItemStrong"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            tools:text="17:00" />
+
+                        <ImageView
+                            android:layout_width="@dimen/icon_small"
+                            android:layout_height="@dimen/icon_small"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_clock"
+                            app:tint="@color/primary" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <TextView
+                style="@style/Text.Care4All.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s"
+                android:text="@string/filters_time_help" />
+
+            <TextView
+                style="@style/Text.Care4All.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xl"
+                android:text="@string/filters_area" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/areaCard"
+                style="@style/Widget.Care4All.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                app:cardCornerRadius="@dimen/corner_control">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/field_height"
+                    android:paddingHorizontal="@dimen/space_l"
+                    android:paddingVertical="@dimen/space_s">
+
+                    <TextView
+                        android:id="@+id/areaText"
+                        style="@style/Text.Care4All.Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/space_m"
+                        android:layout_weight="1"
+                        android:drawablePadding="@dimen/space_m"
+                        android:gravity="center_vertical"
+                        app:drawableStartCompat="@drawable/ic_map_pin"
+                        app:drawableTint="@color/primary"
+                        tools:text="@string/origin_default" />
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_medium"
+                        android:layout_height="@dimen/icon_medium"
+                        android:contentDescription="@string/filters_change_area"
+                        android:src="@drawable/ic_my_location"
+                        app:tint="@color/primary" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l">
+
+                <TextView
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/filters_radius" />
+
+                <TextView
+                    android:id="@+id/radiusText"
+                    style="@style/Text.Care4All.ItemStrong"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/primary"
+                    tools:text="3 km" />
+            </LinearLayout>
+
+            <com.google.android.material.slider.Slider
+                android:id="@+id/radiusSlider"
+                style="@style/Widget.Care4All.Slider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/filters_radius"
+                android:stepSize="1"
+                android:valueFrom="0"
+                android:valueTo="10"
+                app:labelBehavior="gone" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l">
+
+                <TextView
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/filters_max_cost" />
+
+                <TextView
+                    android:id="@+id/costText"
+                    style="@style/Text.Care4All.ItemStrong"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/primary"
+                    tools:text="25 €" />
+            </LinearLayout>
+
+            <com.google.android.material.slider.Slider
+                android:id="@+id/costSlider"
+                style="@style/Widget.Care4All.Slider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/filters_max_cost"
+                android:stepSize="1"
+                android:valueFrom="0"
+                android:valueTo="50"
+                app:labelBehavior="gone" />
+
+            <TextView
+                android:id="@+id/pricesText"
+                style="@style/Text.Care4All.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Τιμές στην Πάτρα: 15,50 € – 24 €" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.divider.MaterialDivider
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/surface"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/screen_margin"
+        android:paddingVertical="@dimen/space_m">
+
+        <TextView
+            android:id="@+id/errorText"
+            style="@style/Text.Care4All.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_s"
+            android:accessibilityLiveRegion="polite"
+            android:textColor="@color/error"
+            android:visibility="gone"
+            tools:text="@string/error_time_range"
+            tools:visibility="visible" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/showResultsButton"
+            style="@style/Widget.Care4All.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/filters_show_results"
+            app:icon="@drawable/ic_arrow_right"
+            app:iconGravity="end" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Μία αξιολόγηση στη σελίδα του καταστήματος. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.google.android.material.divider.MaterialDivider
+        android:id="@+id/reviewDivider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/space_l"
+        android:layout_marginTop="@dimen/space_m">
+
+        <TextView
+            android:id="@+id/authorText"
+            style="@style/Text.Care4All.BodyStrong"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/space_s"
+            android:layout_weight="1"
+            tools:text="Κατερίνα Α." />
+
+        <TextView
+            android:id="@+id/dateText"
+            style="@style/Text.Care4All.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="12 Δεκ 2026" />
+    </LinearLayout>
+
+    <RatingBar
+        android:id="@+id/ratingBar"
+        style="@style/Widget.Care4All.RatingBar"
+        android:layout_width="@dimen/rating_row_width"
+        android:layout_height="@dimen/rating_row_height"
+        android:layout_marginHorizontal="@dimen/space_l"
+        android:layout_marginTop="@dimen/space_xs"
+        android:layout_marginBottom="@dimen/space_m"
+        android:isIndicator="true"
+        tools:rating="5" />
+
+    <TextView
+        android:id="@+id/commentText"
+        style="@style/Text.Care4All.Body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/space_l"
+        android:layout_marginBottom="@dimen/space_m"
+        tools:text="Στην ώρα τους και πολύ προσεγμένη δουλειά." />
+</LinearLayout>

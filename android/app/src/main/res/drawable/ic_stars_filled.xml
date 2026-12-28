@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Πέντε γεμάτα αστέρια στη σειρά, για το RatingBar. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="40dp"
+    android:viewportWidth="240"
+    android:viewportHeight="48"
+    android:tint="@color/primary">
+    <group
+        android:scaleX="1.25"
+        android:scaleY="1.25"
+        android:translateX="9"
+        android:translateY="9">
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="@string/path_star"
+            android:strokeWidth="1.75"
+            android:strokeColor="@android:color/white"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <group
+        android:scaleX="1.25"
+        android:scaleY="1.25"
+        android:translateX="57"
+        android:translateY="9">
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="@string/path_star"
+            android:strokeWidth="1.75"
+            android:strokeColor="@android:color/white"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <group
+        android:scaleX="1.25"
+        android:scaleY="1.25"
+        android:translateX="105"
+        android:translateY="9">
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="@string/path_star"
+            android:strokeWidth="1.75"
+            android:strokeColor="@android:color/white"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <group
+        android:scaleX="1.25"
+        android:scaleY="1.25"
+        android:translateX="153"
+        android:translateY="9">
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="@string/path_star"
+            android:strokeWidth="1.75"
+            android:strokeColor="@android:color/white"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <group
+        android:scaleX="1.25"
+        android:scaleY="1.25"
+        android:translateX="201"
+        android:translateY="9">
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="@string/path_star"
+            android:strokeWidth="1.75"
+            android:strokeColor="@android:color/white"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

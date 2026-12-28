@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Οι αποστάσεις προέρχονται από τα πλαίσια 360 x 800 του Figma. -->
+<resources>
+    <!-- Περιθώριο αριστερά και δεξιά κάθε οθόνης. Μεγαλώνει στο values-w600dp. -->
+    <dimen name="screen_margin">16dp</dimen>
+
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_m">12dp</dimen>
+    <dimen name="space_l">16dp</dimen>
+    <dimen name="space_xl">24dp</dimen>
+
+    <dimen name="corner_card">16dp</dimen>
+    <dimen name="corner_control">12dp</dimen>
+    <dimen name="corner_photo">12dp</dimen>
+    <dimen name="corner_sheet">24dp</dimen>
+    <dimen name="stroke">1dp</dimen>
+
+    <dimen name="button_height">50dp</dimen>
+    <dimen name="field_height">48dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="icon_small">18dp</dimen>
+    <dimen name="icon_medium">22dp</dimen>
+    <dimen name="icon_circle">40dp</dimen>
+
+    <dimen name="hero_height">164dp</dimen>
+    <dimen name="nearby_card_width">158dp</dimen>
+    <dimen name="nearby_photo_height">88dp</dimen>
+    <dimen name="result_photo_size">96dp</dimen>
+    <dimen name="day_cell_height">66dp</dimen>
+    <dimen name="branch_photo_height">230dp</dimen>
+    <dimen name="ticket_photo_height">88dp</dimen>
+    <dimen name="sign_in_photo_height">176dp</dimen>
+    <dimen name="summary_photo_size">56dp</dimen>
+    <dimen name="initials_size">36dp</dimen>
+    <dimen name="review_shop_size">84dp</dimen>
+    <!-- Τρεις φωτογραφίες και τα κενά τους χωρούν ακριβώς σε οθόνη 320dp. -->
+    <dimen name="review_photo_size">88dp</dimen>
+    <!-- Πέντε αστέρια των 48dp στη φόρμα, των 28dp στην κράτηση και των 16dp στο κατάστημα. -->
+    <dimen name="rating_width">240dp</dimen>
+    <dimen name="rating_height">48dp</dimen>
+    <dimen name="rating_small_width">140dp</dimen>
+    <dimen name="rating_small_height">28dp</dimen>
+    <dimen name="rating_row_width">80dp</dimen>
+    <dimen name="rating_row_height">16dp</dimen>
+    <!-- Κενό γύρω από τις ετικέτες του χάρτη όταν χωρά όλα τα καταστήματα. -->
+    <dimen name="map_border">40dp</dimen>
+    <!-- Η κάρτα της C07 καλύπτει το κάτω άκρο του χάρτη. Σε οριζόντια οθόνη βρίσκεται δίπλα. -->
+    <dimen name="map_bottom_space">24dp</dimen>
+    <dimen name="slider_track">5dp</dimen>
+    <dimen name="slider_thumb">16dp</dimen>
+
+    <!-- Κενό στο τέλος μιας λίστας, για να μην κρύβει το αιωρούμενο κουμπί την τελευταία κάρτα. -->
+    <dimen name="list_space_for_fab">88dp</dimen>
+
+    <!-- Αλλάζει στο values-h600dp. Σε χαμηλή οθόνη ο χάρτης αφήνει έξω ό,τι δεν είναι απαραίτητο. -->
+    <bool name="tall_screen">false</bool>
+
+    <!-- Χιλιοστά του δευτερολέπτου για το σβήσιμο ανάμεσα σε οθόνες του ίδιου επιπέδου. -->
+    <integer name="same_level_duration">180</integer>
+
+    <!-- Σε οριζόντια οθόνη η κάτω πλοήγηση χαμηλώνει και το όνομα πάει δίπλα στο εικονίδιο. -->
+    <dimen name="bottom_navigation_height">80dp</dimen>
+    <integer name="bottom_navigation_icon_gravity">0</integer> <!-- top -->
+    <integer name="bottom_navigation_item_gravity">49</integer> <!-- top_center -->
+
+    <!-- Πόσες κατηγορίες φαίνονται μαζί στην αρχική. -->
+    <integer name="category_columns">4</integer>
+
+    <!-- Πόσες στήλες χωρούν στα πλέγματα της C09. Αλλάζουν ανάλογα με το πλάτος της οθόνης. -->
+    <integer name="time_columns">3</integer>
+    <integer name="employee_columns">1</integer>
+
+    <!-- Επιλογές για την προεπιλεγμένη ακτίνα αναζήτησης, σε χιλιόμετρα. -->
+    <integer-array name="radius_options_km">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>5</item>
+        <item>8</item>
+        <item>10</item>
+    </integer-array>
+
+    <!-- Μεγέθη κειμένου. Σε sp, άρα μεγαλώνουν με τη ρύθμιση του χρήστη για τα γράμματα. -->
+    <dimen name="text_hero">26sp</dimen>
+    <dimen name="text_large">22sp</dimen>
+    <dimen name="text_title">20sp</dimen>
+    <dimen name="text_section">17sp</dimen>
+    <dimen name="text_item">16sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">13sp</dimen>
+</resources>

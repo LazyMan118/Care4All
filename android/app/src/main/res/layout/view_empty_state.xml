@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Κενή λίστα: εικονίδιο, εξήγηση και μία χρήσιμη ενέργεια. -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/screen_margin"
+        android:paddingVertical="@dimen/space_xl">
+
+        <ImageView
+            android:id="@+id/emptyIcon"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_icon_circle"
+            android:importantForAccessibility="no"
+            android:padding="@dimen/space_l"
+            app:tint="@color/primary"
+            tools:src="@drawable/ic_calendar" />
+
+        <TextView
+            android:id="@+id/emptyTitle"
+            style="@style/Text.Care4All.Heading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_l"
+            android:gravity="center"
+            tools:text="@string/bookings_empty_upcoming" />
+
+        <TextView
+            android:id="@+id/emptyMessage"
+            style="@style/Text.Care4All.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:gravity="center"
+            android:textColor="@color/text_secondary"
+            tools:text="@string/bookings_empty_upcoming_message" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/emptyButton"
+            style="@style/Widget.Care4All.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xl"
+            tools:text="@string/action_search_services" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

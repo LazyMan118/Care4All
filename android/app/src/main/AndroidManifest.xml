@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Χάρτης και αναζήτηση διεύθυνσης. Δίνονται αυτόματα, χωρίς ερώτηση στον χρήστη. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Ζητούνται μόνο όταν ο χρήστης πατήσει «Η θέση μου». Χωρίς αυτές ψάχνει γύρω από την πλατεία. -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+
+    <!-- Από το Android 13 ζητείται από τον χρήστη. Αν την αρνηθεί, απλώς δεν βλέπει ειδοποιήσεις. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Τη φωτογραφία τη βγάζει η εφαρμογή της κάμερας, άρα δεν ζητάμε άδεια. Λειτουργούμε και χωρίς κάμερα. -->
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+
+    <application
+        android:name=".Care4AllApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_label"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Care4All"
+        tools:targetApi="31">
+
+        <!-- C01. Το intent-filter MAIN/LAUNCHER ορίζει ποια Activity ανοίγει από το εικονίδιο. -->
+        <activity
+            android:name=".ui.home.HomeActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Ενιαία αναζήτηση, από τη C01. Το stateVisible ανοίγει αμέσως το πληκτρολόγιο. -->
+        <activity
+            android:name=".ui.search.SearchActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
+
+        <!-- Όλα τα καταστήματα, από τη C01 και τη C07 -->
+        <activity
+            android:name=".ui.branches.BranchListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Care4All.SameLevel" />
+
+        <!-- C04 -->
+        <activity
+            android:name=".ui.services.ServiceSelectionActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- C05 -->
+        <activity
+            android:name=".ui.filters.SearchFiltersActivity"
+            android:exported="false" />
+
+        <!-- C06 -->
+        <activity
+            android:name=".ui.results.SearchResultsActivity"
+            android:exported="false" />
+
+        <!-- C07 -->
+        <activity
+            android:name=".ui.map.MapActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Care4All.SameLevel" />
+
+        <!-- Σημείο αναζήτησης, από τη C05, τη C07 και τον κατάλογο καταστημάτων -->
+        <activity
+            android:name=".ui.area.AreaActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- C08 -->
+        <activity
+            android:name=".ui.branch.BranchActivity"
+            android:exported="false" />
+
+        <!-- C09, και για την αλλαγή ώρας μιας κράτησης -->
+        <activity
+            android:name=".ui.time.TimeSelectionActivity"
+            android:exported="false" />
+
+        <!-- C10 -->
+        <activity
+            android:name=".ui.checkout.CheckoutActivity"
+            android:exported="false" />
+
+        <!-- C11 -->
+        <activity
+            android:name=".ui.bookings.BookingConfirmationActivity"
+            android:exported="false" />
+
+        <!-- C12 -->
+        <activity
+            android:name=".ui.bookings.BookingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Care4All.SameLevel" />
+
+        <!-- C26 -->
+        <activity
+            android:name=".ui.bookings.BookingDetailsActivity"
+            android:exported="false" />
+
+        <!-- C15 -->
+        <activity
+            android:name=".ui.bookings.ReviewActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- C13 -->
+        <activity
+            android:name=".ui.favorites.FavoritesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Care4All.SameLevel" />
+
+        <!-- C17 -->
+        <activity
+            android:name=".ui.profile.ProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Care4All.SameLevel" />
+
+        <!-- Οι δημιουργοί των φωτογραφιών, από τη C17 -->
+        <activity
+            android:name=".ui.credits.CreditsActivity"
+            android:exported="false" />
+
+        <!-- C02 -->
+        <activity
+            android:name=".ui.account.SignInActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- C03 -->
+        <activity
+            android:name=".ui.account.SignUpActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Επεξεργασία προφίλ και αλλαγή κωδικού, από τη C17 -->
+        <activity
+            android:name=".ui.account.EditProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.account.ChangePasswordActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- B02 -->
+        <activity
+            android:name=".ui.business.BusinessCalendarActivity"
+            android:exported="false" />
+
+        <!-- B03 -->
+        <activity
+            android:name=".ui.business.BusinessBookingActivity"
+            android:exported="false" />
+
+        <!-- Δίνει στην κάμερα πρόσβαση μόνο στο αρχείο όπου θα γράψει τη φωτογραφία. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/shared_files" />
+        </provider>
+    </application>
+
+</manifest>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Κάρτα που οδηγεί σε άλλη οθόνη: εικονίδιο, τίτλος, μία γραμμή και βέλος. Τη γεμίζει η LinkCard. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Care4All.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_s">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:padding="@dimen/space_m">
+
+        <ImageView
+            android:id="@+id/linkIcon"
+            android:layout_width="@dimen/icon_circle"
+            android:layout_height="@dimen/icon_circle"
+            android:background="@drawable/bg_icon_circle"
+            android:importantForAccessibility="no"
+            android:padding="9dp"
+            app:tint="@color/primary"
+            tools:src="@drawable/ic_beard" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/space_m"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/linkTitle"
+                style="@style/Text.Care4All.BodyStrong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="@string/home_quick_search_title" />
+
+            <TextView
+                android:id="@+id/linkSubtitle"
+                style="@style/Text.Care4All.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="@string/home_quick_search_subtitle" />
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="@dimen/icon_medium"
+            android:layout_height="@dimen/icon_medium"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_chevron_right"
+            app:tint="@color/primary" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

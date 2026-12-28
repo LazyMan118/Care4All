@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Το επιλεγμένο κατάστημα της C07 ή μήνυμα όταν δεν υπάρχει κανένα -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/space_l"
+    android:paddingTop="@dimen/space_l">
+
+    <include
+        android:id="@+id/branchCard"
+        layout="@layout/item_result" />
+
+    <LinearLayout
+        android:id="@+id/emptyState"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/space_l"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/emptyTitle"
+            style="@style/Text.Care4All.Section"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="@string/empty_title" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/changeFiltersButton"
+            style="@style/Widget.Care4All.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_m"
+            tools:text="@string/action_change_filters" />
+    </LinearLayout>
+</LinearLayout>

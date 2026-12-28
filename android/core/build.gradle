@@ -1,0 +1,21 @@
+// Απλή Java, χωρίς τίποτα από το Android: τα μοντέλα και οι κανόνες της εφαρμογής.
+plugins {
+    id 'java-library'
+    // Βοηθητικές κλάσεις δοκιμών (src/testFixtures) που χρησιμοποιούν και τα tests των άλλων modules.
+    id 'java-test-fixtures'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    // Το Android 8 δεν έχει τις μεθόδους που προστέθηκαν μετά τη Java 8. Έτσι, αν γράψουμε κάποια
+    // από αυτές, μας σταματά ο compiler και όχι ένα παλιό κινητό.
+    options.release = 8
+    options.compilerArgs << '-Xlint:-options'
+}
+
+dependencies {
+    // Το JSON υπάρχει ήδη μέσα στο Android, άρα εδώ χρειάζεται μόνο για τη μεταγλώττιση.
+    compileOnly libs.json
+    testImplementation libs.json
+    testImplementation libs.junit
+}

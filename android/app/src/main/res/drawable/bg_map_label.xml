@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Στρογγυλεμένο ορθογώνιο με μύτη προς τα κάτω. Η μύτη είναι ένα τετράγωνο γυρισμένο κατά 45
+    μοίρες: πρώτα το περίγραμμά της, μετά το ορθογώνιο και τέλος, λίγο μικρότερο, το εσωτερικό της.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:width="12dp"
+        android:height="12dp"
+        android:bottom="3dp"
+        android:gravity="bottom|center_horizontal">
+        <rotate
+            android:fromDegrees="45"
+            android:toDegrees="45">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/choice_card_stroke" />
+            </shape>
+        </rotate>
+    </item>
+    <item android:bottom="8dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/choice_background" />
+            <corners android:radius="@dimen/corner_control" />
+            <stroke
+                android:width="@dimen/stroke"
+                android:color="@color/choice_card_stroke" />
+        </shape>
+    </item>
+    <item
+        android:width="10.6dp"
+        android:height="10.6dp"
+        android:bottom="3.7dp"
+        android:gravity="bottom|center_horizontal">
+        <rotate
+            android:fromDegrees="45"
+            android:toDegrees="45">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/choice_background" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

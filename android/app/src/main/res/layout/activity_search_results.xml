@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- C06 Αποτελέσματα -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.results.SearchResultsActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.Care4All.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:menu="@menu/menu_results"
+        app:title="@string/results_title" />
+
+    <include
+        android:id="@+id/syncBanner"
+        layout="@layout/view_sync_banner" />
+
+    <include
+        android:id="@+id/viewToggle"
+        layout="@layout/view_list_map_toggle" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/screen_margin"
+            android:paddingBottom="@dimen/space_l">
+
+            <!-- Σύνοψη της αναζήτησης -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/servicesText"
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_s"
+                    android:layout_weight="1"
+                    android:drawablePadding="@dimen/space_s"
+                    android:gravity="center_vertical"
+                    app:drawableStartCompat="@drawable/ic_scissors"
+                    app:drawableTint="@color/text_primary"
+                    tools:text="Κούρεμα και γένια" />
+
+                <TextView
+                    android:id="@+id/limitsText"
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/primary"
+                    tools:text="έως 25 € · 3 km" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/whenText"
+                style="@style/Text.Care4All.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:drawablePadding="@dimen/space_s"
+                android:gravity="center_vertical"
+                android:textColor="@color/text_secondary"
+                app:drawableStartCompat="@drawable/ic_calendar"
+                app:drawableTint="@color/text_secondary"
+                tools:text="Τρίτη 29 Δεκ · 17:00 – 19:00" />
+
+            <!-- Μόνο όταν η απόσταση δεν μετρά από την Πλατεία Γεωργίου -->
+            <TextView
+                android:id="@+id/originText"
+                style="@style/Text.Care4All.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:drawablePadding="@dimen/space_s"
+                android:gravity="center_vertical"
+                android:textColor="@color/text_secondary"
+                android:visibility="gone"
+                app:drawableStartCompat="@drawable/ic_map_pin"
+                app:drawableTint="@color/text_secondary"
+                tools:text="Μαιζώνος 87" />
+
+            <!-- Το Flow βάζει την ταξινόμηση στην επόμενη γραμμή όταν δεν χωρά (μεγάλα γράμματα). -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:minHeight="@dimen/touch_target">
+
+                <androidx.constraintlayout.helper.widget.Flow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:constraint_referenced_ids="countText,sortButton"
+                    app:flow_firstHorizontalBias="0"
+                    app:flow_firstHorizontalStyle="spread_inside"
+                    app:flow_horizontalBias="0"
+                    app:flow_horizontalStyle="packed"
+                    app:flow_wrapMode="chain"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/countText"
+                    style="@style/Text.Care4All.Heading"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="2 από 5 διαθέσιμα" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/sortButton"
+                    style="@style/Widget.Material3.Button.TextButton.Icon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="0dp"
+                    app:icon="@drawable/ic_arrow_up_down"
+                    app:iconSize="@dimen/icon_small"
+                    tools:text="@string/sort_price" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <LinearLayout
+                android:id="@+id/resultsContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/resultsList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    tools:itemCount="2"
+                    tools:listitem="@layout/item_result" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/otherTimeCard"
+                    style="@style/Widget.Care4All.Card.Soft"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:padding="@dimen/space_l">
+
+                        <ImageView
+                            android:layout_width="@dimen/icon_medium"
+                            android:layout_height="@dimen/icon_medium"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_calendar_search"
+                            app:tint="@color/primary" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/space_m"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Text.Care4All.Body"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="@string/results_other_time" />
+
+                            <TextView
+                                style="@style/Text.Care4All.Body"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="@string/action_change_filters"
+                                android:textColor="@color/primary" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="@dimen/icon_small"
+                            android:layout_height="@dimen/icon_small"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_chevron_right"
+                            app:tint="@color/primary" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- Κατάσταση χωρίς αποτελέσματα -->
+            <LinearLayout
+                android:id="@+id/emptyState"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingVertical="@dimen/space_xl"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:background="@drawable/bg_icon_circle"
+                    android:importantForAccessibility="no"
+                    android:padding="@dimen/space_l"
+                    android:src="@drawable/ic_search_empty"
+                    app:tint="@color/primary" />
+
+                <TextView
+                    style="@style/Text.Care4All.Heading"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_l"
+                    android:text="@string/empty_title" />
+
+                <TextView
+                    android:id="@+id/emptyMessage"
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_s"
+                    android:gravity="center"
+                    android:textColor="@color/text_secondary"
+                    tools:text="@string/empty_no_candidates" />
+
+                <!-- Μία item_link_card για κάθε αλλαγή φίλτρου που φέρνει αποτελέσματα -->
+                <LinearLayout
+                    android:id="@+id/suggestionCards"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_l"
+                    android:orientation="vertical" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/emptyChangeFiltersButton"
+                    style="@style/Widget.Care4All.Button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_s"
+                    android:text="@string/action_change_filters" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.divider.MaterialDivider
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        style="@style/Widget.Care4All.BottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:menu="@menu/menu_bottom_navigation" />
+</LinearLayout>

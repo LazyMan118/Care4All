@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Το RatingBar κόβει το επάνω στρώμα στο πλάτος της βαθμολογίας: με 4 αστέρια φαίνονται τα 4/5 του. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@android:id/background"
+        android:drawable="@drawable/ic_stars_empty" />
+    <item android:id="@android:id/progress">
+        <clip
+            android:clipOrientation="horizontal"
+            android:drawable="@drawable/ic_stars_filled"
+            android:gravity="start" />
+    </item>
+</layer-list>

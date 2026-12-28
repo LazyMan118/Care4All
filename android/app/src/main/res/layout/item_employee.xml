@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ένας επαγγελματίας ή το «Χωρίς προτίμηση». Η επιλεγμένη κάρτα έχει state_selected. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Care4All.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/space_xs"
+    app:cardBackgroundColor="@color/choice_card_background"
+    app:strokeColor="@color/choice_card_stroke">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="56dp"
+        android:paddingVertical="@dimen/space_s"
+        android:paddingStart="@dimen/space_s"
+        android:paddingEnd="0dp">
+
+        <TextView
+            android:id="@+id/initialsText"
+            style="@style/Text.Care4All.Accent"
+            android:layout_width="@dimen/initials_size"
+            android:layout_height="@dimen/initials_size"
+            android:background="@drawable/bg_icon_circle"
+            android:gravity="center"
+            android:importantForAccessibility="no"
+            app:autoSizeMaxTextSize="@dimen/text_body"
+            app:autoSizeMinTextSize="8sp"
+            app:autoSizeTextType="uniform"
+            tools:text="ΝΚ" />
+
+        <ImageView
+            android:id="@+id/anyoneIcon"
+            android:layout_width="@dimen/initials_size"
+            android:layout_height="@dimen/initials_size"
+            android:background="@drawable/bg_icon_circle"
+            android:importantForAccessibility="no"
+            android:padding="@dimen/space_s"
+            android:src="@drawable/ic_users"
+            android:visibility="gone"
+            app:tint="@color/primary" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_s"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/employeeName"
+                style="@style/Text.Care4All.BodyStrong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="2"
+                tools:text="Νίκος Κ." />
+
+            <TextView
+                android:id="@+id/employeeDetail"
+                style="@style/Text.Care4All.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/time_any_employee_detail"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/employeeRadio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="false"
+            android:focusable="false"
+            android:importantForAccessibility="no"
+            android:minWidth="0dp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

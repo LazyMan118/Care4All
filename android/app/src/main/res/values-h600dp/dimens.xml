@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Οθόνες ύψους από 600dp: τα περισσότερα κινητά σε όρθια θέση. -->
+<resources>
+    <dimen name="map_border">56dp</dimen>
+    <bool name="tall_screen">true</bool>
+</resources>

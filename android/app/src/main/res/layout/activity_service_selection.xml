@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- C04 Επιλογή υπηρεσιών -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.services.ServiceSelectionActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.Care4All.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="@string/services_title" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- focusableInTouchMode: το πληκτρολόγιο δεν ανοίγει μόνο του με την οθόνη. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusableInTouchMode="true"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/screen_margin"
+            android:paddingTop="@dimen/space_s"
+            android:paddingBottom="@dimen/space_l">
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Care4All.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="@dimen/corner_control"
+                app:strokeColor="@color/field_outline">
+
+                <EditText
+                    android:id="@+id/searchInput"
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:autofillHints=""
+                    android:background="@android:color/transparent"
+                    android:cursorVisible="true"
+                    android:drawablePadding="@dimen/space_m"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:hint="@string/services_search_hint"
+                    android:imeOptions="actionDone"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:minHeight="@dimen/field_height"
+                    android:paddingHorizontal="@dimen/space_l"
+                    android:textColorHint="@color/text_secondary"
+                    app:drawableStartCompat="@drawable/ic_search"
+                    app:drawableTint="@color/primary" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Φαίνεται όσο το πεδίο είναι κενό. -->
+            <include
+                android:id="@+id/recentSection"
+                layout="@layout/view_recent_searches"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s" />
+
+            <include
+                android:id="@+id/categoryRow"
+                layout="@layout/view_category_chips"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s" />
+
+            <TextView
+                android:id="@+id/sectionTitle"
+                style="@style/Text.Care4All.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                tools:text="@string/services_barber" />
+
+            <TextView
+                style="@style/Text.Care4All.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:text="@string/services_explanation"
+                android:textColor="@color/text_secondary" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/servicesCard"
+                style="@style/Widget.Care4All.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/servicesList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    tools:itemCount="5"
+                    tools:listitem="@layout/item_service" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/noMatchText"
+                style="@style/Text.Care4All.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xl"
+                android:text="@string/services_no_match"
+                android:visibility="gone" />
+
+            <TextView
+                style="@style/Text.Care4All.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:drawablePadding="@dimen/space_s"
+                android:gravity="center_vertical"
+                android:text="@string/services_price_note"
+                android:textColor="@color/text_secondary"
+                app:drawableStartCompat="@drawable/ic_info"
+                app:drawableTint="@color/text_secondary" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.divider.MaterialDivider
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/surface"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="@dimen/screen_margin"
+        android:paddingVertical="@dimen/space_m">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/space_m"
+            android:layout_weight="1"
+            android:accessibilityLiveRegion="polite"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/selectionCount"
+                style="@style/Text.Care4All.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="2 επιλογές" />
+
+            <!-- Οι επιλογές μπορεί να ανήκουν σε άλλη κατηγορία και να μη φαίνονται στη λίστα. -->
+            <TextView
+                android:id="@+id/selectionNames"
+                style="@style/Text.Care4All.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="3"
+                tools:text="Κούρεμα και γένια" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/continueButton"
+            style="@style/Widget.Care4All.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="160dp"
+            android:text="@string/action_continue"
+            app:icon="@drawable/ic_arrow_right"
+            app:iconGravity="end" />
+    </LinearLayout>
+</LinearLayout>

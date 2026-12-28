@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ο μόνος φάκελος που ανοίγει το FileProvider: εκεί γράφει τη φωτογραφία της η κάμερα. -->
+<paths>
+    <cache-path
+        name="camera"
+        path="camera/" />
+</paths>

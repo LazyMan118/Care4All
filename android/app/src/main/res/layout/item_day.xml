@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Care4All.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/space_xs"
+    android:minHeight="@dimen/day_cell_height"
+    app:cardBackgroundColor="@color/choice_background"
+    app:cardCornerRadius="@dimen/corner_control">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:duplicateParentState="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingVertical="@dimen/space_s">
+
+        <TextView
+            android:id="@+id/weekday"
+            style="@style/Text.Care4All.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="18sp"
+            android:layout_marginHorizontal="1dp"
+            android:duplicateParentState="true"
+            android:gravity="center"
+            android:maxLines="1"
+            android:textColor="@color/day_weekday"
+            app:autoSizeMaxTextSize="@dimen/text_caption"
+            app:autoSizeMinTextSize="8sp"
+            app:autoSizeTextType="uniform"
+            tools:text="Τρί" />
+
+        <TextView
+            android:id="@+id/dayNumber"
+            style="@style/Text.Care4All.Section"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:duplicateParentState="true"
+            android:maxLines="1"
+            android:textColor="@color/choice_text"
+            tools:text="29" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

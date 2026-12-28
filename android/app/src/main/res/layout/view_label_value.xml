@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Μία γραμμή «τι: πόσο», π.χ. «Σύνολο 23 €». Τη δεύτερη γραμμή κειμένου τη δείχνουμε όταν χρειάζεται. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:paddingVertical="6dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/space_m"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/labelText"
+            style="@style/Text.Care4All.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Ανδρικό κούρεμα" />
+
+        <TextView
+            android:id="@+id/detailText"
+            style="@style/Text.Care4All.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            tools:text="17:30 – 17:50 · Νίκος Κ." />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/valueText"
+        style="@style/Text.Care4All.BodyStrong"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="15 €" />
+</LinearLayout>

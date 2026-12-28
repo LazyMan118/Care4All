@@ -1,0 +1,114 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace = 'gr.care4all.app'
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = 'gr.care4all.app'
+        // Android 8.0. Από αυτή την έκδοση υπάρχει έτοιμο το java.time (LocalDate, LocalTime).
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 11
+        versionName = '0.11'
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                // Η Room γράφει εδώ το σχήμα κάθε έκδοσης της βάσης, για τον έλεγχο των αναβαθμίσεων.
+                arguments += ['room.schemaLocation': "$projectDir/schemas".toString()]
+            }
+        }
+    }
+
+    flavorDimensions = ['backend']
+    productFlavors {
+        // Αυτόνομη επίδειξη: όλα μένουν στο κινητό. Ο δικός της κώδικας είναι στο src/demo.
+        demo {
+            dimension = 'backend'
+            isDefault = true
+        }
+        // Λογαριασμοί και server. Έχει άλλο αναγνωριστικό, για να εγκαθίσταται δίπλα στην demo.
+        online {
+            dimension = 'backend'
+            applicationIdSuffix = '.online'
+        }
+    }
+
+    buildFeatures {
+        // Για κάθε layout XML δημιουργείται μία κλάση Java, π.χ. activity_home -> ActivityHomeBinding.
+        viewBinding = true
+        // Η κλάση BuildConfig δίνει στον κώδικα την έκδοση που γράφεται παραπάνω.
+        buildConfig = true
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    testOptions {
+        // Το Robolectric εκτελεί στον υπολογιστή tests που χρειάζονται Room ή οθόνες, χωρίς κινητό.
+        unitTests.includeAndroidResources = true
+        // Τα tests της online ξεκινούν τον server σε δική του διεργασία. Εδώ μαθαίνουν πού βρίσκεται.
+        unitTests.all { test ->
+            if (test.name.contains('Online')) {
+                test.inputs.files(configurations.testServer)
+                test.jvmArgumentProviders.add(
+                        { ["-Dcare4all.server=${configurations.testServer.asPath}"] } as CommandLineArgumentProvider)
+            }
+        }
+    }
+
+    lint {
+        // Οι νεότερες εκδόσεις βιβλιοθηκών αναβαθμίζονται με δική μας απόφαση, όχι ως σφάλμα ελέγχου.
+        informational 'GradleDependency', 'AndroidGradlePluginVersion', 'NewerVersionAvailable', 'OldTargetApi'
+    }
+}
+
+configurations {
+    // Μένει έξω από την εφαρμογή. Ζητάμε ό,τι χρειάζεται για να εκτελεστεί ο server.
+    testServer {
+        canBeConsumed = false
+        attributes.attribute(Usage.USAGE_ATTRIBUTE, objects.named(Usage, Usage.JAVA_RUNTIME))
+    }
+}
+
+dependencies {
+    testServer project(':server')
+
+    implementation project(':core')
+    // Μόνο στην έκδοση online. Το BOM ορίζει ποιες εκδόσεις του Firebase ταιριάζουν μεταξύ τους.
+    onlineImplementation platform(libs.firebase.bom)
+    onlineImplementation libs.firebase.auth
+    onlineImplementation libs.firebase.firestore
+    // Η Firestore φέρνει μαζί της ολόκληρη τη Guava. Τη δηλώνουμε και στον μεταγλωττιστή, γιατί από
+    // εκεί παίρνει πλέον τον τύπο ListenableFuture που χρησιμοποιεί η WorkManager.
+    onlineCompileOnly libs.guava
+    implementation libs.activity
+    implementation libs.appcompat
+    implementation libs.constraintlayout
+    implementation libs.core
+    // Οι ρυθμίσεις. Από Java η DataStore χρησιμοποιείται μέσω RxJava.
+    implementation libs.datastore.preferences.rxjava3
+    // Διαβάζει πόσο πρέπει να στραφεί μια φωτογραφία της κάμερας.
+    implementation libs.exifinterface
+    implementation libs.lifecycle.livedata
+    implementation libs.lifecycle.viewmodel
+    implementation libs.lifecycle.viewmodel.savedstate
+    implementation libs.material
+    // Το MapView της C07. Δείχνει χάρτες του OpenStreetMap, χωρίς κλειδί και λογαριασμό.
+    implementation libs.osmdroid
+    implementation libs.recyclerview
+    implementation libs.room.runtime
+    annotationProcessor libs.room.compiler
+    // Υπενθυμίσεις που εκτελούνται και όταν η εφαρμογή είναι κλειστή.
+    implementation libs.work.runtime
+
+    testImplementation testFixtures(project(':core'))
+    testImplementation libs.junit
+    testImplementation libs.robolectric
+    testImplementation libs.test.core
+    testImplementation libs.work.testing
+}

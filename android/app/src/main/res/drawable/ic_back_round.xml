@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Βέλος επιστροφής μέσα σε κύκλο, για να διαβάζεται πάνω σε οποιαδήποτε φωτογραφία. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:width="@dimen/icon_circle"
+        android:height="@dimen/icon_circle">
+        <shape android:shape="oval">
+            <solid android:color="@color/surface" />
+        </shape>
+    </item>
+    <item
+        android:width="@dimen/icon_medium"
+        android:height="@dimen/icon_medium"
+        android:drawable="@drawable/ic_arrow_left"
+        android:gravity="center" />
+</layer-list>

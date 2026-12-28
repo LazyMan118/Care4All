@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ετικέτα κατάστασης. Το χρώμα δίνεται από το backgroundTint. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/neutral_soft" />
+    <corners android:radius="100dp" />
+</shape>

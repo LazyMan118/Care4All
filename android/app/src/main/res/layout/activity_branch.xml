@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- C08 Κατάστημα. Η φωτογραφία μαζεύεται καθώς κυλά το περιεχόμενο και μένει η γραμμή τίτλου. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.branch.BranchActivity">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/branch_photo_height"
+            android:background="@color/background">
+
+            <com.google.android.material.appbar.CollapsingToolbarLayout
+                android:id="@+id/collapsingToolbar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:collapsedTitleTextAppearance="@style/TextAppearance.Care4All.TitleLarge"
+                app:contentScrim="@color/background"
+                app:expandedTitleTextColor="@android:color/transparent"
+                app:layout_scrollFlags="scroll|exitUntilCollapsed">
+
+                <androidx.viewpager2.widget.ViewPager2
+                    android:id="@+id/photosPager"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:layout_collapseMode="parallax" />
+
+                <TextView
+                    android:id="@+id/photoCountText"
+                    style="@style/Text.Care4All.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|end"
+                    android:layout_marginHorizontal="@dimen/space_l"
+                    android:layout_marginBottom="36dp"
+                    android:background="@drawable/bg_photo_label"
+                    android:paddingHorizontal="@dimen/space_m"
+                    android:paddingVertical="@dimen/space_xs"
+                    android:textColor="@color/photo_label_text"
+                    tools:text="1 / 3" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/corner_sheet"
+                    android:layout_gravity="bottom"
+                    android:background="@drawable/bg_sheet_top" />
+
+                <com.google.android.material.appbar.MaterialToolbar
+                    android:id="@+id/toolbar"
+                    android:layout_width="match_parent"
+                    android:layout_height="?attr/actionBarSize"
+                    app:layout_collapseMode="pin"
+                    app:navigationContentDescription="@string/action_back"
+                    app:navigationIcon="@drawable/ic_back_round">
+
+                    <ImageButton
+                        android:id="@+id/favoriteButton"
+                        android:layout_width="@dimen/touch_target"
+                        android:layout_height="@dimen/touch_target"
+                        android:layout_gravity="end"
+                        android:layout_marginEnd="@dimen/space_s"
+                        android:background="@drawable/bg_round_button"
+                        android:src="@drawable/ic_favorite"
+                        app:tint="@color/primary"
+                        tools:ignore="ContentDescription" />
+
+                    <!-- Τα στοιχεία με gravity end μπαίνουν από δεξιά προς τα αριστερά. -->
+                    <ImageButton
+                        android:id="@+id/shareButton"
+                        android:layout_width="@dimen/touch_target"
+                        android:layout_height="@dimen/touch_target"
+                        android:layout_gravity="end"
+                        android:background="@drawable/bg_round_button"
+                        android:contentDescription="@string/branch_share"
+                        android:src="@drawable/ic_share"
+                        app:tint="@color/text_primary" />
+                </com.google.android.material.appbar.MaterialToolbar>
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/screen_margin"
+                android:paddingBottom="@dimen/space_l">
+
+                <TextView
+                    android:id="@+id/nameText"
+                    style="@style/Text.Care4All.Large"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="Σκάλα Barber" />
+
+                <TextView
+                    android:id="@+id/ratingText"
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_s"
+                    android:drawablePadding="@dimen/space_s"
+                    android:gravity="center_vertical"
+                    app:drawableStartCompat="@drawable/ic_star"
+                    app:drawableTint="@color/primary"
+                    tools:text="4,9 · 128 αξιολογήσεις" />
+
+                <TextView
+                    android:id="@+id/addressText"
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xs"
+                    android:drawablePadding="@dimen/space_s"
+                    android:gravity="center_vertical"
+                    app:drawableStartCompat="@drawable/ic_map_pin"
+                    app:drawableTint="@color/text_secondary"
+                    tools:text="Γ. Ρούφου, Άνω Πόλη, Πάτρα" />
+
+                <TextView
+                    android:id="@+id/hoursText"
+                    style="@style/Text.Care4All.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xs"
+                    android:drawablePadding="@dimen/space_s"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/text_secondary"
+                    app:drawableStartCompat="@drawable/ic_clock"
+                    app:drawableTint="@color/text_secondary"
+                    tools:text="Τρίτη 09:00 – 14:00 / 17:30 – 21:00" />
+
+                <!-- Αργίες και ειδικά ωράρια των επόμενων εβδομάδων, αν υπάρχουν -->
+                <LinearLayout
+                    android:id="@+id/specialDaysRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xs"
+                    android:baselineAligned="false">
+
+                    <!-- Χωριστό από το κείμενο, για να μένει δίπλα στην πρώτη γραμμή του. -->
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_calendar"
+                        app:tint="@color/text_secondary" />
+
+                    <TextView
+                        android:id="@+id/specialDaysText"
+                        style="@style/Text.Care4All.Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_s"
+                        android:layout_weight="1"
+                        android:paddingTop="2dp"
+                        android:textColor="@color/text_secondary"
+                        tools:text="Πέμπτη 31 Δεκ 09:00 – 16:00\nΠαρασκευή 1 Ιαν κλειστά" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/servicesTitle"
+                    style="@style/Text.Care4All.Heading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xl"
+                    tools:text="@string/branch_your_services" />
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.Care4All.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_m">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/servicesList"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:nestedScrollingEnabled="false"
+                        tools:itemCount="3"
+                        tools:listitem="@layout/item_branch_service" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Η πρώτη ώρα που χωρά όλες τις υπηρεσίες ή γιατί δεν υπάρχει. -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/firstTimeCard"
+                    style="@style/Widget.Care4All.Card.Soft"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_l"
+                    app:cardBackgroundColor="@color/success_soft">
+
+                    <TextView
+                        android:id="@+id/firstTimeText"
+                        style="@style/Text.Care4All.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawablePadding="@dimen/space_m"
+                        android:gravity="center_vertical"
+                        android:padding="@dimen/space_l"
+                        app:drawableStartCompat="@drawable/ic_calendar_check"
+                        app:drawableTint="@color/success"
+                        tools:text="Τρίτη 29 Δεκ · 17:30 – 18:05" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Κρύβεται όσο δεν έχει γραφτεί καμία αξιολόγηση. -->
+                <LinearLayout
+                    android:id="@+id/reviewsSection"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xl"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Text.Care4All.Heading"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/branch_reviews" />
+
+                    <com.google.android.material.card.MaterialCardView
+                        style="@style/Widget.Care4All.Card"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_m">
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/reviewsList"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:nestedScrollingEnabled="false"
+                            tools:itemCount="3"
+                            tools:listitem="@layout/item_branch_review" />
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/moreReviewsButton"
+                        style="@style/Widget.Care4All.Button.Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xs"
+                        android:text="@string/branch_more_reviews" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <com.google.android.material.divider.MaterialDivider
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <include
+        android:id="@+id/bookingBar"
+        layout="@layout/view_booking_bar" />
+</LinearLayout>

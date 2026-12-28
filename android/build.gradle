@@ -1,0 +1,4 @@
+// Ρυθμίσεις κοινές για όλο το έργο. Οι εκδόσεις ορίζονται στο gradle/libs.versions.toml.
+plugins {
+    alias(libs.plugins.android.application) apply false
+}

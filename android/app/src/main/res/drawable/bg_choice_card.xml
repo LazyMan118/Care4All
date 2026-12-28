@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Φόντο για RadioButton που μοιάζει με κάρτα. Τα χρώματα αλλάζουν όταν επιλεγεί. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/choice_card_background" />
+    <corners android:radius="@dimen/corner_card" />
+    <stroke
+        android:width="@dimen/stroke"
+        android:color="@color/choice_card_stroke" />
+</shape>

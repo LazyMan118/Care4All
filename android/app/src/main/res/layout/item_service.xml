@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Μία γραμμή υπηρεσίας. Το CheckBox δείχνει την κατάσταση και το πάτημα το δέχεται όλη η γραμμή. -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:minHeight="72dp"
+    android:paddingHorizontal="@dimen/space_m">
+
+    <ImageView
+        android:id="@+id/serviceIcon"
+        android:layout_width="@dimen/icon_circle"
+        android:layout_height="@dimen/icon_circle"
+        android:background="@drawable/bg_icon_circle"
+        android:importantForAccessibility="no"
+        android:padding="9dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/primary"
+        tools:src="@drawable/ic_scissors" />
+
+    <TextView
+        android:id="@+id/serviceName"
+        style="@style/Text.Care4All.Item"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/space_m"
+        android:layout_marginTop="@dimen/space_m"
+        app:layout_constraintBottom_toTopOf="@id/serviceDescription"
+        app:layout_constraintEnd_toStartOf="@id/serviceCheckBox"
+        app:layout_constraintStart_toEndOf="@id/serviceIcon"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:text="Ανδρικό κούρεμα" />
+
+    <TextView
+        android:id="@+id/serviceDescription"
+        style="@style/Text.Care4All.Caption"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="@dimen/space_m"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/serviceName"
+        app:layout_constraintStart_toStartOf="@id/serviceName"
+        app:layout_constraintTop_toBottomOf="@id/serviceName"
+        tools:text="Με ψαλίδι ή μηχανή" />
+
+    <com.google.android.material.checkbox.MaterialCheckBox
+        android:id="@+id/serviceCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="false"
+        android:focusable="false"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.divider.MaterialDivider
+        android:id="@+id/serviceDivider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ετικέτα καταστήματος πάνω στον χάρτη. Το κάτω κενό είναι ο χώρος για τη μύτη της. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Text.Care4All.BodyStrong"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_map_label"
+    android:gravity="center"
+    android:minWidth="40dp"
+    android:paddingHorizontal="@dimen/space_m"
+    android:paddingTop="@dimen/space_s"
+    android:paddingBottom="@dimen/space_l"
+    android:textColor="@color/choice_text"
+    app:drawableTint="@color/choice_text"
+    tools:text="23 €" />

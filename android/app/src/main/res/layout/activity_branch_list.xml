@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Όλα τα καταστήματα -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.branches.BranchListActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.Care4All.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="@string/branches_title" />
+
+    <include
+        android:id="@+id/syncBanner"
+        layout="@layout/view_sync_banner" />
+
+    <!-- Ο CoordinatorLayout κρύβει τα φίλτρα όταν κυλά η λίστα και τα δείχνει ξανά προς τα πάνω. -->
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            app:elevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_scrollFlags="scroll|enterAlways">
+
+                <include
+                    android:id="@+id/viewToggle"
+                    layout="@layout/view_list_map_toggle" />
+
+                <include
+                    android:id="@+id/categoryRow"
+                    layout="@layout/view_category_chips"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/screen_margin" />
+
+                <!-- Το Flow βάζει την ταξινόμηση στην επόμενη γραμμή όταν δεν χωρά (μεγάλα γράμματα). -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/screen_margin"
+                    android:minHeight="@dimen/touch_target">
+
+                    <androidx.constraintlayout.helper.widget.Flow
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:constraint_referenced_ids="countText,sortButton"
+                        app:flow_firstHorizontalBias="0"
+                        app:flow_firstHorizontalStyle="spread_inside"
+                        app:flow_horizontalBias="0"
+                        app:flow_horizontalStyle="packed"
+                        app:flow_wrapMode="chain"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/countText"
+                        style="@style/Text.Care4All.Heading"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:accessibilityLiveRegion="polite"
+                        tools:text="44 καταστήματα" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/sortButton"
+                        style="@style/Widget.Material3.Button.TextButton.Icon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="0dp"
+                        app:icon="@drawable/ic_arrow_up_down"
+                        app:iconSize="@dimen/icon_small"
+                        tools:text="@string/sort_distance" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- Γράφει πάντα από πού μετρά η απόσταση και ανοίγει την επιλογή άλλου σημείου. -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/originButton"
+                    style="@style/Widget.Care4All.Button.MapPill"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/screen_margin"
+                    android:layout_marginEnd="@dimen/screen_margin"
+                    android:layout_marginBottom="@dimen/space_s"
+                    app:icon="@drawable/ic_map_pin"
+                    tools:text="Από: Πλατεία Γεωργίου, Πάτρα" />
+            </LinearLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/branchesList"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingHorizontal="@dimen/screen_margin"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior"
+            tools:listitem="@layout/item_branch" />
+
+        <include
+            android:id="@+id/emptyState"
+            layout="@layout/view_empty_state"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <com.google.android.material.divider.MaterialDivider
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        style="@style/Widget.Care4All.BottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:menu="@menu/menu_bottom_navigation" />
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Εικονίδιο Lucide (lucide.dev), άδεια ISC. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:pathData="M15,18l-0.722,-3.25M2,8a10.645,10.645 0 0,0 20,0M20,15l-1.726,-2.05M4,15l1.726,-2.05M9,18l0.722,-3.25"
+        android:strokeWidth="1.75"
+        android:strokeColor="@android:color/white"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

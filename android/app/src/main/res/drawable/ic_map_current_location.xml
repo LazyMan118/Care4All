@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Η πραγματική θέση του κινητού: κουκκίδα με διάφανο κύκλο γύρω της -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <path
+        android:fillAlpha="0.25"
+        android:fillColor="@color/map_location"
+        android:pathData="M28,28m-28,0a28,28 0 1,1 56,0a28,28 0 1,1 -56,0" />
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M28,28m-10,0a10,10 0 1,1 20,0a10,10 0 1,1 -20,0" />
+    <path
+        android:fillColor="@color/map_location"
+        android:pathData="M28,28m-7,0a7,7 0 1,1 14,0a7,7 0 1,1 -14,0" />
+</vector>

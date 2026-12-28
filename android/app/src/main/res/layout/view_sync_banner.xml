@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Φαίνεται μόνο όταν τα στοιχεία της οθόνης μπορεί να μην είναι τα πιο πρόσφατα. Βλ. SyncBanner. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Text.Care4All.Caption"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_s"
+    android:accessibilityLiveRegion="polite"
+    android:background="@color/primary_soft"
+    android:drawablePadding="@dimen/space_s"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="@dimen/screen_margin"
+    android:paddingVertical="@dimen/space_s"
+    android:textColor="@color/text_primary"
+    android:visibility="gone"
+    app:drawableStartCompat="@drawable/ic_info"
+    app:drawableTint="@color/text_primary"
+    tools:text="@string/sync_offline"
+    tools:visibility="visible" />

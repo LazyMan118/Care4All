@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- C11 Επιβεβαίωση νέας κράτησης ή αλλαγής ώρας. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.bookings.BookingConfirmationActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@android:color/transparent"
+        app:menu="@menu/menu_confirmation" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/screen_margin">
+
+            <ImageView
+                android:id="@+id/successBadge"
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:background="@drawable/bg_success_badge"
+                android:importantForAccessibility="no"
+                android:padding="32dp"
+                android:src="@drawable/ic_check"
+                app:tint="@color/surface" />
+
+            <TextView
+                android:id="@+id/titleText"
+                style="@style/Text.Care4All.Large"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:gravity="center"
+                tools:text="@string/confirmation_title" />
+
+            <TextView
+                android:id="@+id/whenText"
+                style="@style/Text.Care4All.Item"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s"
+                android:gravity="center"
+                tools:text="Τρίτη 29 Δεκεμβρίου στις 17:30" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/bookingCard"
+                style="@style/Widget.Care4All.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:visibility="invisible"
+                app:contentPadding="@dimen/space_m"
+                tools:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/photo"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/ticket_photo_height"
+                        android:importantForAccessibility="no"
+                        android:scaleType="centerCrop"
+                        app:shapeAppearance="@style/ShapeAppearance.Care4All.Photo"
+                        tools:src="@tools:sample/backgrounds/scenic" />
+
+                    <TextView
+                        android:id="@+id/nameText"
+                        style="@style/Text.Care4All.Section"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_m"
+                        tools:text="Σκάλα Barber" />
+
+                    <TextView
+                        android:id="@+id/addressText"
+                        style="@style/Text.Care4All.Body"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xs"
+                        android:drawablePadding="@dimen/space_s"
+                        android:gravity="center_vertical"
+                        android:textColor="@color/text_secondary"
+                        app:drawableStartCompat="@drawable/ic_map_pin"
+                        app:drawableTint="@color/text_secondary"
+                        tools:text="Γ. Ρούφου, Άνω Πόλη, Πάτρα" />
+
+                    <com.google.android.material.divider.MaterialDivider
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="@dimen/space_m" />
+
+                    <LinearLayout
+                        android:id="@+id/bookingRows"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Σπρώχνει τα κουμπιά στο κάτω μέρος όταν περισσεύει χώρος. Αλλιώς κυλούν μαζί με το περιεχόμενο. -->
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <LinearLayout
+                android:id="@+id/bottomBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="@dimen/space_l"
+                android:paddingBottom="@dimen/space_m">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/myBookingsButton"
+                    style="@style/Widget.Care4All.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bookings_title"
+                    app:icon="@drawable/ic_calendar_check"
+                    app:iconGravity="textStart" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/homeButton"
+                    style="@style/Widget.Care4All.Button.Outlined"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_s"
+                    android:text="@string/confirmation_home" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

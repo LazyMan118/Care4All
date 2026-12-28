@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Εναλλαγή ανάμεσα στη C06 και τη C07 -->
+<com.google.android.material.button.MaterialButtonToggleGroup xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/screen_margin"
+    android:layout_marginBottom="@dimen/space_m"
+    app:selectionRequired="true"
+    app:singleSelection="true">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/listButton"
+        style="@style/Widget.Care4All.Button.Segment"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="@string/results_list"
+        android:textSize="@dimen/text_body"
+        app:icon="@drawable/ic_list" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/mapButton"
+        style="@style/Widget.Care4All.Button.Segment"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="@string/results_map"
+        android:textSize="@dimen/text_body"
+        app:icon="@drawable/ic_map" />
+</com.google.android.material.button.MaterialButtonToggleGroup>

@@ -1,0 +1,24 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    // Όλες οι βιβλιοθήκες κατεβαίνουν μόνο από τα αποθετήρια που ορίζονται εδώ.
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "Care4All"
+// Η εφαρμογή του κινητού.
+include ':app'
+// Μοντέλα και κανόνες σε απλή Java.
+include ':core'
+// Ο τοπικός server της έκδοσης online.
+include ':server'

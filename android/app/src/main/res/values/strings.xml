@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Care4All</string>
+
+    <!-- Κοινά -->
+    <string name="action_back">Επιστροφή</string>
+    <string name="action_change_filters">Αλλαγή φίλτρων</string>
+    <string name="action_continue">Συνέχεια</string>
+    <string name="action_change">Αλλαγή</string>
+    <string name="action_ok">Εντάξει</string>
+    <string name="action_open_map_page">Άνοιγμα στον browser</string>
+    <string name="action_open_settings">Άνοιγμα ρυθμίσεων</string>
+    <string name="action_save">Αποθήκευση</string>
+    <string name="action_sign_in">Σύνδεση</string>
+    <string name="action_search_services">Αναζήτηση υπηρεσιών</string>
+    <string name="nav_home">Αρχική</string>
+    <string name="nav_bookings">Κρατήσεις</string>
+    <string name="nav_favorites">Αγαπημένα</string>
+    <string name="nav_profile">Προφίλ</string>
+    <string name="action_undo">Αναίρεση</string>
+    <string name="progress_waiting">Περιμένουμε απάντηση</string>
+    <string name="text_with_dot">%1$s · %2$s</string>
+    <string name="date_at_time">%1$s στις %2$s</string>
+    <string name="whole_day">όλη η ημέρα</string>
+    <plurals name="minutes">
+        <item quantity="one">%d λεπτό</item>
+        <item quantity="other">%d λεπτά</item>
+    </plurals>
+
+    <!-- Ένδειξη στην κορυφή, όταν τα στοιχεία μπορεί να μην είναι τα πιο πρόσφατα -->
+    <string name="sync_connecting">Σύνδεση με τον server… Τελευταία ενημέρωση: %1$s.</string>
+    <string name="sync_connecting_first">Σύνδεση με τον server…</string>
+    <string name="sync_offline">Χωρίς σύνδεση. Τελευταία ενημέρωση: %1$s. Δεν γίνονται κρατήσεις ή αλλαγές.</string>
+    <string name="sync_offline_first">Χωρίς σύνδεση. Τα καταστήματα δεν έχουν κατέβει ακόμη σε αυτό το κινητό.</string>
+
+    <!-- Κατηγορίες -->
+    <string name="category_barber">Κουρείο</string>
+    <string name="category_hair">Μαλλιά</string>
+    <string name="category_nails">Νύχια</string>
+    <string name="category_face">Αισθητική</string>
+    <string name="category_brows">Φρύδια</string>
+    <string name="category_hair_removal">Αποτρίχωση</string>
+    <string name="category_makeup">Μακιγιάζ</string>
+    <string name="category_massage">Μασάζ</string>
+    <string name="category_tattoo">Τατουάζ</string>
+    <string name="branch_type_hair">Κομμωτήριο</string>
+    <string name="branch_type_nails">Περιποίηση άκρων</string>
+
+    <!-- C01 Αρχική -->
+    <string name="home_city">Πάτρα</string>
+    <string name="home_slogan">Ραντεβού\nστα μέτρα σου</string>
+    <string name="home_search_hint">Υπηρεσία ή κατάστημα</string>
+    <string name="home_find_appointment">Βρες διαθέσιμο ραντεβού</string>
+    <string name="home_quick_search">Γρήγορη αναζήτηση</string>
+    <string name="home_quick_search_title">Κούρεμα και γένια</string>
+    <string name="home_quick_search_subtitle">Στο ίδιο κατάστημα, με μία επίσκεψη</string>
+
+    <!-- Ενιαία αναζήτηση από την αρχική -->
+    <string name="search_explanation">Γράψε υπηρεσία, επωνυμία, κατηγορία, περιοχή ή διεύθυνση. Οι τόνοι δεν χρειάζονται.</string>
+    <string name="search_services">Υπηρεσίες</string>
+    <string name="search_all_services">Όλες (%1$d)</string>
+    <string name="search_branches">Καταστήματα</string>
+    <string name="search_empty">Δεν βρέθηκε κάτι για «%1$s»</string>
+    <string name="search_empty_message">Δοκίμασε λιγότερα γράμματα ή μία μόνο λέξη. Μπορείς και να δεις όλα τα καταστήματα.</string>
+
+    <!-- Όλα τα καταστήματα -->
+    <string name="branches_title">Καταστήματα</string>
+    <string name="branches_all">Όλα τα καταστήματα</string>
+    <string name="branches_all_subtitle">Σε λίστα ή στον χάρτη</string>
+    <string name="branches_all_categories">Όλα</string>
+    <plurals name="branches_count">
+        <item quantity="one">%d κατάστημα</item>
+        <item quantity="other">%d καταστήματα</item>
+    </plurals>
+    <string name="branches_empty">Δεν υπάρχουν καταστήματα εδώ ακόμη</string>
+    <string name="branches_empty_category">Καμία επιχείρηση αυτής της κατηγορίας δεν είναι τώρα διαθέσιμη στην εφαρμογή.</string>
+    <string name="branches_empty_catalogue">Θα εμφανιστούν μόλις το κινητό συνδεθεί με τον server.</string>
+    <string name="sort_rating">Υψηλότερη βαθμολογία</string>
+    <string name="sort_name">Επωνυμία Α – Ω</string>
+
+    <!-- Σημείο αναζήτησης και θέση του χρήστη -->
+    <string name="origin_default">Πλατεία Γεωργίου, Πάτρα</string>
+    <string name="origin_current_location">Η τωρινή σου θέση</string>
+    <string name="near_default">Κοντά στην Πλατεία Γεωργίου</string>
+    <string name="near_current_location">Κοντά σου</string>
+    <string name="near_address">Κοντά στο σημείο «%s»</string>
+    <string name="location_not_allowed">Δεν δόθηκε άδεια θέσης.</string>
+    <string name="location_blocked">Δεν δόθηκε άδεια θέσης. Μπορείς να τη δώσεις από τις ρυθμίσεις.</string>
+    <string name="location_turned_off">Η τοποθεσία είναι κλειστή στις ρυθμίσεις του κινητού.</string>
+    <string name="location_not_found">Το κινητό δεν βρήκε τη θέση σου. Δοκίμασε πιο κοντά σε παράθυρο ή έξω.</string>
+    <string name="location_outside_area">Βρίσκεσαι εκτός Πάτρας, όπου δεν υπάρχουν καταστήματα της εφαρμογής.</string>
+    <string name="map_copyright" translatable="false">© OpenStreetMap</string>
+
+    <!-- Πλαϊνό μενού -->
+    <string name="drawer_open">Άνοιγμα μενού</string>
+    <string name="drawer_profile">Προφίλ και ρυθμίσεις</string>
+    <string name="drawer_business">Η επιχείρησή μου</string>
+    <string name="drawer_calendar">Ημερολόγιο καταστήματος</string>
+    <string name="drawer_about">Σχετικά με την εφαρμογή</string>
+
+    <!-- C04 Επιλογή υπηρεσιών -->
+    <string name="services_title">Τι χρειάζεσαι;</string>
+    <string name="services_search_hint">Αναζήτηση υπηρεσίας</string>
+    <string name="services_barber">Υπηρεσίες κουρείου</string>
+    <string name="services_hair">Υπηρεσίες για μαλλιά</string>
+    <string name="services_nails">Υπηρεσίες για νύχια</string>
+    <string name="services_face">Υπηρεσίες αισθητικής</string>
+    <string name="services_brows">Φρύδια και βλεφαρίδες</string>
+    <string name="services_hair_removal">Υπηρεσίες αποτρίχωσης</string>
+    <string name="services_makeup">Υπηρεσίες μακιγιάζ</string>
+    <string name="services_massage">Μασάζ και spa</string>
+    <string name="services_tattoo">Τατουάζ και τρύπημα</string>
+    <string name="services_search_results">Αποτελέσματα αναζήτησης</string>
+    <string name="services_explanation">Διάλεξε όσες θέλεις στο ίδιο κατάστημα.</string>
+    <string name="services_price_note">Τιμή και διάρκεια ανά κατάστημα</string>
+    <string name="services_recent">Πρόσφατες αναζητήσεις</string>
+    <string name="services_recent_clear">Διαγραφή</string>
+    <string name="services_no_match">Δεν βρέθηκε υπηρεσία με αυτό το όνομα.</string>
+    <string name="services_none_selected">Καμία επιλογή</string>
+    <string name="services_none_selected_hint">Διάλεξε τουλάχιστον μία</string>
+    <plurals name="services_selected">
+        <item quantity="one">%d επιλογή</item>
+        <item quantity="other">%d επιλογές</item>
+    </plurals>
+
+    <!-- Μόνο για το TalkBack, μετά το όνομα της υπηρεσίας -->
+    <string name="state_selected">Επιλεγμένο</string>
+    <string name="state_not_selected">Μη επιλεγμένο</string>
+
+    <!-- C05 Χρόνος και φίλτρα -->
+    <string name="filters_title">Πότε σε βολεύει;</string>
+    <string name="filters_edit_services">Αλλαγή υπηρεσιών</string>
+    <string name="filters_previous_days">Προηγούμενες ημέρες</string>
+    <string name="filters_next_days">Επόμενες ημέρες</string>
+    <string name="filters_pick_date">Επίλεξε ημερομηνία</string>
+    <string name="filters_time_range">Διαθέσιμο διάστημα</string>
+    <string name="filters_from">Από</string>
+    <string name="filters_to">Έως</string>
+    <string name="filters_pick_start">Από ποια ώρα;</string>
+    <string name="filters_pick_end">Έως ποια ώρα;</string>
+    <string name="filters_time_help">Δες ποια καταστήματα έχουν κενό στο διάστημα αυτό.</string>
+    <string name="filters_area">Περιοχή</string>
+    <string name="filters_change_area">Αλλαγή περιοχής</string>
+    <string name="filters_radius">Ακτίνα αναζήτησης</string>
+    <string name="filters_max_cost">Μέγιστο συνολικό κόστος</string>
+    <string name="filters_prices">Τιμές στην Πάτρα: %1$s</string>
+    <string name="filters_no_branch">Κανένα κατάστημα δεν έχει όλες αυτές τις υπηρεσίες μαζί.</string>
+    <string name="filters_show_results">Εμφάνιση αποτελεσμάτων</string>
+
+    <!-- Επιλογή περιοχής -->
+    <string name="area_title">Περιοχή αναζήτησης</string>
+    <string name="area_explanation">Από ποιο σημείο θέλεις να μετρήσουμε την απόσταση;</string>
+    <string name="area_other_address">Άλλη διεύθυνση στην Πάτρα</string>
+    <string name="area_locating">Ψάχνουμε τη θέση σου…</string>
+    <string name="area_kept_default">%s Η αναζήτηση συνεχίζει από την Πλατεία Γεωργίου. Μπορείς να γράψεις και διεύθυνση.</string>
+    <string name="area_address_hint">Οδός ή περιοχή, π.χ. Ψηλαλώνια</string>
+    <string name="area_search">Αναζήτηση διεύθυνσης</string>
+    <string name="area_search_help">Γράψε μια οδό ή περιοχή και πάτησε τον φακό. Το κείμενο στέλνεται στην υπηρεσία του OpenStreetMap.</string>
+    <string name="area_text_too_short">Γράψε τουλάχιστον 3 γράμματα</string>
+    <string name="area_searching">Αναζήτηση…</string>
+    <string name="area_choose_result">Διάλεξε ένα από τα αποτελέσματα:</string>
+    <string name="area_no_results">Δεν βρέθηκε τίποτα στην Πάτρα με αυτό το όνομα. Δοκίμασε μόνο την οδό, χωρίς αριθμό.</string>
+    <string name="area_offline">Δεν υπάρχει σύνδεση στο διαδίκτυο. Δοκίμασε ξανά ή συνέχισε από την Πλατεία Γεωργίου.</string>
+    <string name="area_timeout">Η υπηρεσία άργησε να απαντήσει. Δοκίμασε ξανά σε λίγο.</string>
+    <string name="area_service_error">Η υπηρεσία διευθύνσεων δεν είναι διαθέσιμη τώρα. Δοκίμασε αργότερα.</string>
+    <string name="area_place">%1$s\n%2$s</string>
+    <string name="area_copyright" translatable="false">Nominatim · © OpenStreetMap contributors</string>
+    <string name="area_nothing_chosen">Δεν έχει οριστεί σημείο ακόμη</string>
+    <string name="area_use">Χρήση σημείου</string>
+
+    <!-- Μηνύματα μη έγκυρων εισαγωγών -->
+    <string name="error_no_services">Επίλεξε τουλάχιστον μία υπηρεσία.</string>
+    <string name="error_date_in_past">Η ημερομηνία έχει περάσει. Διάλεξε άλλη ημέρα.</string>
+    <string name="error_start_time_passed">Η ώρα έναρξης έχει ήδη περάσει για σήμερα. Διάλεξε πιο αργά ή άλλη ημέρα.</string>
+    <string name="error_time_range">Η ώρα «Έως» πρέπει να είναι μετά την ώρα «Από».</string>
+    <string name="error_radius">Η ακτίνα πρέπει να είναι μεγαλύτερη από 0 km.</string>
+    <string name="error_max_cost">Το μέγιστο κόστος πρέπει να είναι μεγαλύτερο από 0 €.</string>
+
+    <!-- C06 Αποτελέσματα -->
+    <string name="results_title">Αποτελέσματα</string>
+    <string name="results_limits">έως %1$s · %2$s</string>
+    <string name="results_count">%1$d από %2$d διαθέσιμα</string>
+    <string name="results_sort">Ταξινόμηση</string>
+    <string name="sort_price">Χαμηλότερη τιμή</string>
+    <string name="sort_time">Νωρίτερη ώρα</string>
+    <string name="sort_distance">Μικρότερη απόσταση</string>
+    <string name="result_rating">%1$s (%2$d)</string>
+    <string name="result_total">σύνολο</string>
+    <!-- Μόνο για το TalkBack, στη θέση του «4,8 (96)» -->
+    <plurals name="rating_description">
+        <item quantity="one">Βαθμολογία %1$s στα 5, από %2$d αξιολόγηση</item>
+        <item quantity="other">Βαθμολογία %1$s στα 5, από %2$d αξιολογήσεις</item>
+    </plurals>
+    <string name="rating_none">Χωρίς αξιολογήσεις ακόμη</string>
+    <string name="result_duration">περίπου %1$s</string>
+    <string name="results_other_time">Ψάχνεις άλλη ώρα;</string>
+    <string name="empty_title">Κανένα διαθέσιμο ραντεβού</string>
+    <string name="empty_no_candidates">Κανένα κατάστημα μέσα στην ακτίνα δεν προσφέρει όλες τις υπηρεσίες μαζί. Δοκίμασε μεγαλύτερη ακτίνα ή λιγότερες υπηρεσίες.</string>
+    <plurals name="empty_with_candidates">
+        <item quantity="one">%d κατάστημα προσφέρει τις υπηρεσίες, αλλά όχι σε αυτό το διάστημα και κόστος.</item>
+        <item quantity="other">%d καταστήματα προσφέρουν τις υπηρεσίες, αλλά όχι σε αυτό το διάστημα και κόστος.</item>
+    </plurals>
+
+    <!-- Μία αλλαγή που φέρνει αποτελέσματα -->
+    <string name="suggestion_whole_day">Οποιαδήποτε ώρα της ημέρας</string>
+    <string name="suggestion_radius">Ακτίνα έως %1$s</string>
+    <string name="suggestion_cost">Συνολικό κόστος έως %1$s</string>
+    <plurals name="suggestion_results">
+        <item quantity="one">%d κατάστημα με διαθέσιμο ραντεβού</item>
+        <item quantity="other">%d καταστήματα με διαθέσιμο ραντεβού</item>
+    </plurals>
+
+    <!-- Εναλλαγή C06 και C07 -->
+    <string name="results_list">Λίστα</string>
+    <string name="results_map">Χάρτης</string>
+
+    <!-- C07 Χάρτης -->
+    <string name="map_title_all">Χάρτης καταστημάτων</string>
+    <string name="map_description">Χάρτης με τα καταστήματα. Τα ίδια στοιχεία υπάρχουν και στη λίστα.</string>
+    <string name="map_from">Από: %s</string>
+    <string name="map_my_location">Από την τωρινή μου θέση</string>
+    <string name="map_other_origin">Άλλο σημείο</string>
+    <string name="map_open_branch">Δες το κατάστημα</string>
+    <string name="map_offline">Χωρίς σύνδεση ο χάρτης μπορεί να λείπει</string>
+
+    <!-- C08 Κατάστημα -->
+    <plurals name="branch_rating">
+        <item quantity="one">%1$s · %2$d αξιολόγηση</item>
+        <item quantity="other">%1$s · %2$d αξιολογήσεις</item>
+    </plurals>
+    <string name="branch_photo_count">%1$d / %2$d</string>
+    <string name="branch_photo_description">Φωτογραφία %1$d από %2$d: %3$s</string>
+    <string name="branch_closed">κλειστά</string>
+    <string name="branch_services">Υπηρεσίες</string>
+    <string name="branch_your_services">Οι υπηρεσίες σου</string>
+    <string name="branch_none_selected_hint">Διάλεξε υπηρεσίες</string>
+    <string name="branch_choose_services">Διάλεξε υπηρεσίες για να δεις την πρώτη ελεύθερη ώρα.</string>
+    <string name="branch_no_time">Δεν υπάρχει κενό %1$s, %2$s. Δες άλλες ώρες ή ημέρες στο επόμενο βήμα.</string>
+    <string name="branch_no_time_day">Δεν υπάρχει κενό %1$s. Δες άλλες ημέρες στο επόμενο βήμα.</string>
+    <string name="branch_choose_time">Επιλογή ώρας</string>
+    <string name="branch_share">Κοινοποίηση καταστήματος</string>
+    <string name="branch_missing">Το κατάστημα δεν είναι διαθέσιμο αυτή τη στιγμή.</string>
+    <string name="branch_reviews">Αξιολογήσεις</string>
+    <string name="branch_more_reviews">Περισσότερες αξιολογήσεις</string>
+    <string name="branch_review_stars">%1$d από %2$d αστέρια</string>
+    <!-- Τα καταστήματα είναι υποθετικά και αυτό πρέπει να το ξέρει και όποιος λάβει το μήνυμα. -->
+    <string name="branch_share_note">Υποθετικό κατάστημα από την εφαρμογή Care4All.</string>
+
+    <!-- C09 Ώρα ραντεβού και αλλαγή ώρας -->
+    <string name="time_title">Ώρα ραντεβού</string>
+    <string name="time_title_change">Αλλαγή ώρας</string>
+    <string name="time_employee">Επαγγελματίας</string>
+    <string name="time_any_employee">Χωρίς προτίμηση</string>
+    <string name="time_any_employee_detail">Ο πρώτος διαθέσιμος</string>
+    <string name="time_change_date">Αλλαγή ημερομηνίας</string>
+    <string name="time_whole_day">Όλη η ημέρα</string>
+    <string name="time_available_for">Ελεύθερες ώρες έναρξης για %1$s</string>
+    <string name="time_none_free">Δεν υπάρχει ελεύθερη ώρα με αυτές τις επιλογές. Δοκίμασε όλη την ημέρα, άλλη ημερομηνία ή χωρίς προτίμηση επαγγελματία.</string>
+    <string name="time_none_free_day">Δεν υπάρχει ελεύθερη ώρα αυτή την ημέρα. Δοκίμασε άλλη ημερομηνία ή χωρίς προτίμηση επαγγελματία.</string>
+    <string name="time_choice_lost">Η ώρα %1$s δεν είναι διαθέσιμη. Διάλεξε μία από τις ελεύθερες.</string>
+    <string name="time_your_visit">Το ραντεβού σου</string>
+    <string name="time_visit_end">Ολοκλήρωση</string>
+    <string name="change_confirm">Επιβεβαίωση αλλαγής</string>
+    <string name="change_question">Αλλαγή της ώρας;</string>
+    <string name="change_explanation">Από %1$s σε %2$s.\n\nΗ παλιά ώρα κρατείται ως την επιβεβαίωση. Ό,τι έχεις πληρώσει μεταφέρεται στη νέα ώρα. Δεν επιτρέπεται δεύτερη αλλαγή.</string>
+    <string name="change_failed">Η ώρα δεν άλλαξε</string>
+    <string name="change_not_confirmed">Η αλλαγή δεν επιβεβαιώθηκε</string>
+    <string name="change_keep">Διατήρηση αρχικής ώρας</string>
+
+    <!-- C10 Σύνοψη -->
+    <string name="checkout_title">Σύνοψη κράτησης</string>
+    <string name="checkout_change_time">Αλλαγή ώρας</string>
+    <string name="checkout_costs">Ανάλυση κόστους</string>
+    <string name="checkout_total">Σύνολο</string>
+    <string name="checkout_payment">Τρόπος πληρωμής</string>
+    <string name="checkout_deposit">Προκαταβολή %1$s\nΥπόλοιπο %2$s στο κατάστημα</string>
+    <string name="checkout_full">Πλήρης εξόφληση %1$s\nΧωρίς υπόλοιπο στο κατάστημα</string>
+    <string name="checkout_full_required">Πλήρης εξόφληση %1$s\nΤην ζητά το κατάστημα για κάθε κράτηση</string>
+    <string name="checkout_customer">Κράτηση στο όνομα %1$s</string>
+    <string name="checkout_guest">Δεν έχεις συνδεθεί ακόμη.</string>
+    <string name="checkout_signed_in">Συνδέθηκες και η ώρα είναι ακόμη ελεύθερη. Για να κλείσει το ραντεβού, πάτησε ξανά το κουμπί της πληρωμής.</string>
+    <string name="checkout_simulation">Προσομοίωση: δεν γίνεται πραγματική χρέωση.</string>
+    <string name="checkout_pay">Πληρωμή %1$s και κράτηση</string>
+    <string name="checkout_failed">Η κράτηση δεν έγινε</string>
+    <string name="checkout_not_confirmed">Η κράτηση δεν επιβεβαιώθηκε</string>
+
+    <!-- Όροι. Ο πρώτος αποθηκεύεται μαζί με την κράτηση, όπως ακριβώς τον είδε ο πελάτης. -->
+    <string name="terms">Δωρεάν ακύρωση και μία δωρεάν αλλαγή ώρας έως 2 ώρες πριν από το ραντεβού. Μετά, ή αν δεν έρθεις, κρατούνται %1$s (10%%).</string>
+    <string name="terms_free_until">Δωρεάν έως %1$s.</string>
+    <string name="terms_free_passed">Το όριο για δωρεάν ακύρωση ή αλλαγή έχει ήδη περάσει.</string>
+
+    <!-- Λόγοι για τους οποίους δεν γίνεται μια κράτηση, αλλαγή ή ακύρωση -->
+    <string name="error_slot_not_available">Κάποιος πρόλαβε αυτή την ώρα ή άλλαξαν τα στοιχεία του καταστήματος. Οι επιλογές σου έμειναν. Διάλεξε μία από τις ελεύθερες ώρες.</string>
+    <string name="error_start_passed">Η ώρα έναρξης έχει ήδη περάσει. Διάλεξε άλλη ώρα.</string>
+    <string name="error_too_late_to_change">Απομένουν λιγότερες από 2 ώρες, οπότε η ώρα δεν αλλάζει πια. Μπορείς να κρατήσεις το ραντεβού ή να το ακυρώσεις.</string>
+    <string name="error_already_changed">Η ώρα έχει αλλάξει ήδη μία φορά. Δεύτερη αλλαγή δεν επιτρέπεται.</string>
+    <string name="error_no_map_app">Δεν υπάρχει εφαρμογή χαρτών στο κινητό.</string>
+    <string name="error_no_browser">Δεν υπάρχει browser στο κινητό.</string>
+    <string name="error_no_settings">Η σελίδα δεν άνοιξε. Θα τη βρεις στις ρυθμίσεις του κινητού.</string>
+    <string name="error_not_active">Το ραντεβού έχει ήδη ακυρωθεί, ξεκινήσει ή ολοκληρωθεί, οπότε δεν αλλάζει. Δες την κατάστασή του στις κρατήσεις.</string>
+    <string name="error_too_early">Δεν έφτασε ακόμη η ώρα για αυτή τη δήλωση.</string>
+    <string name="error_not_arrived">Δήλωσε πρώτα την άφιξη του πελάτη.</string>
+    <string name="error_no_connection">Ο server δεν απάντησε, οπότε δεν ξέρουμε αν ολοκληρώθηκε. Δες τη σύνδεσή σου και δοκίμασε ξανά. Αν είχε ήδη γίνει, δεν θα γίνει δεύτερη φορά.</string>
+    <string name="error_refused">Ο server δεν δέχτηκε την ενέργεια και δεν άλλαξε τίποτα. Γύρισε στην προηγούμενη οθόνη και δοκίμασε από την αρχή.</string>
+
+    <!-- C11 Επιβεβαίωση -->
+    <string name="confirmation_title">Το ραντεβού κλείστηκε!</string>
+    <string name="confirmation_changed_title">Η ώρα άλλαξε</string>
+    <string name="confirmation_remaining">Υπόλοιπο μετά τα %1$s</string>
+    <string name="confirmation_code">Κωδικός κράτησης</string>
+    <string name="confirmation_home">Επιστροφή στην αρχική</string>
+
+    <!-- C12 Οι κρατήσεις μου -->
+    <string name="bookings_title">Οι κρατήσεις μου</string>
+    <string name="bookings_upcoming">Επόμενες</string>
+    <string name="bookings_history">Ιστορικό</string>
+    <string name="bookings_cancelled">Ακυρωμένες</string>
+    <string name="bookings_empty_upcoming">Δεν έχεις επόμενο ραντεβού</string>
+    <string name="bookings_empty_history">Δεν υπάρχουν προηγούμενες επισκέψεις</string>
+    <string name="bookings_empty_cancelled">Δεν υπάρχουν ακυρωμένες κρατήσεις</string>
+    <string name="bookings_empty_upcoming_message">Διάλεξε υπηρεσίες και ώρα για να δεις τι είναι ελεύθερο.</string>
+    <string name="bookings_empty_history_message">Μετά από κάθε επίσκεψη, από εδώ γράφεις αξιολόγηση ή κλείνεις ξανά το ίδιο.</string>
+    <string name="bookings_empty_cancelled_message">Αν ακυρώσεις κάποιο ραντεβού, εδώ θα βλέπεις και το ποσό της επιστροφής.</string>
+    <string name="bookings_guest">Συνδέσου για να δεις τις κρατήσεις σου</string>
+    <string name="bookings_guest_message">Ως επισκέπτης μπορείς να ψάχνεις και να συγκρίνεις καταστήματα.</string>
+    <string name="bookings_new_search">Νέα αναζήτηση</string>
+    <string name="booking_repeat">Κλείσε ξανά</string>
+    <string name="booking_directions">Οδηγίες</string>
+    <string name="booking_review">Αξιολόγηση</string>
+    <string name="booking_details">Στοιχεία</string>
+    <string name="booking_demo_code">%1$s · επίδειξη</string>
+    <string name="status_confirmed">Επιβεβαιωμένη</string>
+    <string name="status_waiting_branch">Αναμένει το κατάστημα</string>
+    <string name="status_arrived">Σε εξέλιξη</string>
+    <string name="status_completed">Ολοκληρώθηκε</string>
+    <string name="status_no_show">Μη προσέλευση</string>
+    <string name="status_cancelled">Ακυρώθηκε</string>
+
+    <!-- C26 Στοιχεία κράτησης -->
+    <string name="details_title">Στοιχεία κράτησης</string>
+    <string name="details_code">Κράτηση %1$s</string>
+    <string name="details_paid">Πληρώθηκαν (προσομοίωση)</string>
+    <string name="details_remaining">Υπόλοιπο στο κατάστημα</string>
+    <string name="details_paid_at_branch">Πληρώθηκαν στο κατάστημα</string>
+    <string name="details_refunded">Επιστροφή (προσομοίωση)</string>
+    <string name="details_kept">Παρακράτηση</string>
+    <string name="details_change_time">Αλλαγή ώρας</string>
+    <string name="details_cancel">Ακύρωση κράτησης</string>
+    <string name="details_waiting_branch">Η ώρα πέρασε. Το κατάστημα θα δηλώσει αν έγινε η επίσκεψη.</string>
+    <string name="details_arrived">Το κατάστημα δήλωσε ότι έφτασες.</string>
+    <string name="details_no_show">Το κατάστημα δήλωσε ότι δεν ήρθες στο ραντεβού.</string>
+    <string name="details_cancelled_by_branch">Το κατάστημα ακύρωσε το ραντεβού. Επιστρέφεται όλο το ποσό που πλήρωσες.</string>
+    <string name="details_demo">Έτοιμη επίσκεψη για επίδειξη του ιστορικού και της αξιολόγησης.</string>
+    <string name="cancel_question">Να ακυρωθεί το ραντεβού;</string>
+    <string name="cancel_free">Η ώρα θα γίνει διαθέσιμη για άλλους πελάτες. Θα επιστραφούν %1$s.</string>
+    <string name="cancel_late">Το όριο για δωρεάν ακύρωση έχει περάσει. Κρατούνται %1$s και θα επιστραφούν %2$s.</string>
+    <string name="cancel_keep">Διατήρηση κράτησης</string>
+    <string name="cancel_confirm">Ναι, ακύρωση</string>
+    <string name="cancel_failed">Η ακύρωση δεν έγινε</string>
+    <string name="cancel_not_confirmed">Η ακύρωση δεν επιβεβαιώθηκε</string>
+    <string name="cancel_done">Η κράτηση ακυρώθηκε και η ώρα ελευθερώθηκε.</string>
+
+    <!-- B02 Ημερολόγιο καταστήματος, μόνο για επιχειρηματίες -->
+    <string name="calendar_title">Ημερολόγιο</string>
+    <string name="calendar_branch">Κατάστημα</string>
+    <string name="calendar_previous_week">Προηγούμενη εβδομάδα</string>
+    <string name="calendar_next_week">Επόμενη εβδομάδα</string>
+    <string name="calendar_today">Σήμερα</string>
+    <string name="calendar_empty">Κανένα ραντεβού αυτή την ημέρα.</string>
+
+    <!-- B03 Στοιχεία κράτησης για το κατάστημα -->
+    <string name="business_services">Υπηρεσίες</string>
+    <string name="business_arrival_note">Η άφιξη δηλώνεται την ημέρα του ραντεβού.</string>
+    <string name="business_arrived">Επιβεβαίωση άφιξης</string>
+    <string name="business_arrived_done">Η άφιξη δηλώθηκε.</string>
+    <string name="business_completed">Ολοκλήρωση επίσκεψης</string>
+    <string name="business_completed_question">Ολοκληρώθηκε η επίσκεψη;</string>
+    <string name="business_completed_message">Ο πελάτης πληρώνει στο κατάστημα %1$s και μπορεί πλέον να αξιολογήσει την επίσκεψη.</string>
+    <string name="business_completed_done">Η επίσκεψη ολοκληρώθηκε.</string>
+    <string name="business_no_show">Ο πελάτης δεν ήρθε</string>
+    <string name="business_no_show_question">Δεν ήρθε ο πελάτης;</string>
+    <string name="business_no_show_message">Κρατούνται %1$s και επιστρέφονται %2$s. Η δήλωση δεν αναιρείται.</string>
+    <string name="business_no_show_done">Δηλώθηκε μη προσέλευση.</string>
+    <string name="business_failed">Η δήλωση δεν έγινε</string>
+    <string name="business_not_confirmed">Η δήλωση δεν επιβεβαιώθηκε</string>
+    <string name="business_cancel">Ακύρωση από το κατάστημα</string>
+    <string name="business_cancel_message">Επιστρέφεται στον πελάτη όλο το ποσό που πλήρωσε, %1$s, και η ώρα ελευθερώνεται.</string>
+    <string name="business_cancel_done">Το ραντεβού ακυρώθηκε και η ώρα ελευθερώθηκε.</string>
+
+    <!-- C15 Αξιολόγηση -->
+    <string name="review_title">Αξιολόγηση</string>
+    <string name="review_question">Πώς ήταν η επίσκεψή σου;</string>
+    <string name="review_rating">Βαθμολογία με αστέρια</string>
+    <string name="review_rating_help">Πάτησε τα αστέρια για να βαθμολογήσεις</string>
+    <!-- Από 1 έως 5 αστέρια, με αυτή τη σειρά. -->
+    <string-array name="review_rating_names">
+        <item>Κακή</item>
+        <item>Μέτρια</item>
+        <item>Καλή</item>
+        <item>Πολύ καλή</item>
+        <item>Εξαιρετική</item>
+    </string-array>
+    <string name="review_comment">Σχόλιο (προαιρετικό)</string>
+    <string name="review_comment_hint">Τι θα ήθελες να γνωρίζουν οι άλλοι;</string>
+    <string name="review_comment_length">%1$d / %2$d</string>
+    <string name="review_public_note">Στη σελίδα του καταστήματος θα φαίνονται τα αστέρια, το σχόλιο και το όνομα «%1$s».</string>
+    <string name="review_photos">Φωτογραφίες (προαιρετικά)</string>
+    <string name="review_camera">Κάμερα</string>
+    <string name="review_gallery">Συλλογή</string>
+    <string name="review_photo">Φωτογραφία της αξιολόγησης</string>
+    <string name="review_remove_photo">Αφαίρεση φωτογραφίας</string>
+    <string name="review_submit">Υποβολή αξιολόγησης</string>
+    <string name="review_saved">Ευχαριστούμε! Η αξιολόγηση αποθηκεύτηκε.</string>
+    <string name="review_yours">Η αξιολόγησή σου</string>
+    <string name="review_no_camera">Δεν βρέθηκε κάμερα. Μπορείς να διαλέξεις φωτογραφία από τη συλλογή.</string>
+    <string name="review_photo_unreadable">Η φωτογραφία δεν διαβάζεται. Δοκίμασε κάποια άλλη.</string>
+    <string name="review_failed">Η αξιολόγηση δεν αποθηκεύτηκε</string>
+    <string name="review_not_confirmed">Η αξιολόγηση δεν επιβεβαιώθηκε</string>
+    <string name="review_error_not_yours">Η επίσκεψη ανήκει σε άλλον λογαριασμό. Συνδέσου με εκείνον που έκλεισε το ραντεβού.</string>
+    <string name="review_error_not_completed">Αξιολογούνται μόνο ολοκληρωμένες επισκέψεις. Δοκίμασε ξανά όταν το κατάστημα δηλώσει την ολοκλήρωση.</string>
+    <string name="review_error_already_reviewed">Αυτή η επίσκεψη έχει ήδη αξιολογηθεί. Θα βρεις την αξιολόγηση στα στοιχεία της κράτησης.</string>
+    <string name="review_error_content">Έλεγξε τα αστέρια, το σχόλιο και τις φωτογραφίες.</string>
+
+    <!-- C13 Αγαπημένα -->
+    <plurals name="favorites_count">
+        <item quantity="one">Το κατάστημα που ξεχώρισες στην Πάτρα.</item>
+        <item quantity="other">Τα %d καταστήματα που ξεχώρισες στην Πάτρα.</item>
+    </plurals>
+    <string name="favorites_empty">Δεν έχεις αγαπημένα ακόμη</string>
+    <string name="favorites_empty_message">Πάτησε την καρδιά σε ένα κατάστημα για να το βρίσκεις εδώ.</string>
+    <string name="favorites_guest">Συνδέσου για να δεις τα αγαπημένα σου</string>
+    <string name="favorite_guest">Τα αγαπημένα αποθηκεύονται μόνο για συνδεδεμένους χρήστες.</string>
+    <string name="favorite_add">Προσθήκη στα αγαπημένα: %1$s</string>
+    <string name="favorite_remove">Αφαίρεση από τα αγαπημένα: %1$s</string>
+    <string name="favorite_removed">Αφαιρέθηκε: %1$s</string>
+    <string name="favorite_failed">Το αγαπημένο δεν αποθηκεύτηκε. Δες τη σύνδεσή σου και δοκίμασε ξανά.</string>
+
+    <!-- Λογαριασμός: κοινά κείμενα των C02, C03 και του προφίλ -->
+    <string name="account_name">Ονοματεπώνυμο</string>
+    <string name="account_email">Email</string>
+    <string name="account_phone_optional">Τηλέφωνο (προαιρετικό)</string>
+    <string name="account_phone_example" translatable="false">+30 69X XXX XXXX</string>
+    <string name="account_password">Κωδικός πρόσβασης</string>
+    <string name="account_password_help">Τουλάχιστον 8 χαρακτήρες</string>
+    <string name="account_invalid_name">Γράψε όνομα και επώνυμο.</string>
+    <string name="account_invalid_email">Γράψε ένα email, π.χ. aris@example.com.</string>
+    <string name="account_invalid_phone">Γράψε 10 ψηφία ή άφησέ το κενό.</string>
+    <string name="account_invalid_password">Ο κωδικός χρειάζεται τουλάχιστον 8 χαρακτήρες.</string>
+    <string name="account_missing_password">Γράψε τον κωδικό σου.</string>
+    <string name="account_error_wrong_credentials">Το email ή ο κωδικός δεν είναι σωστά.</string>
+    <string name="account_error_email_in_use">Υπάρχει ήδη λογαριασμός με αυτό το email. Πάτησε «Έχω ήδη λογαριασμό».</string>
+    <string name="account_error_incomplete_sign_up">Η εγγραφή σου δεν είχε ολοκληρωθεί. Κάνε ξανά εγγραφή με το ίδιο email και τον ίδιο κωδικό.</string>
+    <string name="account_error_invalid_data">Ο server δεν δέχτηκε κάποιο από τα στοιχεία. Δες τα ξανά.</string>
+    <string name="account_error_disabled">Ο λογαριασμός έχει απενεργοποιηθεί. Μπορείς να συνεχίσεις ως επισκέπτης.</string>
+    <string name="account_error_too_many_attempts">Έγιναν πολλές προσπάθειες. Δοκίμασε ξανά σε λίγα λεπτά.</string>
+    <string name="account_error_no_connection">Δεν υπάρχει απάντηση από τον server. Δες τη σύνδεσή σου και δοκίμασε ξανά.</string>
+    <string name="account_error_session_expired">Η σύνδεσή σου έληξε. Συνδέσου ξανά.</string>
+    <string name="account_error_unknown">Κάτι δεν πήγε καλά. Δοκίμασε ξανά.</string>
+
+    <!-- C02 Σύνδεση -->
+    <string name="sign_in_title">Καλώς ήρθες ξανά</string>
+    <string name="sign_in_subtitle">Συνδέσου για να δεις τα ραντεβού σου.</string>
+    <string name="sign_in_forgot">Ξέχασες τον κωδικό σου;</string>
+    <string name="sign_in_button">Σύνδεση</string>
+    <string name="sign_in_no_account">Δεν έχεις λογαριασμό;</string>
+    <string name="sign_in_sign_up">Κάνε εγγραφή</string>
+    <string name="sign_in_guest">Συνέχεια ως επισκέπτης</string>
+    <string name="sign_in_demo_title">Δοκιμαστική έκδοση</string>
+    <string name="sign_in_demo_note">Εδώ δεν υπάρχει server, άρα ούτε πραγματικοί λογαριασμοί και κωδικοί. Διάλεξε έναν υποθετικό χρήστη.</string>
+    <string name="sign_in_demo_customer">Πελάτης</string>
+    <string name="sign_in_demo_owner">Επιχειρηματίας, με δικά του καταστήματα</string>
+    <string name="reset_title">Οδηγίες για νέο κωδικό</string>
+    <!-- Δεν λέμε αν υπάρχει λογαριασμός, για να μη μαθαίνει κανείς ποιος έχει εγγραφεί. -->
+    <string name="reset_sent">Αν υπάρχει λογαριασμός με το %1$s, θα λάβει μήνυμα με έναν σύνδεσμο για νέο κωδικό.</string>
+
+    <!-- C03 Εγγραφή -->
+    <string name="sign_up_title">Εγγραφή</string>
+    <string name="sign_up_heading">Νέος λογαριασμός</string>
+    <string name="sign_up_subtitle">Συμπλήρωσε τα στοιχεία σου για να ξεκινήσεις.</string>
+    <string name="sign_up_offers">Θέλω να λαμβάνω προσωπικές προσφορές.</string>
+    <string name="sign_up_button">Δημιουργία λογαριασμού</string>
+    <string name="sign_up_have_account">Έχω ήδη λογαριασμό</string>
+
+    <!-- Επεξεργασία προφίλ και αλλαγή κωδικού -->
+    <string name="edit_profile_title">Επεξεργασία προφίλ</string>
+    <string name="edit_profile_email_note">Με αυτό συνδέεσαι. Δεν αλλάζει από εδώ.</string>
+    <string name="change_password_title">Αλλαγή κωδικού</string>
+    <string name="change_password_current">Τωρινός κωδικός</string>
+    <string name="change_password_new">Νέος κωδικός</string>
+    <string name="change_password_note">Μετά την αλλαγή, όσες άλλες συσκευές χρησιμοποιούν τον λογαριασμό θα χρειαστεί να συνδεθούν ξανά.</string>
+    <string name="change_password_button">Αλλαγή κωδικού</string>
+    <string name="change_password_wrong_current">Ο τωρινός κωδικός δεν είναι σωστός.</string>
+    <string name="change_password_done">Ο κωδικός άλλαξε.</string>
+
+    <!-- C17 Προφίλ -->
+    <string name="profile_title">Το προφίλ μου</string>
+    <string name="profile_guest">Επισκέπτης</string>
+    <string name="profile_guest_detail">Μπορείς να βλέπεις καταστήματα, τιμές και ελεύθερες ώρες.</string>
+    <string name="profile_sign_in">Σύνδεση ή εγγραφή</string>
+    <string name="profile_sign_out">Αποσύνδεση</string>
+    <string name="settings_appearance">Εμφάνιση</string>
+    <string name="settings_theme_system">Σύστημα</string>
+    <string name="settings_theme_light">Φωτεινό</string>
+    <string name="settings_theme_dark">Σκούρο</string>
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="settings_radius">Ακτίνα αναζήτησης</string>
+    <string name="settings_radius_detail">Με αυτή ξεκινά κάθε νέα αναζήτηση.</string>
+    <string name="settings_reminders">Υπενθυμίσεις ραντεβού</string>
+    <string name="settings_reminders_detail">Ειδοποίηση περίπου %1$d ώρες πριν. Το Android μπορεί να την εμφανίσει λίγο αργότερα.</string>
+    <string name="settings_reminders_blocked">Το Android δεν επιτρέπει ειδοποιήσεις από την εφαρμογή.</string>
+    <string name="settings_catalog">Κατάλογος επίδειξης</string>
+    <string name="settings_catalog_patras">Εμπλουτισμένος</string>
+    <string name="settings_catalog_basic">Βασικός</string>
+    <string name="settings_catalog_detail">Ο εμπλουτισμένος έχει καταστήματα σε όλη την Πάτρα, αξιολογήσεις και κλεισμένες ώρες. Ο βασικός έχει μόνο τα 11 της αναφοράς. Οι κρατήσεις σου δεν αλλάζουν.</string>
+    <string name="settings_offers">Προσωπικές προσφορές</string>
+    <string name="settings_offers_detail">Προαιρετικό. Οι κρατήσεις και οι υπενθυμίσεις λειτουργούν και χωρίς αυτό.</string>
+
+    <!-- Φωτογραφίες και άδειες -->
+    <string name="credits_title">Φωτογραφίες και άδειες</string>
+    <string name="credits_explanation">Οι φωτογραφίες δείχνουν άλλους χώρους, γιατί τα καταστήματα του Care4All είναι φανταστικά. Είναι περικομμένες και μικρότερες από τις πρωτότυπες. Με το πάτημα ανοίγει η σελίδα της καθεμίας.\n\nΤα εικονίδια βασίζονται στα Lucide (άδεια ISC), Feather και Tabler (άδεια MIT). Μερικά σχεδιάστηκαν για το Care4All. Η γραμματοσειρά είναι η Fira Sans (άδεια SIL OFL 1.1).</string>
+    <string name="credits_photo_title">«%1$s»</string>
+
+    <!-- Ειδοποιήσεις. Τα ονόματα των καναλιών φαίνονται στις ρυθμίσεις του Android. -->
+    <string name="channel_bookings">Κρατήσεις</string>
+    <string name="channel_bookings_detail">Επιβεβαίωση κράτησης ή αλλαγής ώρας</string>
+    <string name="channel_reminders">Υπενθυμίσεις</string>
+    <string name="channel_reminders_detail">Λίγες ώρες πριν από κάθε ραντεβού</string>
+    <string name="notification_reminder">Το ραντεβού σου πλησιάζει</string>
+</resources>

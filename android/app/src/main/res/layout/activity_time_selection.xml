@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- C09 Ώρα ραντεβού. Η ίδια οθόνη χρησιμοποιείται και για την αλλαγή ώρας μιας κράτησης. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.time.TimeSelectionActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.Care4All.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="@string/time_title" />
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/progress"
+        style="@style/Widget.Care4All.Progress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <include
+        android:id="@+id/syncBanner"
+        layout="@layout/view_sync_banner" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/screen_margin"
+            android:paddingTop="@dimen/space_s"
+            android:paddingBottom="@dimen/space_l">
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Care4All.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:contentPadding="@dimen/space_m">
+
+                <include
+                    android:id="@+id/branchSummary"
+                    layout="@layout/view_branch_summary" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                style="@style/Text.Care4All.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xl"
+                android:text="@string/time_employee" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/employeesList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="-4dp"
+                android:layout_marginEnd="-4dp"
+                android:layout_marginTop="@dimen/space_s"
+                android:nestedScrollingEnabled="false"
+                tools:itemCount="3"
+                tools:listitem="@layout/item_employee" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/dateText"
+                    style="@style/Text.Care4All.Heading"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_m"
+                    android:layout_weight="1"
+                    tools:text="Τρίτη 29 Δεκεμβρίου" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/changeDateButton"
+                    style="@style/Widget.Care4All.Button.Text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/time_change_date"
+                    android:text="@string/action_change" />
+            </LinearLayout>
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/rangeChips"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="@dimen/space_s"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/searchedRangeChip"
+                    style="@style/Widget.Care4All.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="17:00 – 19:00" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/wholeDayChip"
+                    style="@style/Widget.Care4All.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/time_whole_day" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <TextView
+                android:id="@+id/timesHelpText"
+                style="@style/Text.Care4All.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:drawablePadding="@dimen/space_s"
+                android:gravity="center_vertical"
+                app:drawableStartCompat="@drawable/ic_clock"
+                app:drawableTint="@color/text_secondary"
+                tools:text="Ελεύθερες ώρες έναρξης για 35 λεπτά" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/timesList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="-4dp"
+                android:layout_marginEnd="-4dp"
+                android:layout_marginTop="@dimen/space_s"
+                android:nestedScrollingEnabled="false"
+                tools:itemCount="8"
+                tools:listitem="@layout/item_time" />
+
+            <!-- Δεν υπάρχει καμία ώρα ή χάθηκε αυτή που είχε επιλεγεί. -->
+            <TextView
+                android:id="@+id/messageText"
+                style="@style/Text.Care4All.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:accessibilityLiveRegion="polite"
+                android:textColor="@color/error"
+                android:visibility="gone"
+                tools:text="@string/time_none_free" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/planCard"
+                style="@style/Widget.Care4All.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                app:contentPadding="@dimen/space_l">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Text.Care4All.ItemStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/space_s"
+                        android:text="@string/time_your_visit" />
+
+                    <!-- Οι γραμμές προστίθενται από την Java, μία για κάθε υπηρεσία. -->
+                    <LinearLayout
+                        android:id="@+id/planRows"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.divider.MaterialDivider
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <include
+        android:id="@+id/bookingBar"
+        layout="@layout/view_booking_bar" />
+</LinearLayout>

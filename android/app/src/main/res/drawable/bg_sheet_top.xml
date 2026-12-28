@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Η στρογγυλεμένη αρχή του περιεχομένου, πάνω από την κάτω άκρη της φωτογραφίας. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/background" />
+    <corners
+        android:topLeftRadius="@dimen/corner_sheet"
+        android:topRightRadius="@dimen/corner_sheet" />
+</shape>

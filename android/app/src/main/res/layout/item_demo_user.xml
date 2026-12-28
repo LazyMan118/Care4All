@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Έτοιμος χρήστης της επίδειξης (C02). -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Care4All.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_s"
+    android:clickable="true"
+    android:focusable="true"
+    app:contentPadding="@dimen/space_m">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/initialsText"
+            style="@style/Text.Care4All.Accent"
+            android:layout_width="@dimen/initials_size"
+            android:layout_height="@dimen/initials_size"
+            android:background="@drawable/bg_icon_circle"
+            android:gravity="center"
+            android:importantForAccessibility="no"
+            app:autoSizeMaxTextSize="@dimen/text_body"
+            app:autoSizeMinTextSize="8sp"
+            app:autoSizeTextType="uniform"
+            tools:text="ΑΜ" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_m"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/nameText"
+                style="@style/Text.Care4All.BodyStrong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Άρης Μάρκου" />
+
+            <TextView
+                android:id="@+id/roleText"
+                style="@style/Text.Care4All.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="@string/sign_in_demo_customer" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

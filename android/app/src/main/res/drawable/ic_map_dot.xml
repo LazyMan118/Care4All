@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Κατάστημα που δεν χωρά ετικέτα στον χάρτη. Το διάφανο περιθώριο μεγαλώνει την περιοχή αφής. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:width="32dp"
+        android:height="32dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+    <item
+        android:width="14dp"
+        android:height="14dp"
+        android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="@color/primary" />
+            <stroke
+                android:width="2dp"
+                android:color="@color/surface" />
+        </shape>
+    </item>
+</layer-list>

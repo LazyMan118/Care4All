@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Κάρτα διαθέσιμου καταστήματος στα αποτελέσματα και στον χάρτη. Πάνω είναι το ποιος και πού, και
+    κάτω από τη γραμμή το πότε και πόσο, για όλες μαζί τις υπηρεσίες που ζητήθηκαν.
+-->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Care4All.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_m"
+    app:contentPadding="@dimen/space_m">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/header"
+            layout="@layout/view_branch_header" />
+
+        <!-- Μόνο στον χάρτη όλων των καταστημάτων, όπου δεν υπάρχει ώρα για να πατήσει κάποιος -->
+        <TextView
+            android:id="@+id/openText"
+            style="@style/Text.Care4All.Accent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:gravity="end"
+            android:text="@string/map_open_branch" />
+
+        <!-- Υπάρχει μόνο όταν το κατάστημα προέρχεται από αναζήτηση με υπηρεσίες και ώρα. -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/visitDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.divider.MaterialDivider
+                android:id="@+id/resultDivider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/timeText"
+                style="@style/Text.Care4All.ItemStrong"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:layout_marginEnd="@dimen/space_s"
+                android:textColor="@color/primary"
+                app:layout_constraintEnd_toStartOf="@id/priceText"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/resultDivider"
+                tools:text="18:00 – 18:40" />
+
+            <TextView
+                android:id="@+id/durationText"
+                style="@style/Text.Care4All.Caption"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="@id/timeText"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/timeText"
+                tools:text="περίπου 40 λεπτά" />
+
+            <TextView
+                android:id="@+id/priceText"
+                style="@style/Text.Care4All.Large"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintBaseline_toBaselineOf="@id/timeText"
+                app:layout_constraintEnd_toEndOf="parent"
+                tools:text="21 €" />
+
+            <!-- Το ποσό είναι για όλες τις υπηρεσίες μαζί και όχι για καθεμία. -->
+            <TextView
+                android:id="@+id/priceLabel"
+                style="@style/Text.Care4All.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/result_total"
+                app:layout_constraintBaseline_toBaselineOf="@id/durationText"
+                app:layout_constraintEnd_toEndOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

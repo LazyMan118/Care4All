@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Φωτογραφία, όνομα και μία γραμμή στοιχείων. Χρησιμοποιείται με <include> σε πολλές οθόνες. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/summaryPhoto"
+        android:layout_width="@dimen/summary_photo_size"
+        android:layout_height="@dimen/summary_photo_size"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        app:shapeAppearance="@style/ShapeAppearance.Care4All.Photo"
+        tools:src="@tools:sample/backgrounds/scenic" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_m"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/summaryName"
+            style="@style/Text.Care4All.ItemStrong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Σκάλα Barber" />
+
+        <TextView
+            android:id="@+id/summaryDetail"
+            style="@style/Text.Care4All.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            tools:text="Κούρεμα και γένια · 35 λεπτά" />
+    </LinearLayout>
+</LinearLayout>

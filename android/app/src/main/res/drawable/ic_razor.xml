@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ξυράφι. Σχέδιο του Care4All για το παραδοσιακό ξύρισμα. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:pathData="M5.5,15.5L15.6,3.6a1.5,1.5 0 0,1 2.1,-0.2l2.3,1.9l-10.3,12.2M5.5,19.5a2,2 0 1,1 0.3,-4l14.2,2a1.5,1.5 0 0,1 -0.4,3z"
+        android:strokeWidth="1.75"
+        android:strokeColor="@android:color/white"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

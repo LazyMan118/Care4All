@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Χτένα. Σχέδιο του Care4All για την κατηγορία Μαλλιά. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:pathData="M3,10V6.5A2.5,2.5 0 0,1 5.5,4h13A2.5,2.5 0 0,1 21,6.5V19M3,10v9M3,10h18M7.5,10v7.5M12,10v7.5M16.5,10v7.5"
+        android:strokeWidth="1.75"
+        android:strokeColor="@android:color/white"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Κεφαλίδα του πλαϊνού μενού: ποιος χρησιμοποιεί την εφαρμογή. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/primary_soft"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/space_xl"
+    android:paddingVertical="@dimen/space_xl">
+
+    <TextView
+        android:id="@+id/initialsText"
+        style="@style/Text.Care4All.Accent"
+        android:layout_width="@dimen/summary_photo_size"
+        android:layout_height="@dimen/summary_photo_size"
+        android:background="@drawable/bg_icon_circle"
+        android:gravity="center"
+        android:importantForAccessibility="no"
+        app:autoSizeMaxTextSize="@dimen/text_title"
+        app:autoSizeMinTextSize="8sp"
+        app:autoSizeTextType="uniform"
+        tools:text="ΑΜ" />
+
+    <TextView
+        android:id="@+id/userName"
+        style="@style/Text.Care4All.Section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_m"
+        tools:text="Άρης Μάρκου" />
+
+    <TextView
+        android:id="@+id/userDetail"
+        style="@style/Text.Care4All.Body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_xs"
+        android:textColor="@color/text_secondary"
+        tools:text="aris@example.com" />
+</LinearLayout>

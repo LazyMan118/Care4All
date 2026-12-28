@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Φρύδι με τρίχες προς τα πάνω. Σχέδιο του Care4All για το lamination. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:pathData="M2.5,15C5,9.8 9,7.5 13.5,7.5c3.3,0 6,1.2 8,3.7c-2.8,-0.7 -5.5,-0.8 -8,-0.4C9.7,11.4 6.2,12.7 2.5,15zM7.3,9.7L6.3,7M10.8,7.9L10.3,5.2M14.5,7.5l0.3,-2.7M18,8.6l1,-2.5"
+        android:strokeWidth="1.75"
+        android:strokeColor="@android:color/white"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

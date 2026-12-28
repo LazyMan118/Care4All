@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ένα αποτέλεσμα της αναζήτησης διεύθυνσης. Την επιλογή τη θυμάται το ViewModel, όχι το κουμπί. -->
+<com.google.android.material.radiobutton.MaterialRadioButton xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Care4All.RadioCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_s"
+    android:saveEnabled="false"
+    tools:text="Μαιζώνος 87\nΚέντρο, Πάτρα, 262 21" />

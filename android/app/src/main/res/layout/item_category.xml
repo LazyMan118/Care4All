@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Κάρτα κατηγορίας στην αρχική. Το τελικό της πλάτος το υπολογίζει ο CategoryAdapter. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Care4All.Card"
+    android:layout_width="78dp"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/space_xs">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:minHeight="72dp"
+        android:orientation="vertical"
+        android:paddingVertical="@dimen/space_s">
+
+        <ImageView
+            android:id="@+id/categoryIcon"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:importantForAccessibility="no"
+            app:tint="@color/primary"
+            tools:src="@drawable/ic_scissors" />
+
+        <TextView
+            android:id="@+id/categoryName"
+            style="@style/Text.Care4All.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="20sp"
+            android:layout_marginHorizontal="2dp"
+            android:layout_marginTop="@dimen/space_xs"
+            android:gravity="center"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            app:autoSizeMaxTextSize="@dimen/text_caption"
+            app:autoSizeMinTextSize="8sp"
+            app:autoSizeTextType="uniform"
+            tools:text="@string/category_barber" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

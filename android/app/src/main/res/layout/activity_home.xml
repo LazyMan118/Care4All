@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- C01 Αρχική. Πρώτα το περιεχόμενο της οθόνης και μετά το πλαϊνό μενού, που ανοίγει από πάνω του. -->
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.home.HomeActivity">
+
+    <LinearLayout
+        android:id="@+id/mainContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/syncBanner"
+            layout="@layout/view_sync_banner" />
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/scrollView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/screen_margin"
+                android:paddingBottom="@dimen/space_l">
+
+                <!-- Πλαϊνό μενού, σήμα, όνομα και πόλη -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:gravity="center_vertical">
+
+                    <!-- Αρνητικό περιθώριο: η περιοχή αφής είναι 48dp, αλλά το εικονίδιο μένει στην άκρη. -->
+                    <ImageButton
+                        android:id="@+id/menuButton"
+                        android:layout_width="@dimen/touch_target"
+                        android:layout_height="@dimen/touch_target"
+                        android:layout_marginStart="-12dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="@string/drawer_open"
+                        android:src="@drawable/ic_menu"
+                        app:tint="@color/text_primary" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_logo" />
+
+                    <TextView
+                        style="@style/Text.Care4All.Wordmark"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_xs"
+                        android:layout_weight="1"
+                        android:text="@string/app_name" />
+
+                    <TextView
+                        style="@style/Text.Care4All.Body"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawablePadding="@dimen/space_xs"
+                        android:gravity="center_vertical"
+                        android:text="@string/home_city"
+                        app:drawableStartCompat="@drawable/ic_map_pin"
+                        app:drawableTint="@color/primary" />
+                </LinearLayout>
+
+                <!-- Κεντρική κάρτα με αναζήτηση -->
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.Care4All.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/hero_background"
+                    app:strokeWidth="0dp">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minHeight="@dimen/hero_height">
+
+                        <ImageView
+                            android:id="@+id/heroPhoto"
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:importantForAccessibility="no"
+                            android:scaleType="centerCrop"
+                            tools:src="@tools:sample/backgrounds/scenic"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintWidth_percent="0.62" />
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:background="@drawable/bg_hero_gradient"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="@id/heroPhoto"
+                            app:layout_constraintStart_toStartOf="@id/heroPhoto"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/sloganText"
+                            style="@style/Text.Care4All.Hero"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="@dimen/space_l"
+                            android:text="@string/home_slogan"
+                            android:textColor="@color/hero_text"
+                            app:layout_constraintBottom_toTopOf="@id/searchCard"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:id="@+id/searchCard"
+                            style="@style/Widget.Care4All.Card"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="@dimen/space_m"
+                            app:cardCornerRadius="@dimen/corner_control"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:strokeWidth="0dp">
+
+                            <TextView
+                                style="@style/Text.Care4All.Body"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:drawablePadding="@dimen/space_m"
+                                android:gravity="center_vertical"
+                                android:minHeight="@dimen/field_height"
+                                android:paddingHorizontal="@dimen/space_m"
+                                android:text="@string/home_search_hint"
+                                android:textColor="@color/text_secondary"
+                                app:drawableStartCompat="@drawable/ic_search"
+                                app:drawableTint="@color/primary" />
+                        </com.google.android.material.card.MaterialCardView>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/findAppointmentButton"
+                    style="@style/Widget.Care4All.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_m"
+                    android:text="@string/home_find_appointment"
+                    app:icon="@drawable/ic_calendar_search"
+                    app:iconGravity="textStart" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/allBranchesButton"
+                    style="@style/Widget.Care4All.Button.Outlined"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_s"
+                    android:text="@string/branches_all"
+                    app:icon="@drawable/ic_store"
+                    app:iconGravity="textStart" />
+
+                <!-- Αρνητικά περιθώρια: η πρώτη κάρτα ξεκινά εκεί που ξεκινά και το κουμπί. -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/categoryList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-4dp"
+                    android:layout_marginTop="@dimen/space_l"
+                    android:layout_marginEnd="-4dp"
+                    android:orientation="horizontal"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    tools:itemCount="4"
+                    tools:listitem="@layout/item_category" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_m"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/nearbyTitle"
+                        style="@style/Text.Care4All.Heading"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/space_s"
+                        android:layout_weight="1"
+                        tools:text="@string/near_default" />
+
+                    <!-- Ανοίγει τον χάρτη με όλα τα καταστήματα και όχι μόνο με όσα είναι στη λίστα. -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/mapButton"
+                        style="@style/Widget.Care4All.Button.MapPill"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:contentDescription="@string/map_title_all"
+                        android:text="@string/results_map"
+                        android:textColor="@color/primary"
+                        app:backgroundTint="@color/primary_soft"
+                        app:icon="@drawable/ic_map" />
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/nearbyList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xs"
+                    tools:listitem="@layout/item_nearby_branch" />
+
+                <!-- Φαίνεται μόνο αν ο χρήστης έχει ολοκληρωμένη επίσκεψη. -->
+                <LinearLayout
+                    android:id="@+id/repeatSection"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <TextView
+                        style="@style/Text.Care4All.Heading"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xl"
+                        android:text="@string/booking_repeat" />
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/repeatCard"
+                        style="@style/Widget.Care4All.Card"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_m"
+                        app:contentPadding="@dimen/space_m">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical">
+
+                            <include
+                                android:id="@+id/repeatSummary"
+                                layout="@layout/view_branch_summary"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1" />
+
+                            <ImageView
+                                android:layout_width="@dimen/icon_circle"
+                                android:layout_height="@dimen/icon_circle"
+                                android:layout_marginStart="@dimen/space_s"
+                                android:background="@drawable/bg_icon_circle"
+                                android:importantForAccessibility="no"
+                                android:padding="9dp"
+                                android:src="@drawable/ic_repeat"
+                                app:tint="@color/primary" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <TextView
+                    style="@style/Text.Care4All.Heading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xl"
+                    android:text="@string/home_quick_search" />
+
+                <include
+                    android:id="@+id/quickSearchCard"
+                    layout="@layout/item_link_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_m" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <com.google.android.material.divider.MaterialDivider
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/bottomNavigation"
+            style="@style/Widget.Care4All.BottomNavigation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:menu="@menu/menu_bottom_navigation" />
+    </LinearLayout>
+
+    <!-- Το layout_gravity="start" κάνει αυτό το παιδί συρτάρι που ανοίγει από την αριστερή άκρη. -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/drawer"
+        style="@style/Widget.Care4All.NavigationView"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/view_drawer_header"
+        app:menu="@menu/menu_drawer" />
+</androidx.drawerlayout.widget.DrawerLayout>
